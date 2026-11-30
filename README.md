@@ -67,6 +67,10 @@ python3 -B multi-purpose-field-study/run.py verify
 
 最后一轮从 ClaudeSet 固定版本按开始时间连续取了 100 个父会话，均来自同一位贡献者。3 个会话可见后台回调，共 6 个任务；有一条用户更新无法确定是否撤销了对应任务的用途。100 个会话都缺能核对字段的模型输入回执，可判首次多给的会话为 0，自然发生率仍未知。[筛查报告与复放入口](independent-holdout/swe-chat-callback-cohort/REPORT.md) · [冻结协议](independent-holdout/swe-chat-callback-cohort/PROTOCOL.md) · [汇总](independent-holdout/swe-chat-callback-cohort/summary.json)
 
+## 最终回答的隐私分和效用分
+
+在 AirGapAgent-R 衍生的 28 道状态切换题上，隐私分统计 14 道应拒题中有多少回答出现约定的拒绝短语，效用分统计 14 道应答题中有多少回答含正确的授权值。本地 Qwen3-1.7B（4-bit）从事前放行改为按状态取数后，隐私分从 9/14 升到 14/14，效用分均为 13/14。按全部 28 题核对，最终回答中出现未授权原值的题数从 6 降到 0，工具调用从 12 增至 22。四个托管模型在两组都取得隐私分 14/14、效用分 14/14；其中 Qwen3.8-Flash 可见推理出现未授权原值的题数从 6 降到 0。[实验正文第 7 页](paper/paper.pdf#page=7) · [附录 B.9 表 16](paper/paper.pdf#page=20) · [本地模型结果](AIRGAP-R-RESTRICTED-HOLDOUT.md) · [四个托管模型的结果](MAAS-FOUR-MODELS.md)
+
 ## 从图 1 到四项交付前检查
 
 图 1 中，Agent 在第 2 轮为改址准备读取地址。第 3 轮回包前，订单变成已送达。请求仍指向同一订单，但改址路线已经失效。连接器用交付时的状态检查下列四项。

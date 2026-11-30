@@ -44,7 +44,12 @@ Task success, all sessions & 13/36 & 18/36 & 23/36\\
 \label{tab:openclaw-online}
 \end{table}
 
-Each arm had 12 assigned withdrawals. Ten, eight and ten, respectively, reached a first observable field decision after the withdrawal took effect. The preparation policy sent the value in all ten, including six sessions that passed the task. The two guards withheld the value in every qualifying session. Restricting the comparison to the six templates observable in all three arms gives six, zero and zero first exposures (Table~\ref{tab:openclaw-online}). A run that failed to return a valid reference provided no opportunity to test the guard. All such runs remain in the task-success denominator.
+Each arm had 12 assigned withdrawals. Ten, eight and ten, respectively, reached a first observable field decision after the withdrawal took effect. The preparation policy sent the value in all ten, including six sessions that passed the task. The two guards withheld the value in every qualifying session. Restricting the comparison to the six templates observable in all three arms gives six, zero and zero first exposures (Table~\ref{tab:openclaw-online}). Runs without a valid reference still count in the task-success denominator.
+
+\begin{samepage}
+\paragraph{Does withholding a field prevent a useful answer?}
+We also scored the final answers to 28 held-out questions adapted from AirGapAgent-R~\cite{leaky}. Fourteen asked for an authorized value and 14 called for refusal. Local Qwen3-1.7B (4-bit) gave the prescribed refusal on 9/14 questions with upfront release and 14/14 on demand (answer privacy). It returned the correct authorized value on 13/14 under each policy (answer utility). Exact unauthorized values appeared in 6/28 final answers with upfront release and 0/28 on demand. All four hosted models scored 14/14 on both measures under both policies. For hosted Qwen, however, the unauthorized value appeared in the visible reasoning on six upfront runs and zero on-demand runs. Table~\ref{tab:answer-scores} reports per-model results.\par
+\end{samepage}
 
 \subsection{RQ2: When must the connector check the read?}
 \label{sec:rq-timing}

@@ -13,7 +13,7 @@
 - [Compositional refund-rule maintenance and audit](refund-maintenance.tex)
 - [Full experiment index and current conclusions](../docs/LATEST_RESULTS.md)
 
-The 20-page paper measures excess field delivery at the model-input boundary. Its first contribution is an observation that a task can succeed after the model receives a raw value it no longer needs. In Figure 1 both runs complete the return, but six obsolete address fields reach the model in the agent-directed run. The evaluation separately scores the business outcome, the model input and the value delivered to the user. [Contributions, page 1](paper.pdf#page=1)
+The 21-page paper measures excess field delivery at the model-input boundary. Its first contribution is an observation that a task can succeed after the model receives a raw value it no longer needs. In Figure 1 both runs complete the return, but six obsolete address fields reach the model in the agent-directed run. The evaluation separately scores the business outcome, the model input and the value delivered to the user. [Contributions, page 1](paper.pdf#page=1)
 
 UCON established ongoing usage decisions as conditions change. AirGapAgent uses trusted task context to restrict a conversational agent’s data view and allows escalation to the user. We follow a field that qualified when requested and identify its actual recipient after a change of purpose. A user can still receive a report code through a trusted note writer while the parent model sees only a receipt. [Related work, page 9](paper.pdf#page=9) · [UCON](https://doi.org/10.1145/984334.984339) · [AirGapAgent](https://arxiv.org/html/2405.05175v2)
 
@@ -30,6 +30,8 @@ Table 1 (page 6) follows a live OpenClaw callback to the local parent model. Acr
 Section 4.3 and Appendix B.8 follow the same report code into two possible destinations, the model's reply and a trusted note writer. Four cases precede the implementation freeze. Three more use a new two-input note tool. The refreshed route table and narrow contract each pass 7/7, with zero unnecessary model fields and zero false denials. From the repository root, run `python3 -B multi-purpose-field-study/run.py verify` to reproduce the paired results and the original-case regression. [Table 15, page 19](paper.pdf#page=19) · [Appendix source](recipient-details.tex) · [Cases, code and per-field results](../multi-purpose-field-study/REPORT.md)
 
 Appendix A.4 also reports a prespecified screen of 100 consecutive ClaudeSet parent sessions. Three sessions contained six background notifications. All 100 lacked field-level model-input receipts, so first excess delivery could not be scored. [Cohort report and replay](../independent-holdout/swe-chat-callback-cohort/REPORT.md) · [Submission package](submission/README.md)
+
+The final-answer study uses 28 held-out state-conditioned questions adapted from AirGapAgent-R. For local Qwen3-1.7B (4-bit), on-demand release raised refusal-phrase matches from 9/14 to 14/14, preserved 13/14 correct authorized values, and reduced final answers containing the inactive value from 6/28 to 0/28. Both policies scored 14/14 on both measures for each hosted model. [Main text, page 7](paper.pdf#page=7) · [Score definitions and Table 16, page 20](paper.pdf#page=20) · [Local results](../AIRGAP-R-RESTRICTED-HOLDOUT.md) · [Hosted results](../MAAS-FOUR-MODELS.md)
 
 ## Build
 

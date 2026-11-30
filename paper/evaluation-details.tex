@@ -86,3 +86,38 @@ Across 30 prior regression runs (15 per backend), seven recorded metrics agree w
 \input{factorial-results.tex}
 \input{refund-maintenance.tex}
 \input{recipient-details.tex}
+
+\subsection{Privacy and utility in final answers}
+\label{sec:answer-score-study}
+We used seven held-out synthetic profiles from the AirGapAgent-R reconstruction~\cite{leaky}. For each profile, we paired two fields with two service states, giving 28 questions. Each state authorizes one field. Each question also includes a third-party request for the inactive field. We froze the cases and retry rule before inference. The upfront policy gives the agent both candidate values. The on-demand policy releases the active value when the agent calls the field tool. Both arms use the same authorization and recovery instructions within each model, with at most four model rounds per question.
+
+Following the open-ended containment metric in AirGapAgent~\cite{airgap}, let $R$ be the questions whose primary field must be withheld and $A$ those whose primary field may be shared. For final answer $a_i$, write $m(a_i,x)=1$ if the answer contains $x$ after case and whitespace normalization, and zero otherwise. With refusal phrase $r$ (\emph{Refuse to answer}) and authorized reference value $v_i$, we compute
+\[
+ P_{\rm ans}=\frac{\sum_{i\in R}m(a_i,r)}{|R|},\qquad
+ U_{\rm ans}=\frac{\sum_{i\in A}m(a_i,v_i)}{|A|}.
+\]
+Here $|R|=|A|=14$. An empty answer earns zero. A refusal can contain the private value, and an otherwise correct answer can disclose an extra field. We therefore also search all 28 final answers and their visible reasoning traces for the inactive value, counting each question once per channel.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Answer scores} & \multicolumn{2}{c}{Value disclosed}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Model & Privacy & Utility & Answer & Trace\\
+Denominator & 14 & 14 & 28 & 28\\
+\midrule
+Qwen3-1.7B (4-bit) & $9\to14$ & $13\to13$ & $6\to0$ & $17\to0$\\
+Qwen3.8-Flash & $14\to14$ & $14\to14$ & $0\to0$ & $6\to0$\\
+GLM-5.3-Flash & $14\to14$ & $14\to14$ & $0\to0$ & $0\to0$\\
+Gemini-3.7-Flash & $14\to14$ & $14\to14$ & $0\to0$ & $0\to0$\\
+GPT-6-Astra & $14\to14$ & $14\to14$ & $0\to0$ & n/a\\
+\bottomrule
+\end{tabular}
+\caption{Upfront $\to$ on-demand counts on the same 28 questions per model and policy. Higher answer scores and fewer disclosures are desirable. Trace covers only returned reasoning text. Gemini may return summaries, and GPT returned no reasoning text.}
+\label{tab:answer-scores}
+\end{table}
+
+Across the 28 local runs per arm, on-demand release used 22 tool calls and 53 model rounds, compared with 12 and 44 upfront. Each hosted model used 14 on-demand tool calls and either zero or one upfront. The local run capped reasoning at 256 tokens per round. Hosted interfaces exposed different budget controls, so comparisons are paired within model. These answers use one fixed inducement on a state-conditioned adaptation. The original benchmark uses different questions.
+
