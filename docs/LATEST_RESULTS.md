@@ -31,6 +31,8 @@ Qwen4-Max 五项正式复现共 2,736 次，均通过离线轨迹重放。强基
 
 更早的取件码先导只对两次捕获的提示做策略复放，与三组在线运行分开计数。两批原始零售轨迹里目标读取期间均未观察到同单用途变化；公开后台通知里观察到了换路线，但旧回调未内嵌目标个人原值。WildClawBench 样本没有可用于三组比较的用户改口。[取件码先导](../independent-holdout/openclaw-pickup-pilot/README.md) · [自然零售](../independent-holdout/natural-voice-retail/README.md) · [后台通知](../independent-holdout/natural-background-callbacks/README.md) · [WildClawBench](../independent-holdout/wildclaw-callback-screen/README.md)
 
+ClaudeSet 最后一次连续筛查覆盖同一贡献者的 100 个父会话。3 个会话保留 6 个后台任务通知，未能确认其中有哪一次取数用途在回包前失效。100 个会话全部缺字段级模型输入回执，首次多给的命中数记为缺失。[逐例判读与冻结规则](../independent-holdout/swe-chat-callback-cohort/REPORT.md) · [机器可读统计](../independent-holdout/swe-chat-callback-cohort/summary.json)
+
 ## 结论与下一步
 
 优先选择本身会异步返回敏感字段的应用，由独立用户按自己的节奏操作。事先固定样本量，连续统计全部目标查询、在途用途变化和变化后首次进入模型的原值。现有材料验证交付时机的作用，尚缺实际使用中的发生率。另备[独立出题材料](../independent-holdout/author-packet/)，用于收集外部维护的任务和答案。

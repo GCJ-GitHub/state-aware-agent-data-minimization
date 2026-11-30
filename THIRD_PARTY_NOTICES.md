@@ -38,3 +38,7 @@ BFCL 由 Berkeley Gorilla 团队发布。本仓库随实验提供 V4 基础多�
 ## 自然时序与本地 OpenClaw 实验
 
 零售自然时序由 Sierra 公开的 τ-Voice 英文零售提交推导。Trace Commons 的公开捐赠轨迹采用发布方列明的 CC BY 4.0 许可。WildClawBench 使用 InternLM 发布的固定数据集版本。本仓库发布研究产生的结构化计数、脱敏判断、来源清单和复核脚本；上游原始归档可按各目录的固定地址与校验值获取。OpenClaw 在线实验的业务请求和私有字段均为合成任务，使用本机 OpenClaw 和 Ollama 运行。[零售来源](independent-holdout/natural-voice-retail/SOURCES.md) · [Trace Commons 来源及版本](independent-holdout/natural-background-callbacks/README.md) · [WildClawBench 来源及版本](independent-holdout/wildclaw-callback-screen/README.md) · [在线实验](independent-holdout/openclaw-online-gate/README.md)
+
+## ClaudeSet 社区轨迹
+
+本轮使用 lelouch0110 发布的 ClaudeSet Community 固定分片。上游数据卡标注 MIT。仓库提供本研究的冻结协议、衍生事件清单和复核程序。原始社区对话从发布者的固定版本取得。[上游版本](https://huggingface.co/datasets/lelouch0110/claudeset-community/tree/fe11da9ac006d5592378a3d284ee2ed81ffb7578) · [来源与取样说明](independent-holdout/swe-chat-callback-cohort/SOURCE-ADDENDUM.md)

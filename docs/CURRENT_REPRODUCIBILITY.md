@@ -8,6 +8,12 @@ python3 independent-holdout/openclaw-online-gate/verify.py
 
 [运行协议与本地环境](../independent-holdout/openclaw-online-gate/README.md) · [公开数据的自然时序复放](../independent-holdout/natural-voice-retail/README.md) · [论文 PDF 与编译](../paper/README.md)
 
+从[ClaudeSet 筛查报告](../independent-holdout/swe-chat-callback-cohort/REPORT.md#复核入口)下载固定版本的社区分片后，可从仓库根目录复核 100 个会话的清单、回调位置和分母。只需 Python 3 标准库。
+
+```sh
+python3 independent-holdout/swe-chat-callback-cohort/analyze.py /tmp/claudeset-fixed.jsonl --verify
+```
+
 更新：2026-11-24。本页补充[历史指南](REPRODUCIBILITY.md)，优先适用于2026-11-23后续四个自主模型阶段和必要性原型。不请求模型，也不需要GPU、权重、MaaS权限或模型裁判即可核对保存结果。
 
 后续四轮强基线的独立复跑命令见[四轮对照复跑](STRONG_BASELINE_FOLLOWUP.md#离线复跑)。

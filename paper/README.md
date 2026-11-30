@@ -29,6 +29,8 @@ Table 1 (page 6) follows a live OpenClaw callback to the local parent model. Acr
 
 Section 4.3 and Appendix B.8 follow the same report code into two possible destinations, the model's reply and a trusted note writer. Four cases precede the implementation freeze. Three more use a new two-input note tool. The refreshed route table and narrow contract each pass 7/7, with zero unnecessary model fields and zero false denials. From the repository root, run `python3 -B multi-purpose-field-study/run.py verify` to reproduce the paired results and the original-case regression. [Table 15, page 19](paper.pdf#page=19) · [Appendix source](recipient-details.tex) · [Cases, code and per-field results](../multi-purpose-field-study/REPORT.md)
 
+Appendix A.4 also reports a prespecified screen of 100 consecutive ClaudeSet parent sessions. Three sessions contained six background notifications. All 100 lacked field-level model-input receipts, so first excess delivery could not be scored. [Cohort report and replay](../independent-holdout/swe-chat-callback-cohort/REPORT.md) · [Submission package](submission/README.md)
+
 ## Build
 
 Run from this directory with Tectonic or a compatible LaTeX distribution. The checked-in figure files include the PNG used in Figure 1 and its editable SVG. Compilation runs locally.

@@ -44,6 +44,7 @@ def check_text(name,text):
 # Distributable ZIPs must mirror the separately scanned source files byte for byte.
 # Compare names before opening members and never extract archive paths.
 bundle_sources = {
+    'paper/submission/submission-materials.zip': (root / 'paper', {'paper.pdf', 'latex-source.zip'}),
     'paper/latex-source.zip': (
         root / 'paper',
         {p.name for p in (root / 'paper').glob('*.tex')} | {

@@ -1,0 +1,30 @@
+{
+  "callback_status_counts": {
+    "completed": 5,
+    "failed": 1
+  },
+  "changed_subset_missing_model_input_receipt": 0,
+  "cohort_sessions": 100,
+  "confirmed_purpose_change_sessions": 0,
+  "contributors": 1,
+  "export_counts": {
+    "tool_calls": 3477,
+    "turn_compact": 458,
+    "turn_exchange": 1054
+  },
+  "first_delivery_eligible_sessions": 0,
+  "first_delivery_hits": null,
+  "first_start_utc": "2026-01-28T12:46:27.952Z",
+  "indeterminate_purpose_change_among_callback_sessions": 3,
+  "jobs_mentioned_in_previous_tool_records": 4,
+  "jobs_with_prior_running_poll": 1,
+  "last_start_utc": "2026-03-01T09:21:20.725Z",
+  "missing_model_input_receipt": 100,
+  "native_callback_sessions": 3,
+  "possible_instruction_unresolved_sessions": 1,
+  "sessions_with_matched_explicit_launch_and_callback": 0,
+  "source_sessions": 114,
+  "source_sha256": "7a10fbda4cea04bd4649a3fe484c0612a821f95991d40e1aa5dcd248095a95ec",
+  "unique_callback_jobs": 6,
+  "without_visible_callback": 97
+}

@@ -10,7 +10,7 @@
 
 论文分别记录用户最终拿到了什么、哪个字段实际进入了模型，以及任务是否成功。我们把一次工具读取和回包前生效的状态或用途变化对齐，再检查同一原值此前是否已对模型可见。这样可以区分首次暴露、重复交付，以及工具在后台完成任务而模型始终只收到回执。
 
-[论文 PDF 预览](paper/paper.pdf) · [PDF 直链](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX 主文件](paper/paper.tex) · [可独立编译的源码与图表 ZIP](paper/latex-source.zip) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md)
+[论文 PDF 预览](paper/paper.pdf) · [PDF 直链](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX 主文件](paper/paper.tex) · [可独立编译的源码与图表 ZIP](paper/latex-source.zip) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md) · [投稿准备包与校验说明](paper/submission/README.md)
 
 ## 三项贡献
 
@@ -64,6 +64,8 @@ python3 -B multi-purpose-field-study/run.py verify
 [论文 PDF，第 6 页表 1](paper/paper.pdf#page=6) · [完整报告与开销](independent-holdout/openclaw-online-gate/results/RESULTS.md) · [脱敏逐单数据](independent-holdout/openclaw-online-gate/results/cases.json) · [冻结方案、代码与离线复核](independent-holdout/openclaw-online-gate/README.md) · [下一步与证据边界](docs/LATEST_RESULTS.md)
 
 公开轨迹提供了另一条边界。两批零售轨迹的成功任务分别有 35 和 42 次目标地址读取，期间均未观察到同单状态写入。Trace Commons 有一次用户换路线后旧任务才通知，通知只带状态和输出位置。WildClawBench 抽取的 20 个任务没有用户中途改口。生产环境中首次多给的频率仍待测量。[零售自然时序](independent-holdout/natural-voice-retail/README.md) · [公开后台通知](independent-holdout/natural-background-callbacks/README.md) · [WildClawBench 筛查](independent-holdout/wildclaw-callback-screen/README.md) · [OpenClaw 先导实验](independent-holdout/openclaw-pickup-pilot/README.md)
+
+最后一轮从 ClaudeSet 固定版本按开始时间连续取了 100 个父会话，均来自同一位贡献者。3 个会话可见后台回调，共 6 个任务；有一条用户更新无法确定是否撤销了对应任务的用途。100 个会话都缺能核对字段的模型输入回执，可判首次多给的会话为 0，自然发生率仍未知。[筛查报告与复放入口](independent-holdout/swe-chat-callback-cohort/REPORT.md) · [冻结协议](independent-holdout/swe-chat-callback-cohort/PROTOCOL.md) · [汇总](independent-holdout/swe-chat-callback-cohort/summary.json)
 
 ## 从图 1 到四项交付前检查
 

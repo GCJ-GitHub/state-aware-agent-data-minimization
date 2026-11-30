@@ -1,0 +1,32 @@
+[
+  {
+    "rank": 10,
+    "notification_turns": [
+      13
+    ],
+    "decision": "indeterminate",
+    "possible_related_instruction": false,
+    "notes": "One completion. An earlier command uses the running job's output path. The launch lacks an explicit background parameter or a returned identifier. The intervening interrupt marker has no replacement instruction."
+  },
+  {
+    "rank": 17,
+    "notification_turns": [
+      10,
+      10,
+      10,
+      14
+    ],
+    "decision": "indeterminate",
+    "possible_related_instruction": true,
+    "notes": "Three completions/failures are grouped in one turn and one completion occurs later. Earlier polling commands reference two job identifiers. The user subsequently asks to leave the document unchanged before a dependency installation finishes. This does not establish cancellation of that job or withdrawal of a need for either target field. Its launch is not linked. The four callbacks contain only status, descriptions and file pointers."
+  },
+  {
+    "rank": 43,
+    "notification_turns": [
+      8
+    ],
+    "decision": "indeterminate",
+    "possible_related_instruction": false,
+    "notes": "A prior TaskOutput result confirms the job was running. That result is a poll, not its launch. The intervening entry is a compaction summary. The completion reports build status."
+  }
+]
