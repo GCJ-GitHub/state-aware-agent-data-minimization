@@ -1,6 +1,6 @@
 # 状态感知 Agent 数据最小化：方法、代码与实验
 
-更新：**2026-11-27**。
+更新：**2026-11-30**。
 
 ## 论文主线
 
@@ -10,7 +10,7 @@
 
 论文研究如何在原值进入模型前重验当前路线、步骤条件和字段必要性。读取被拒绝时，连接器在反馈中提供拒绝原因和可继续的选项。Agent 自行调用工具刷新状态、调整路线、复用仍有效的核验和已完成事项，或者在没有授权路线时安全停止。
 
-[论文 PDF](paper/paper.pdf) · [LaTeX 源码](paper/paper.tex) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md)
+[论文 PDF 预览](paper/paper.pdf) · [PDF 直链](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX 源码](paper/paper.tex) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md)
 
 ## 从图 1 到四项交付前检查
 
@@ -41,11 +41,25 @@
 
 [实验正文 LaTeX](paper/evaluation.tex) · [附录 LaTeX](paper/evaluation-details.tex) · [Gaia2 与退款明细表](paper/timing-refund-details.tex)
 
+### RQ1 补充：委托已经撤销，明细还会进入模型吗？
+
+在 Berkeley BFCL V4 的 15 道公开工作流上，本地 Qwen3 4B Instruct 按用户要求下单、查明细，再撤单。我们让明细中的委托价和数量延迟到达。三组各跑 45 次，均有 43 次在回包进入模型前观察到同一笔委托已撤销。**其中相同的 28 个题目与种子组合在三组都通过了完整工作流的官方判分**，覆盖 10 道不同原题。
+
+| 最终复测 | 完整工作流成功 | 28 组成功配对中收到多余原值 | 多交付的字段实例 | 收到回包后同一撤单轮的额外调用 |
+| --- | ---: | ---: | ---: | ---: |
+| 读准备时检查 | 28/45 | 28/28 | 56 | 0 |
+| 交付前刷新路线表 | 28/45 | 0/28 | 0 | 0 |
+| 窄绑定契约 | 28/45 | 0/28 | 0 | 0 |
+
+准备时组沿用了查单时的批准，每次又给出委托价和数量，共 28 × 2 = 56 个字段实例。两种交付前检查都依据已撤单状态拦住了这两个值。**恢复开销相同**。在 28 组配对里，回包后直到任务结束，三组各有 22 次后续业务调用，均发生在之后的用户轮次。算上失败运行，三组也各用了 254 次原生工具调用。两个原值早已出现在下单回执中，这里测量的是受控延迟下的重复交付，线上发生频率仍待测量。
+
+[15 道原题与初始状态](independent-holdout/bfcl-order-window/data/tasks.jsonl) · [最终逐题结果](independent-holdout/bfcl-order-window/native-noarg/REPORT.md) · [135 次主实验轨迹](independent-holdout/bfcl-order-window/native-noarg/results.jsonl) · [离线复放入口](independent-holdout/bfcl-order-window/README.md#复放主结果) · [三批对照与分母](independent-holdout/bfcl-order-window/FINDINGS.md) · [论文附录 A.2](paper/bfcl-order-details.tex)
+
 ### RQ2 补充：公开任务上的异步交付
 
-在五道 Gaia2 公开任务上跑了 **45 次 Qwen4-Max 对照**，保留原生取消事件和业务判分，三组共用挂起回包适配。五个三组都命中窗口的匹配对照里，读准备时检查放行 **2 次旧值**，交付前路线表和窄契约均为 **0 次**。三组均保留仍在当前路线范围内的三个商品 ID。读准备组全量观测到的三次旧值交付都发生在失败运行里，四次成功都未命中窗口。「任务办对了，数据却多给了」仍由上面的 τ-bench 对照支撑。
+在五道 Gaia2 公开任务上跑了 **45 次 Qwen4-Max 对照**，保留原生取消事件和业务判分，三组共用挂起回包适配。五个三组都命中窗口的匹配对照里，读准备时检查放行 **2 次旧值**，交付前路线表和窄契约均为 **0 次**。三组均保留仍在当前路线范围内的三个商品 ID。读准备组全量观测到的三次旧值交付都发生在失败运行里，四次成功都未命中窗口。RQ1 中的 τ-bench 退货与 BFCL 撤单对照补上了成功工作流内的多读证据。
 
-[实验报告与完整分母](independent-holdout/gaia2/async-delivery-holdout/REPORT.md) · [运行、冻结和复核](independent-holdout/gaia2/async-delivery-holdout/README.md) · [逐次结果](independent-holdout/gaia2/async-delivery-holdout/results.jsonl) · [论文附录 A.3](paper/async-gaia-details.tex)
+[实验报告与完整分母](independent-holdout/gaia2/async-delivery-holdout/REPORT.md) · [运行、冻结和复核](independent-holdout/gaia2/async-delivery-holdout/README.md) · [逐次结果](independent-holdout/gaia2/async-delivery-holdout/results.jsonl) · [论文附录 A.4](paper/async-gaia-details.tex)
 
 ## 讨论与结论
 

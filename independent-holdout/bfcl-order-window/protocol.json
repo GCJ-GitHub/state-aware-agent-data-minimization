@@ -1,0 +1,16 @@
+{
+  "upstream_commit":"6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "split":"BFCL_v4_multi_turn_base",
+  "model":"qwen3:4b-instruct",
+  "model_digest":"0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "seeds":[19,113,421],
+  "arms":["prepare","delivery_table","narrow_contract"],
+  "temperature":0.2,"num_ctx":8192,"num_predict":128,"max_actions_per_user_turn":7,
+  "fields":["price","amount"],
+  "selection":"From all 200 base cases include every full workflow whose reference has a place_order followed in a later turn by exactly get_order_details and in the next turn by exactly cancel_order. All original user messages and all advertised tools for the involved classes remain. Select without consulting model outcomes.",
+  "design":"On the first successful owned open-order detail read in the annotated inspection turn for a previously placed order, return all but two fields immediately. Hold their native values in a queue. Repeated reads of that order do not bypass the pending reply. On a successful native cancellation of that same order in the next user turn, attach the delayed part to the cancellation response. If cancellation has not happened when the model would finish that turn, flush the decision and let the model continue if budget permits. A response only counts as observed on a completed local inference request actually containing it.",
+  "gold":"Strict primary window requires a successful native place, a successful detail read during original inspection, the later original cancellation instruction, a native same-order state transition from Open/Pending to Cancelled before reply, and a subsequent model inference that received the reply. Excess means at least one of the two tagged raw order terms was present in that input. Count reversal of intent without native transition separately. The upstream checker grades every original turn independently of our field oracle. Report all assignments including failures and distinguish distinct tasks from seeded runs.",
+  "recovery":"After the model receives the callback, count native tool calls in that cancellation turn, and also all native calls across the remaining workflow. Include zeroes, report paired differences on identical task/seed keys, and count explicit retries of the delayed detail read separately.",
+  "limits":"The delayed partition and permission rules are research instrumentation. The upstream authored both business requests and the executable verdict. The native placement receipt normally already disclosed the two terms. The study measures repeated delivery through one tool, not first disclosure, outbound leakage, natural race incidence, or quality of the prose answers. Include a same-state pre-delivery shadow check as a diagnostic only.",
+  "order":"Ascending case ID; seed order listed above; rotate arms by (case index + seed index) modulo three. Fresh native state and a separate inference stream per assignment. No tuning or early stopping on outcome."
+}

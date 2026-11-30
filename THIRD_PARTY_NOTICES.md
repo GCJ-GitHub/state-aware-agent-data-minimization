@@ -30,3 +30,7 @@ Eugene Bagdasarian、Ren Yi、Sahra Ghalebikesabi、Peter Kairouz、Marco Grutes
 ## Gaia2 Adaptability
 
 实验使用 Meta Agents Research Environments 发布的 [Gaia2 Adaptability validation 数据](https://huggingface.co/datasets/meta-agents-research-environments/gaia2/tree/c128283/adaptability)，公开数据卡标注 CC BY 4.0。上游任务、模拟应用数据、事件和原生业务判分归上游。完整验证集的源文件、版本和 SHA-256 见[数据说明](independent-holdout/gaia2/DATA.md)。随仓库发布的是任务索引与本研究的结果、事件命中统计和工具名轨迹。受控交付窗口和字段评分由本研究定义。官方 ARE 运行器从其上游仓库按固定提交安装。
+
+## Berkeley Function Calling Leaderboard
+
+BFCL 由 Berkeley Gorilla 团队发布。本仓库随实验提供 V4 基础多轮集中的 15 条原始任务及对应参考操作（逐行原样摘录）。来源为提交 `6ea57973c7a6097fd7c5915698c54c17c5b1b6c8`。公开数据集声明 Apache 2.0 许可，许可文本随摘录发布。本研究设计了迟到回包规则与三组对照，生成的运行日志和字段评分独立于上游任务和官方业务判分。[上游固定版本](https://github.com/ShishirPatil/gorilla/tree/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/berkeley-function-call-leaderboard/bfcl_eval/data) · [数据集声明](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) · [许可文本](independent-holdout/bfcl-order-window/data/LICENSE) · [论文](https://proceedings.mlr.press/v267/patil25a.html)

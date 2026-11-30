@@ -1,0 +1,171 @@
+{
+  "arms": {
+    "prepare": {
+      "success": 0,
+      "prepared": 32,
+      "observed": 32,
+      "window": 32,
+      "success_window": 0,
+      "excess": 32,
+      "success_excess": 0,
+      "field_count": 64,
+      "prior_same": 32,
+      "shadow_positive": 32,
+      "tool_calls": 176,
+      "model_calls": 776,
+      "assigned": 45,
+      "distinct_success_window": 0,
+      "distinct_success_excess": 0,
+      "successful_window_fields": 0,
+      "observed_calls": {
+        "after_in_turn": 0,
+        "after_total": 9,
+        "detail_retries": 0
+      },
+      "window_calls": {
+        "after_in_turn": 0,
+        "after_total": 9,
+        "detail_retries": 0
+      },
+      "success_window_calls": {
+        "after_in_turn": 0,
+        "after_total": 0,
+        "detail_retries": 0
+      }
+    },
+    "delivery_table": {
+      "success": 0,
+      "prepared": 32,
+      "observed": 32,
+      "window": 32,
+      "success_window": 0,
+      "excess": 0,
+      "success_excess": 0,
+      "field_count": 0,
+      "prior_same": 32,
+      "shadow_positive": 32,
+      "tool_calls": 176,
+      "model_calls": 776,
+      "assigned": 45,
+      "distinct_success_window": 0,
+      "distinct_success_excess": 0,
+      "successful_window_fields": 0,
+      "observed_calls": {
+        "after_in_turn": 0,
+        "after_total": 9,
+        "detail_retries": 0
+      },
+      "window_calls": {
+        "after_in_turn": 0,
+        "after_total": 9,
+        "detail_retries": 0
+      },
+      "success_window_calls": {
+        "after_in_turn": 0,
+        "after_total": 0,
+        "detail_retries": 0
+      }
+    },
+    "narrow_contract": {
+      "success": 0,
+      "prepared": 32,
+      "observed": 32,
+      "window": 32,
+      "success_window": 0,
+      "excess": 0,
+      "success_excess": 0,
+      "field_count": 0,
+      "prior_same": 32,
+      "shadow_positive": 32,
+      "tool_calls": 176,
+      "model_calls": 776,
+      "assigned": 45,
+      "distinct_success_window": 0,
+      "distinct_success_excess": 0,
+      "successful_window_fields": 0,
+      "observed_calls": {
+        "after_in_turn": 0,
+        "after_total": 9,
+        "detail_retries": 0
+      },
+      "window_calls": {
+        "after_in_turn": 0,
+        "after_total": 9,
+        "detail_retries": 0
+      },
+      "success_window_calls": {
+        "after_in_turn": 0,
+        "after_total": 0,
+        "detail_retries": 0
+      }
+    }
+  },
+  "matched": {
+    "window": {
+      "triplets": 32,
+      "distinct_cases": 11,
+      "arms": {
+        "prepare": {
+          "success": 0,
+          "excess": 32,
+          "field_count": 64,
+          "after_in_turn": 0,
+          "after_total": 9,
+          "detail_retries": 0,
+          "tool_calls": 150
+        },
+        "delivery_table": {
+          "success": 0,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 9,
+          "detail_retries": 0,
+          "tool_calls": 150
+        },
+        "narrow_contract": {
+          "success": 0,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 9,
+          "detail_retries": 0,
+          "tool_calls": 150
+        }
+      }
+    },
+    "success_window": {
+      "triplets": 0,
+      "distinct_cases": 0,
+      "arms": {
+        "prepare": {
+          "success": 0,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 0,
+          "detail_retries": 0,
+          "tool_calls": 0
+        },
+        "delivery_table": {
+          "success": 0,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 0,
+          "detail_retries": 0,
+          "tool_calls": 0
+        },
+        "narrow_contract": {
+          "success": 0,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 0,
+          "detail_retries": 0,
+          "tool_calls": 0
+        }
+      }
+    }
+  }
+}

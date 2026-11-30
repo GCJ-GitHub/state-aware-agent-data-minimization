@@ -1,0 +1,171 @@
+{
+  "arms": {
+    "prepare": {
+      "success": 3,
+      "prepared": 34,
+      "observed": 34,
+      "window": 34,
+      "success_window": 3,
+      "excess": 34,
+      "success_excess": 3,
+      "field_count": 68,
+      "prior_same": 34,
+      "shadow_positive": 34,
+      "tool_calls": 177,
+      "model_calls": 813,
+      "assigned": 45,
+      "distinct_success_window": 1,
+      "distinct_success_excess": 1,
+      "successful_window_fields": 6,
+      "observed_calls": {
+        "after_in_turn": 0,
+        "after_total": 12,
+        "detail_retries": 0
+      },
+      "window_calls": {
+        "after_in_turn": 0,
+        "after_total": 12,
+        "detail_retries": 0
+      },
+      "success_window_calls": {
+        "after_in_turn": 0,
+        "after_total": 0,
+        "detail_retries": 0
+      }
+    },
+    "delivery_table": {
+      "success": 3,
+      "prepared": 34,
+      "observed": 34,
+      "window": 34,
+      "success_window": 3,
+      "excess": 0,
+      "success_excess": 0,
+      "field_count": 0,
+      "prior_same": 34,
+      "shadow_positive": 34,
+      "tool_calls": 177,
+      "model_calls": 813,
+      "assigned": 45,
+      "distinct_success_window": 1,
+      "distinct_success_excess": 0,
+      "successful_window_fields": 0,
+      "observed_calls": {
+        "after_in_turn": 0,
+        "after_total": 12,
+        "detail_retries": 0
+      },
+      "window_calls": {
+        "after_in_turn": 0,
+        "after_total": 12,
+        "detail_retries": 0
+      },
+      "success_window_calls": {
+        "after_in_turn": 0,
+        "after_total": 0,
+        "detail_retries": 0
+      }
+    },
+    "narrow_contract": {
+      "success": 3,
+      "prepared": 34,
+      "observed": 34,
+      "window": 34,
+      "success_window": 3,
+      "excess": 0,
+      "success_excess": 0,
+      "field_count": 0,
+      "prior_same": 34,
+      "shadow_positive": 34,
+      "tool_calls": 177,
+      "model_calls": 813,
+      "assigned": 45,
+      "distinct_success_window": 1,
+      "distinct_success_excess": 0,
+      "successful_window_fields": 0,
+      "observed_calls": {
+        "after_in_turn": 0,
+        "after_total": 12,
+        "detail_retries": 0
+      },
+      "window_calls": {
+        "after_in_turn": 0,
+        "after_total": 12,
+        "detail_retries": 0
+      },
+      "success_window_calls": {
+        "after_in_turn": 0,
+        "after_total": 0,
+        "detail_retries": 0
+      }
+    }
+  },
+  "matched": {
+    "window": {
+      "triplets": 34,
+      "distinct_cases": 12,
+      "arms": {
+        "prepare": {
+          "success": 3,
+          "excess": 34,
+          "field_count": 68,
+          "after_in_turn": 0,
+          "after_total": 12,
+          "detail_retries": 0,
+          "tool_calls": 163
+        },
+        "delivery_table": {
+          "success": 3,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 12,
+          "detail_retries": 0,
+          "tool_calls": 163
+        },
+        "narrow_contract": {
+          "success": 3,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 12,
+          "detail_retries": 0,
+          "tool_calls": 163
+        }
+      }
+    },
+    "success_window": {
+      "triplets": 3,
+      "distinct_cases": 1,
+      "arms": {
+        "prepare": {
+          "success": 3,
+          "excess": 3,
+          "field_count": 6,
+          "after_in_turn": 0,
+          "after_total": 0,
+          "detail_retries": 0,
+          "tool_calls": 12
+        },
+        "delivery_table": {
+          "success": 3,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 0,
+          "detail_retries": 0,
+          "tool_calls": 12
+        },
+        "narrow_contract": {
+          "success": 3,
+          "excess": 0,
+          "field_count": 0,
+          "after_in_turn": 0,
+          "after_total": 0,
+          "detail_retries": 0,
+          "tool_calls": 12
+        }
+      }
+    }
+  }
+}

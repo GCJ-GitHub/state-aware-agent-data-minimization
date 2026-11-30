@@ -1,0 +1,31 @@
+\subsection{BFCL order cancellation and adapter checks}
+\label{sec:bfcl-order-details}
+
+\paragraph{Cohort and independent scoring.}
+From the 200 tasks in the BFCL V4 base multi-turn split (revision \texttt{6ea57973c7a6}), we selected all 15 whose reference actions place an order in an earlier turn, inspect its details in a separate turn, and request cancellation in the next turn. The agent saw the original user messages and could call the tools in each task's business classes. Reference actions were reserved for selection and scoring. The upstream checker replayed the agent's calls and tested simulator state and tool results at each user turn. A pass covers the full workflow, including any subsequent account inquiry or support request. The checker does not grade the wording of the agent's reply.
+
+\paragraph{What counted as delivery.}
+The placement receipt returned the order identifier, price and quantity. On the agent's first successful detail lookup for that open order during inspection, we returned the identifier and status immediately and queued the two numeric fields. All three arms used the same queue. If the agent tried to end the cancellation turn before a successful cancellation, the adapter could return a decision within the remaining budget. These replies could not qualify for the strict window. The comparison required four logged events in order: preparation of the fields, the user's cancellation request, a native transition of that same order from open or pending to cancelled, and a completed model inference whose input contained the queued fields or the denial. A queued backend decision alone was insufficient. The preparation-time arm reused the earlier approval. The delivery-time table checked current authorization, the inspection step and order status. The narrow contract also checked the bound authorization generation and the versions of the two fields.
+
+\paragraph{Why we ran three batches.}
+Each batch froze its adapter before inference and used the same 15 tasks, seeds (19, 113, 421), local Qwen3 4B Instruct model, prompts within the batch, field rules and scorer. The first adapter supplied abbreviated tool signatures. It omitted the upstream explanation that the order type takes the values \texttt{Buy} or \texttt{Sell}. For example, the simulator accepted \texttt{market} as an argument, but the resulting order failed the business check. The second batch restored parameter descriptions for every tool. Its decoder still rejected a named zero-argument call such as \texttt{trading\_logout} when the model omitted the empty argument object. The final adapter accepted absent or null arguments only for a named method whose upstream signature has no parameters. Table~\ref{tab:bfcl-adapters} includes all three batches. We reran every arm from the original state after each change and retained all 405 assignments. The adapter fixes arose on this cohort. The tasks and business verdicts were independently authored.
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Adapter & Passed & In window & Excess fields\\
+\midrule
+Abbreviated signatures & 0/45 & 32/45 & ---\\
+Parameter descriptions & 3/45 & 34/45 & 6 / 0 / 0\\
+Zero-argument fix & 28/45 & 43/45 & 56 / 0 / 0\\
+\bottomrule
+\end{tabular}
+\caption{BFCL adapter history. Pass and window counts are per arm and identical across arms. Every pass fell inside the window. Excess fields are counted in successful matched windows, in preparation-check, delivery-table and narrow-contract order. The first batch had no successful window.}
+\label{tab:bfcl-adapters}
+\end{table}
+
+\paragraph{All assignments and matched costs.}
+In the final batch, each arm had 43 observed windows and two runs without a qualifying detail read. Of the 43, 28 passed the entire workflow and 15 failed the upstream workflow check. Including failures, the preparation check returned 86 excess field instances and the two delivery checks returned zero. Across all 45 assignments per arm, each used 254 native tool calls and 467 model inferences. Restricting to the same 28 successful task--seed pairs in each arm gives 154 native calls per arm over the full workflows. Of those, 22 followed the delayed reply, all on later user turns. None was a retry of the detail read. We verified all 405 business verdicts by replay and checked each observed window against the native order history and the model-input record.

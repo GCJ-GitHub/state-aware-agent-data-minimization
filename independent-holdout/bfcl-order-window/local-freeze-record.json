@@ -1,0 +1,20 @@
+{
+  "clock": "local filesystem metadata; no external witness",
+  "batches": {
+    ".": {
+      "freeze_sha256": "30a6e5345819750c13dd075147608a879d8592e19327411d548c9f6871501eea",
+      "manifest_last_write_local": "2026-11-30T10:56:56+08:00",
+      "result_file_created_local": "2026-11-30T10:57:14+08:00"
+    },
+    "native-schema": {
+      "freeze_sha256": "d17981cde09c145f0ab4567b07cef8517063ee71ad77e0b459a270063b797200",
+      "manifest_last_write_local": "2026-11-30T11:02:35+08:00",
+      "result_file_created_local": "2026-11-30T11:02:47+08:00"
+    },
+    "native-noarg": {
+      "freeze_sha256": "e2fe2c154c8095bffe1ed703d1219839eb92b6469a336b0635c86ddee6294231",
+      "manifest_last_write_local": "2026-11-30T11:40:31+08:00",
+      "result_file_created_local": "2026-11-30T11:40:43+08:00"
+    }
+  }
+}
