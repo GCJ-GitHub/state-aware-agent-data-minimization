@@ -13,7 +13,7 @@
 - [Compositional refund-rule maintenance and audit](refund-maintenance.tex)
 - [Full experiment index and current conclusions](../docs/LATEST_RESULTS.md)
 
-The 19-page draft opens with a matched pair of controlled retail replays. Figure 1 shows six unnecessary address values reaching the model under agent-directed reads. The contract verifier withholds those values, and both runs complete the return.
+The 20-page draft opens with a matched pair of controlled retail replays. Figure 1 shows six unnecessary address values reaching the model under agent-directed reads. The contract verifier withholds those values, and both runs complete the return.
 
 Section 3.1 uses the replay to explain four conditions at delivery. Equation (6) encodes them as request scope, current plan admissibility, step readiness, and an exact match to the missing fields defined in Equation (5). The order becomes delivered at turn 3, so the address-change plan fails the admissibility check. Algorithm 1 applies the common predicate to the current snapshot and checks grant validity in contract mode under Equation (8). Algorithm 2 describes how the agent refreshes state and continues after a denial. The wallet-refund example illustrates grant version binding and reuse of applicable verification records. [Method source](method.tex)
 
@@ -24,6 +24,8 @@ The BFCL comparison in Section 4.1 (page 6) uses independently scored order-canc
 The asynchronous follow-up in Section 4.2 covers 45 runs on five additional Gaia2 tasks. In the five matched triplets reaching the delivery window, the preparation-time table releases two stale values and both delivery-time arms release zero. Appendix A.6 reports all-assignment denominators, incorrect denials, calls and timing.
 
 Table 1 (page 6) follows a live OpenClaw callback to the local parent model. Across the six withdrawal templates observable under all three policies, first excess deliveries were 6, 0 and 0. Six preparation-check sessions passed the task despite the model receiving the withdrawn value. Appendices A.3 and A.4 (pages 11–12) report eligibility, costs, failures and the limits of the public natural-timing data. [Appendix source](openclaw-details.tex) · [Results and per-session data](../independent-holdout/openclaw-online-gate/results/RESULTS.md)
+
+Section 4.3 and Appendix B.8 follow the same report code into two possible destinations, the model's reply and a trusted note writer. Four cases precede the implementation freeze. Three more use a new two-input note tool. The refreshed route table and narrow contract each pass 7/7, with zero unnecessary model fields and zero false denials. From the repository root, run `python3 -B multi-purpose-field-study/run.py verify` to reproduce the paired results and the original-case regression. [Table 15, page 19](paper.pdf#page=19) · [Appendix source](recipient-details.tex) · [Cases, code and per-field results](../multi-purpose-field-study/REPORT.md)
 
 ## Build
 

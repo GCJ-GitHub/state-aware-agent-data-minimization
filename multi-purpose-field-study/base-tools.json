@@ -1,0 +1,5 @@
+[
+  {"id":"model_reply","output":"reply","inputs":[["code","model"]]},
+  {"id":"model_note","output":"note","inputs":[["code","model"]]},
+  {"id":"sealed_note","output":"note","inputs":[["code","backend"]]}
+]

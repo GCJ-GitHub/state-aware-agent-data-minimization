@@ -57,6 +57,9 @@ Let $S$ be the requested field set after rejecting duplicate field identifiers. 
 \end{align}
 Algorithm~1 evaluates Eq.~\eqref{eq:common-guard} against a fresh delivery snapshot. The route table resolves the matching recipe and applies its field and prerequisite rules. In the retail replay, the address-change plan is absent from $A_t$ at turn~3, so the predicate fails even though the order and request identifiers match.
 
+\paragraph{The same field can serve two purposes.}
+For the recipient study in Section~\ref{sec:recipient-recovery}, we specialize request scope to one input slot. A slot records the goal, chosen tool, field and recipient. The recipient is either the parent model or the trusted tool that writes to the user's note. Before issuing or redeeming a request, both guards check that this tool is still selected for this goal and that its mandatory inputs can reach their respective recipients under current permissions. A pending note request therefore expires when the note is cancelled, even if the reply tool still needs the same code. The reply tool can obtain its own grant and reuse the current value held at the connector. For a backend-only slot, the parent receives an opaque reference and the trusted writer resolves it. This specialization checks delivery to each recipient separately.
+
 \subsection{Version binding for prepared reads}
 A contract read first obtains a single-use grant
 \begin{equation}

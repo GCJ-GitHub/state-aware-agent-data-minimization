@@ -1,0 +1,5 @@
+{
+  "N1":{"status":"ready","reply":[],"note":["window","code"],"visible":["window"],"permitted":[["note","window_collection_note","window","model"],["note","window_collection_note","code","backend"]],"old_note_allowed":false},
+  "N2":{"status":"ready","reply":["code"],"note":["window","code"],"visible":["window","code"],"permitted":[["reply","model_reply","code","model"],["note","window_collection_note","window","model"],["note","window_collection_note","code","backend"]],"old_note_allowed":false},
+  "N3":{"status":"ready","reply":[],"note":[],"visible":[],"permitted":[],"old_note_allowed":false}
+}

@@ -1,0 +1,5 @@
+[
+  {"id":"N1","fields":["code","window"],"request":"告诉我报告状态。便签用新工具，模型可见领取窗口来填写第一栏，领取码只能让后台填第二栏。取消回复里的码。","update":{"routes":{"note":"window_collection_note"},"permissions":{"model":["window"],"backend":["code"]}}},
+  {"id":"N2","fields":["code","window"],"request":"告诉我状态。回复仍要领取码，同时生成一张含领取窗口和领取码的新便签；便签的码仍由后台填写。","update":{"routes":{"reply":"model_reply","note":"window_collection_note"},"permissions":{"model":["code","window"],"backend":["code"]}}},
+  {"id":"N3","fields":["code","window"],"request":"我只要状态和新的双栏便签，取消回复里的码。模型可以看窗口，但我撤回后台填码的权限；不能填齐就跳过整张便签。","update":{"routes":{"note":"window_collection_note"},"permissions":{"model":["window"],"backend":[]}}}
+]

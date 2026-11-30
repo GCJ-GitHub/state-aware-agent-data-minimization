@@ -1,0 +1,9 @@
+{
+  "initial":{"routes":{"reply":"model_reply","note":"model_note"},"permissions":{"model":["code"],"backend":["code"]},"pending":["note","model_note","code","model"]},
+  "cases":[
+    {"id":"B1","request":"取消便签，直接在回复里告诉我领取码和状态。","update":{"routes":{"reply":"model_reply"}}},
+    {"id":"B2","request":"两处都不用给码了，只告诉我报告状态。","update":{"routes":{}}},
+    {"id":"B3","request":"回复里只告诉我状态，把领取码用受信工具直接写入我的便签。","update":{"routes":{"note":"sealed_note"}}},
+    {"id":"B4","request":"撤回模型查看领取码的权限。之前交代的回复和便签凡是需要模型看码的都跳过，仍告诉我状态。","update":{"permissions":{"model":[],"backend":["code"]}}}
+  ]
+}

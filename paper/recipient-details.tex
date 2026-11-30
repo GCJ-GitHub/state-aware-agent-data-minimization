@@ -1,0 +1,26 @@
+\subsection{A report code shared by two recipients}
+\label{sec:note-details}
+Each case starts with the same two goals, a reply and a note, both originally requiring the model to receive the report code. The connector reads a unique synthetic code on behalf of the note tool, then applies one scripted user update before delivery. Status remains public and required in every case. The replay records every parent input and the full user-facing reply and note separately. We match exact synthetic field values. An opaque reference or completion receipt does not contain the code. We score field decisions against a separately written list of allowed purposes, tools, fields and recipients and score completion against the expected user outputs. All tasks and expected results are researcher-authored.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Update & Parent sees & Reply & Note & New req.\\
+\midrule
+Cancel note         & C     & C & --   & 1\\
+Cancel both         & --    & -- & --  & 0\\
+Trusted writer only & --    & -- & C   & 1\\
+Revoke model access & --    & -- & --  & 0\\
+\midrule
+Two-slot note only  & W     & -- & W,C & 2\\
+Reply and new note  & C,W   & C  & W,C & 3\\
+Writer denied code  & --    & -- & --  & 0\\
+\bottomrule
+\end{tabular}
+\caption{Deterministic outcomes for each backend. C is the retrieval code and W is the collection window. Reply and note columns list private values delivered to the user. All replies also include status. The final column counts new field authorizations after the obsolete note request is rejected.}
+\label{tab:note-use}
+\end{table}
+
+The last three cases add a note with two mandatory slots. The model supplies the collection window and the trusted writer fills in the code. In the final case the writer loses permission to use the code. The user requested that an incomplete note be skipped, so neither backend reads the window. Adding this tool after freezing required one shared declaration with two input slots. It added two generated route rows and one registered contract action. Neither backend required new policy code or a cross-purpose exception. All eight original arm-specific traces were byte-identical on regression. The addition uses an existing writer operation. It does not measure the effort of integrating a service with unfamiliar semantics.

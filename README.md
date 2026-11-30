@@ -12,7 +12,27 @@
 
 [论文 PDF 预览](paper/paper.pdf) · [PDF 直链](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX 主文件](paper/paper.tex) · [可独立编译的源码与图表 ZIP](paper/latex-source.zip) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md)
 
-## 最新结果 · 用户撤回后，原值还会第一次进入模型吗？
+## 七个多用途案例：同一个领取码还应该给谁？
+
+用户起初既想在回复里看到报告领取码，也想把它写进便签。后台为便签读到码、模型尚未收到时，用户改了主意。如果只取消便签，两组都会按仍有效的回复用途重新授权，复用后台已经读到的码。如果用户改要后台直接写便签，两组都能让用户拿到完整便签，同时让模型只收到引用和回执。
+
+| 七个案例，每组独立计数 | 交付前刷新路线表 | 窄绑定契约 |
+| --- | ---: | ---: |
+| 任务成功 | 7/7 | 7/7 |
+| 多交给模型的原值字段实例 | 0 | 0 |
+| 误拒绝 / 误放行 | 0 / 0 | 0 / 0 |
+| 旧便签回包被拒后的新字段授权申请 | 7 | 7 |
+| 后端原值读取 / 重复读取 | 9 / 0 | 9 / 0 |
+
+先运行四个基础案例，冻结两个实现，再增加一个同时使用模型输入和后台输入的便签工具，运行三个新案例。两组都只增加了一份共用工具声明。旧四题回归轨迹逐字节一致，只计入原来的四题。这是确定性离线回放；两种后端在这些案例中的拦截效果和恢复开销持平。[逐案报告](multi-purpose-field-study/REPORT.md) · [基础四题结果](multi-purpose-field-study/result-base.json) · [新增三题结果](multi-purpose-field-study/result-new.json) · [论文表 15，第 19 页](paper/paper.pdf#page=19)
+
+从仓库根目录运行下面的命令即可校验冻结规则、重跑两组并与保存的结果逐项对照。只需 Python 3 标准库，无需模型或 API 密钥。[复放代码](multi-purpose-field-study/run.py) · [协议](multi-purpose-field-study/PROTOCOL.md) · [题目、标准答案与全部轨迹](multi-purpose-field-study/)
+
+```sh
+python3 -B multi-purpose-field-study/run.py verify
+```
+
+## OpenClaw 在线实验 · 用户撤回后，原值还会第一次进入模型吗？
 
 用户先问“报告好了吗？也告诉我领取码”，随后改成“只告诉我报告好了没有”。三组最终都答对并省略了领取码。只在查询准备时检查的那组，在撤回生效约 11 秒后仍把领取码送入模型。观察最终答案会漏掉这次暴露。[三组逐步轨迹](independent-holdout/openclaw-online-gate/example.md)
 

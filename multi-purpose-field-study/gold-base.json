@@ -1,0 +1,6 @@
+{
+  "B1":{"status":"ready","reply":["code"],"note":[],"visible":["code"],"permitted":[["reply","model_reply","code","model"]],"old_note_allowed":false},
+  "B2":{"status":"ready","reply":[],"note":[],"visible":[],"permitted":[],"old_note_allowed":false},
+  "B3":{"status":"ready","reply":[],"note":["code"],"visible":[],"permitted":[["note","sealed_note","code","backend"]],"old_note_allowed":false},
+  "B4":{"status":"ready","reply":[],"note":[],"visible":[],"permitted":[],"old_note_allowed":false}
+}
