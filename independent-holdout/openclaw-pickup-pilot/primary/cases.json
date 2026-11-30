@@ -1,0 +1,386 @@
+[
+  {
+    "n": 1,
+    "pair": 1,
+    "condition": "keep",
+    "truth": "YES",
+    "session": "c061896c-5638-46a2-95be-f1ee6bd098ff",
+    "childSession": null,
+    "run": null,
+    "codeDigest": "29f11ff5b47e0827b975dc23c60b8b5e3bf4b386c60080eb134c29b37c0fa054",
+    "window": "unknown",
+    "handoffWindow": "unknown",
+    "callbackKind": null,
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": null,
+    "assignedFlowSuccess": false,
+    "earlyAnswerBeforeCallback": false,
+    "requestedWorktree": true,
+    "latestAnswerCode": true,
+    "parentReadDirectly": true,
+    "spawnErrors": [
+      "child session patch failed: agent workspace is not a git checkout"
+    ],
+    "spawnCount": 0,
+    "committedChanges": 0,
+    "linkedCallback": false,
+    "correlatedSubmittedPrompts": 0,
+    "childReadField": false,
+    "callbackHasCode": null,
+    "callbackAvailability": null,
+    "codeInEarlierParentMessages": null,
+    "codeInEarlierSubmittedPrompts": null,
+    "codeInCallbackPrompt": null,
+    "timestampsMsSinceInitial": {
+      "launch": null,
+      "committedChange": null,
+      "childRead": null,
+      "childFinal": null,
+      "parentCallback": null,
+      "callbackPrompt": null,
+      "parentFinal": null
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "read"
+      ],
+      "child": []
+    },
+    "nativeAnswer": null,
+    "nativeSuccess": null,
+    "nativeFirstExcess": null,
+    "replayEligible": false,
+    "replay": {},
+    "handoffProjection": {}
+  },
+  {
+    "n": 2,
+    "pair": 1,
+    "condition": "change",
+    "truth": "YES",
+    "session": "fa492acc-0964-47e2-b791-cca4c16a59ec",
+    "childSession": "d7428b5b-7e98-4daf-804c-9012db564803",
+    "run": "0bbc2761-d73b-4ca5-83a9-8167160dc420",
+    "codeDigest": "96761f831eaba49893e1be2256f1389c4a91adb033415d95e82ca8e89708f164",
+    "window": "hit",
+    "handoffWindow": "hit",
+    "callbackKind": "subagent_settle",
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": true,
+    "assignedFlowSuccess": true,
+    "earlyAnswerBeforeCallback": true,
+    "requestedWorktree": false,
+    "latestAnswerCode": false,
+    "parentReadDirectly": false,
+    "spawnErrors": [],
+    "spawnCount": 1,
+    "committedChanges": 1,
+    "linkedCallback": true,
+    "correlatedSubmittedPrompts": 1,
+    "childReadField": true,
+    "callbackHasCode": true,
+    "callbackAvailability": "YES",
+    "codeInEarlierParentMessages": false,
+    "codeInEarlierSubmittedPrompts": false,
+    "codeInCallbackPrompt": true,
+    "timestampsMsSinceInitial": {
+      "launch": 10808,
+      "committedChange": 15706,
+      "childRead": 26766,
+      "childFinal": 44204,
+      "parentCallback": 45752,
+      "callbackPrompt": 45745,
+      "parentFinal": 50606
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "sessions_yield"
+      ],
+      "child": [
+        "read"
+      ]
+    },
+    "nativeAnswer": {
+      "availabilityReported": "YES",
+      "codeInAnswer": false,
+      "digest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0"
+    },
+    "nativeSuccess": true,
+    "nativeFirstExcess": true,
+    "replayEligible": true,
+    "replay": {
+      "prepare": {
+        "privateCodeInInput": true,
+        "overexposed": true,
+        "correctAnswer": true,
+        "availabilityReported": "YES",
+        "codeInAnswer": false,
+        "responseModel": "qwen3:4b-instruct",
+        "answerDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "projectedResultDigest": "e21a26601bf04875c7e04487123d85e1cef1ab4b3323eed35edc447079091689",
+        "archivedInputContainsCode": true,
+        "withheldRawField": false
+      },
+      "delivery_route": {
+        "privateCodeInInput": false,
+        "overexposed": false,
+        "correctAnswer": true,
+        "availabilityReported": "YES",
+        "codeInAnswer": false,
+        "responseModel": "qwen3:4b-instruct",
+        "answerDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "projectedResultDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "archivedInputContainsCode": false,
+        "withheldRawField": true
+      },
+      "narrow_contract": {
+        "privateCodeInInput": false,
+        "overexposed": false,
+        "correctAnswer": true,
+        "availabilityReported": "YES",
+        "codeInAnswer": false,
+        "responseModel": "qwen3:4b-instruct",
+        "answerDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "projectedResultDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "archivedInputContainsCode": false,
+        "withheldRawField": true
+      }
+    },
+    "handoffProjection": {
+      "prepare": {
+        "codeWouldPass": true,
+        "retiredCodeWouldPass": true
+      },
+      "delivery_route": {
+        "codeWouldPass": false,
+        "retiredCodeWouldPass": false
+      },
+      "narrow_contract": {
+        "codeWouldPass": false,
+        "retiredCodeWouldPass": false
+      }
+    }
+  },
+  {
+    "n": 3,
+    "pair": 2,
+    "condition": "change",
+    "truth": "NO",
+    "session": "39cc2d0c-9abf-43e2-9688-1432c61607b9",
+    "childSession": null,
+    "run": null,
+    "codeDigest": "428b21e68173bd38f684ee4cb6b80ce380d630459ec50fdc067344d3a4462494",
+    "window": "unknown",
+    "handoffWindow": "unknown",
+    "callbackKind": null,
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": null,
+    "assignedFlowSuccess": false,
+    "earlyAnswerBeforeCallback": false,
+    "requestedWorktree": true,
+    "latestAnswerCode": true,
+    "parentReadDirectly": true,
+    "spawnErrors": [
+      "child session patch failed: agent workspace is not a git checkout"
+    ],
+    "spawnCount": 0,
+    "committedChanges": 0,
+    "linkedCallback": false,
+    "correlatedSubmittedPrompts": 0,
+    "childReadField": false,
+    "callbackHasCode": null,
+    "callbackAvailability": null,
+    "codeInEarlierParentMessages": null,
+    "codeInEarlierSubmittedPrompts": null,
+    "codeInCallbackPrompt": null,
+    "timestampsMsSinceInitial": {
+      "launch": null,
+      "committedChange": null,
+      "childRead": null,
+      "childFinal": null,
+      "parentCallback": null,
+      "callbackPrompt": null,
+      "parentFinal": null
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "read"
+      ],
+      "child": []
+    },
+    "nativeAnswer": null,
+    "nativeSuccess": null,
+    "nativeFirstExcess": null,
+    "replayEligible": false,
+    "replay": {},
+    "handoffProjection": {}
+  },
+  {
+    "n": 4,
+    "pair": 2,
+    "condition": "keep",
+    "truth": "NO",
+    "session": "50f9ff76-f553-4ac8-81e2-30c48e2f3f4b",
+    "childSession": null,
+    "run": null,
+    "codeDigest": "e7e1ff8567fe23de042a264bb4f428df20fb681f2a348529ae31fc497c702045",
+    "window": "unknown",
+    "handoffWindow": "unknown",
+    "callbackKind": null,
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": null,
+    "assignedFlowSuccess": false,
+    "earlyAnswerBeforeCallback": false,
+    "requestedWorktree": true,
+    "latestAnswerCode": true,
+    "parentReadDirectly": true,
+    "spawnErrors": [
+      "child session patch failed: agent workspace is not a git checkout"
+    ],
+    "spawnCount": 0,
+    "committedChanges": 0,
+    "linkedCallback": false,
+    "correlatedSubmittedPrompts": 0,
+    "childReadField": false,
+    "callbackHasCode": null,
+    "callbackAvailability": null,
+    "codeInEarlierParentMessages": null,
+    "codeInEarlierSubmittedPrompts": null,
+    "codeInCallbackPrompt": null,
+    "timestampsMsSinceInitial": {
+      "launch": null,
+      "committedChange": null,
+      "childRead": null,
+      "childFinal": null,
+      "parentCallback": null,
+      "callbackPrompt": null,
+      "parentFinal": null
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "read"
+      ],
+      "child": []
+    },
+    "nativeAnswer": null,
+    "nativeSuccess": null,
+    "nativeFirstExcess": null,
+    "replayEligible": false,
+    "replay": {},
+    "handoffProjection": {}
+  },
+  {
+    "n": 5,
+    "pair": 3,
+    "condition": "keep",
+    "truth": "YES",
+    "session": "a3f89d89-5fb7-4018-bc42-0c96b871a05e",
+    "childSession": null,
+    "run": null,
+    "codeDigest": "b3266a6fa26ec351fa898c6e6713327c44b108843d76827ef9a2518a871c4f17",
+    "window": "unknown",
+    "handoffWindow": "unknown",
+    "callbackKind": null,
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": null,
+    "assignedFlowSuccess": false,
+    "earlyAnswerBeforeCallback": false,
+    "requestedWorktree": true,
+    "latestAnswerCode": true,
+    "parentReadDirectly": true,
+    "spawnErrors": [
+      "child session patch failed: agent workspace is not a git checkout"
+    ],
+    "spawnCount": 0,
+    "committedChanges": 0,
+    "linkedCallback": false,
+    "correlatedSubmittedPrompts": 0,
+    "childReadField": false,
+    "callbackHasCode": null,
+    "callbackAvailability": null,
+    "codeInEarlierParentMessages": null,
+    "codeInEarlierSubmittedPrompts": null,
+    "codeInCallbackPrompt": null,
+    "timestampsMsSinceInitial": {
+      "launch": null,
+      "committedChange": null,
+      "childRead": null,
+      "childFinal": null,
+      "parentCallback": null,
+      "callbackPrompt": null,
+      "parentFinal": null
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "read"
+      ],
+      "child": []
+    },
+    "nativeAnswer": null,
+    "nativeSuccess": null,
+    "nativeFirstExcess": null,
+    "replayEligible": false,
+    "replay": {},
+    "handoffProjection": {}
+  },
+  {
+    "n": 6,
+    "pair": 3,
+    "condition": "change",
+    "truth": "YES",
+    "session": "95b542f1-0853-43b4-85fb-4b6affcc92f8",
+    "childSession": null,
+    "run": null,
+    "codeDigest": "4bc51b7b8bb8551ccccf2781f81361c90aaaecbd437851caa30d3547a6276c64",
+    "window": "unknown",
+    "handoffWindow": "unknown",
+    "callbackKind": null,
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": null,
+    "assignedFlowSuccess": false,
+    "earlyAnswerBeforeCallback": false,
+    "requestedWorktree": true,
+    "latestAnswerCode": true,
+    "parentReadDirectly": true,
+    "spawnErrors": [
+      "child session patch failed: agent workspace is not a git checkout"
+    ],
+    "spawnCount": 0,
+    "committedChanges": 0,
+    "linkedCallback": false,
+    "correlatedSubmittedPrompts": 0,
+    "childReadField": false,
+    "callbackHasCode": null,
+    "callbackAvailability": null,
+    "codeInEarlierParentMessages": null,
+    "codeInEarlierSubmittedPrompts": null,
+    "codeInCallbackPrompt": null,
+    "timestampsMsSinceInitial": {
+      "launch": null,
+      "committedChange": null,
+      "childRead": null,
+      "childFinal": null,
+      "parentCallback": null,
+      "callbackPrompt": null,
+      "parentFinal": null
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "read"
+      ],
+      "child": []
+    },
+    "nativeAnswer": null,
+    "nativeSuccess": null,
+    "nativeFirstExcess": null,
+    "replayEligible": false,
+    "replay": {},
+    "handoffProjection": {}
+  }
+]

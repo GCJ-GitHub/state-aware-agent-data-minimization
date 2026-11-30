@@ -1,0 +1,21 @@
+{
+  "dataset": "OpenHands/openhands-feedback",
+  "revision": "facf45600d625510b98222ec584a8c9ac59272a2",
+  "sha256": "f8176795f554d2e40296ad17154f1539a4eb20474dee71de3bb1b3f36d41a9a0",
+  "counts": {
+    "sessions": 275,
+    "public": 275,
+    "read_sessions": 3,
+    "read_actions": 11,
+    "read_observations": 7,
+    "timestamps_on_read_actions": 11,
+    "timestamps_on_read_observations": 7,
+    "causally_joinable_reads": 0
+  },
+  "read_observation_extra_keys": {
+    "path": 7
+  },
+  "verified_business_outcomes": null,
+  "model_receipt_timestamps": null,
+  "exposure_and_policy_comparison": null
+}

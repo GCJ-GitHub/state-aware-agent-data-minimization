@@ -1,0 +1,16 @@
+{
+  "primary": {
+    "independently_recounted": 50,
+    "verified_native_handoffs": 47,
+    "strict_wall_clock_write_hits": 0,
+    "possible_rounding_ties": 0,
+    "possible_writes_from_request_detection_to_enqueue": 0
+  },
+  "secondary": {
+    "independently_recounted": 114,
+    "verified_native_handoffs": null,
+    "strict_wall_clock_write_hits": null,
+    "possible_rounding_ties": null,
+    "possible_writes_from_request_detection_to_enqueue": null
+  }
+}

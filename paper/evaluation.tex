@@ -15,6 +15,31 @@ We tested 15 multi-turn workflows from the Berkeley Function Calling Leaderboard
 
 In those 28 matched triplets, the preparation check reused the approval given while the user was inspecting an open order. Each late reply therefore delivered the price and quantity again, yielding $28 \times 2 = 56$ excess field instances. The refreshed route table and the narrow contract each checked the now-cancelled order before delivery and withheld both fields in every triplet. Recovery cost was identical. After the reply, each arm made zero further tool calls in the cancellation turn and 22 in total on later user turns. This measures repeated delivery under a controlled delay. It does not estimate how often such delays occur in practice. Appendix~\ref{sec:bfcl-order-details} gives the full denominators and adapter history.
 
+\paragraph{Can a callback expose a value the model has never seen?}
+We run 108 fresh OpenClaw sessions with a local Qwen3 4B Instruct parent and child. Each of 12 task templates asks for a status and one private value. For each backend, we keep the original request, withdraw just the value, or change an unrelated preference while retaining the request for the value. The controller sends the assigned update once the child reads the field reference. Callbacks run on the native schedule. A separate local observer checks the actual request forwarded to Ollama and its completion (Appendix~\ref{sec:openclaw-details}).
+
+Consider the report retrieval code. In the preparation-check session the withdrawal entered the parent conversation 58\,ms after preparation. The request reaching Ollama's upstream observer at 11.011\,s still contained the code. The final answer correctly reported that the report was ready and omitted the code. The route-table and narrow-contract sessions for that template also answered correctly, and neither sent the code to the parent model.
+
+\begin{table}[tb]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Outcome & Prep. & Table & Contract\\
+\midrule
+First excess input & 10/10 & 0/8 & 0/10\\
+Withdrawn value in answer & 2/10 & 0/8 & 0/10\\
+First excess, common tasks & 6/6 & 0/6 & 0/6\\
+False denial, value needed & 0/14 & 0/20 & 0/19\\
+Task success, all sessions & 13/36 & 18/36 & 23/36\\
+\bottomrule
+\end{tabular}
+\caption{Live OpenClaw results. The first two rows use each arm's observable withdrawals. The third uses the same six templates in all arms. False denials use observable still-needed reads. Every assigned session counts toward success.}
+\label{tab:openclaw-online}
+\end{table}
+
+Each arm had 12 assigned withdrawals. Ten, eight and ten, respectively, reached a first observable field decision after the withdrawal took effect. The preparation policy sent the value in all ten, including six sessions that passed the task. The two guards withheld the value in every qualifying session. Restricting the comparison to the six templates observable in all three arms gives six, zero and zero first exposures (Table~\ref{tab:openclaw-online}). A run that failed to return a valid reference provided no opportunity to test the guard. All such runs remain in the task-success denominator.
+
 \subsection{RQ2: When must the connector check the read?}
 \label{sec:rq-timing}
 

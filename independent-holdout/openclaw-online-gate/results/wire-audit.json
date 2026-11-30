@@ -1,0 +1,33 @@
+{
+  "controllerElapsedMs": {
+    "prepare": {
+      "n": 36,
+      "p50": 53138.0,
+      "p95": 103481
+    },
+    "route": {
+      "n": 36,
+      "p50": 51008.5,
+      "p95": 93748
+    },
+    "contract": {
+      "n": 36,
+      "p50": 49827.5,
+      "p95": 117374
+    }
+  },
+  "counts": {
+    "parentRequests": 392,
+    "projections": 83,
+    "cases": 108,
+    "withdrawalOpportunities": 28,
+    "firstExcess": 10
+  },
+  "models": {
+    "qwen3:4b-instruct": 392
+  },
+  "terminalRequests": {
+    "200/done": 392
+  },
+  "exceptions": []
+}

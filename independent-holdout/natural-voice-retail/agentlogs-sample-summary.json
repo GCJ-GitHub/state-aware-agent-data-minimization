@@ -1,0 +1,12 @@
+{
+  "dataset": "risenlab/agentlogs",
+  "commit": "39d14cb6239243c5c1324dfc08a06b5cf3def613",
+  "source": "data/dataset-sample/agent_session_logs/part_00000_of_00001.parquet",
+  "sha256": "5c7ad0badfee05c12709605013e43c11fe4512405239b2cb2c66e8d2156732f3",
+  "log_rows": 458,
+  "sessions": 4,
+  "tool_entries": 40,
+  "tool_entries_with_call_id": 40,
+  "tool_entries_with_created": 0,
+  "dated_model_chunks": 416
+}

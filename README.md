@@ -10,7 +10,28 @@
 
 论文研究如何在原值进入模型前重验当前路线、步骤条件和字段必要性。读取被拒绝时，连接器在反馈中提供拒绝原因和可继续的选项。Agent 自行调用工具刷新状态、调整路线、复用仍有效的核验和已完成事项，或者在没有授权路线时安全停止。
 
-[论文 PDF 预览](paper/paper.pdf) · [PDF 直链](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX 源码](paper/paper.tex) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md)
+[论文 PDF 预览](paper/paper.pdf) · [PDF 直链](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX 主文件](paper/paper.tex) · [可独立编译的源码与图表 ZIP](paper/latex-source.zip) · [图 1 实验轨迹与离线复放](external-retail-study/README.md#引言中的回放轨迹) · [实验代码](external_retail_study.py) · [结果与计分](external-retail-study/REPORT.md)
+
+## 最新结果 · 用户撤回后，原值还会第一次进入模型吗？
+
+用户先问“报告好了吗？也告诉我领取码”，随后改成“只告诉我报告好了没有”。三组最终都答对并省略了领取码。只在查询准备时检查的那组，在撤回生效约 11 秒后仍把领取码送入模型。观察最终答案会漏掉这次暴露。[三组逐步轨迹](independent-holdout/openclaw-online-gate/example.md)
+
+在本机 OpenClaw 和 Ollama 的 Qwen3 4B Instruct 上，12 种任务各覆盖保持请求、只撤回原值、只改无关偏好三种情况，三种后端各运行一次，共 108 个会话。控制器在读准备后提交预写的用户更新，回包按 OpenClaw 原生时序到达。独立观测器按请求编号核对了 392 次送往父模型的请求及 Ollama 完成响应。
+
+| 指标 | 读准备时检查 | 交付前刷新路线表 | 窄绑定契约 |
+| --- | ---: | ---: | ---: |
+| 撤回后首次将原值送进模型 / 可判断的撤回 | 10/10 | 0/8 | 0/10 |
+| 最终回答也出现原值 / 可判断的撤回 | 2/10 | 0/8 | 0/10 |
+| 三组共同可判断的 6 个任务中首次多给 | 6/6 | 0/6 | 0/6 |
+| 原值仍需要时误拒 / 可判断的必要读取 | 0/14 | 0/20 | 0/19 |
+| 任务成功 / 全部分派 | 13/36 | 18/36 | 23/36 |
+| 父、子工具调用合计 | 84 | 89 | 82 |
+
+每组各分派 12 次撤回。只有更新在交付前生效、原值此前未见、工具返回有效引用且模型请求得到完成响应的会话，才进入首次暴露的分母。准备时检查组有 **6 单任务办对、最终省略原值，模型仍收到它**。每格只运行一次，工具启动失败和状态答错次数也有差异，因此成功率差值仅描述本轮运行。两种交付前方案在拦截效果上持平。
+
+[论文 PDF，第 6 页表 1](paper/paper.pdf#page=6) · [完整报告与开销](independent-holdout/openclaw-online-gate/results/RESULTS.md) · [脱敏逐单数据](independent-holdout/openclaw-online-gate/results/cases.json) · [冻结方案、代码与离线复核](independent-holdout/openclaw-online-gate/README.md) · [下一步与证据边界](docs/LATEST_RESULTS.md)
+
+公开轨迹提供了另一条边界。两批零售轨迹的成功任务分别有 35 和 42 次目标地址读取，期间均未观察到同单状态写入。Trace Commons 有一次用户换路线后旧任务才通知，通知只带状态和输出位置。WildClawBench 抽取的 20 个任务没有用户中途改口。生产环境中首次多给的频率仍待测量。[零售自然时序](independent-holdout/natural-voice-retail/README.md) · [公开后台通知](independent-holdout/natural-background-callbacks/README.md) · [WildClawBench 筛查](independent-holdout/wildclaw-callback-screen/README.md) · [OpenClaw 先导实验](independent-holdout/openclaw-pickup-pilot/README.md)
 
 ## 从图 1 到四项交付前检查
 
@@ -29,7 +50,7 @@
 
 1. **定义交付时的字段必要性。** 把授权、路线偏好、当前状态和步骤前置条件统一到连接器的读取判定。
 2. **实现两种后端与同一条恢复路径。** 可组合路线表和契约后端都能在原值交付前刷新并校验。窄绑定契约保留授权撤回代数和所需字段版本，当前路线仍在交付前检查。两种后端均由 Agent 自行恢复。
-3. **测量减曝效果和恢复代价。** 两个模型及 τ-bench 零售工具环境复现了交付校验的效果。在直接对照中，两种后端都做到零多读。Qwen4-Max 强基线中，仅证据版本变化而路线仍合法时，版本绑定额外触发 90 次读拒绝，增加 360 次业务结束前的工具调用。
+3. **独立测量原值进入模型、最终披露和恢复代价。** OpenClaw 在父模型入口观测首次暴露，BFCL 在官方判对的任务上测量重复交付。 两个模型及 τ-bench 零售工具环境复现了交付校验的效果。在直接对照中，两种后端都做到零多读。Qwen4-Max 强基线中，仅证据版本变化而路线仍合法时，版本绑定额外触发 90 次读拒绝，增加 360 次业务结束前的工具调用。
 
 ## 实验正文的三个问题
 
@@ -59,7 +80,7 @@
 
 在五道 Gaia2 公开任务上跑了 **45 次 Qwen4-Max 对照**，保留原生取消事件和业务判分，三组共用挂起回包适配。五个三组都命中窗口的匹配对照里，读准备时检查放行 **2 次旧值**，交付前路线表和窄契约均为 **0 次**。三组均保留仍在当前路线范围内的三个商品 ID。读准备组全量观测到的三次旧值交付都发生在失败运行里，四次成功都未命中窗口。RQ1 中的 τ-bench 退货与 BFCL 撤单对照补上了成功工作流内的多读证据。
 
-[实验报告与完整分母](independent-holdout/gaia2/async-delivery-holdout/REPORT.md) · [运行、冻结和复核](independent-holdout/gaia2/async-delivery-holdout/README.md) · [逐次结果](independent-holdout/gaia2/async-delivery-holdout/results.jsonl) · [论文附录 A.4](paper/async-gaia-details.tex)
+[实验报告与完整分母](independent-holdout/gaia2/async-delivery-holdout/REPORT.md) · [运行、冻结和复核](independent-holdout/gaia2/async-delivery-holdout/README.md) · [逐次结果](independent-holdout/gaia2/async-delivery-holdout/results.jsonl) · [论文附录 A.6](paper/async-gaia-details.tex)
 
 ## 讨论与结论
 

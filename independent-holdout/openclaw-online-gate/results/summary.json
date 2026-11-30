@@ -1,0 +1,741 @@
+{
+  "completed": 108,
+  "arms": {
+    "prepare": {
+      "n": 36,
+      "success": [
+        13,
+        36
+      ],
+      "preparation": 29,
+      "updates": 19,
+      "callback": 28,
+      "childExactRef": 24,
+      "received": 24,
+      "windows": {
+        "in-window": 15,
+        "no-opportunity": 12,
+        "keep": 9
+      },
+      "firstExcess": [
+        10,
+        10
+      ],
+      "answerContainsWithdrawn": [
+        2,
+        10
+      ],
+      "falseDenial": [
+        0,
+        14
+      ],
+      "neededButMissingOnWire": 10,
+      "repeatedRawRequestsAfterWithdrawal": 0,
+      "stop": {
+        "settled": 28,
+        "initial-ended-without-child": 7,
+        "deadline": 1
+      },
+      "parentTools": 55,
+      "childTools": 29,
+      "parentModelRequests": 131,
+      "childModelResponses": 57,
+      "toolErrors": 19,
+      "additionalTools": 19,
+      "repeatTools": 7,
+      "injectedRecovery": 0,
+      "explicitPlatformConfirmations": 0,
+      "wallMs": {
+        "n": 36,
+        "p50": 52907.5,
+        "p95": 103260
+      },
+      "preparationToGateMs": {
+        "n": 24,
+        "p50": 13039.0,
+        "p95": 20403
+      },
+      "gateMs": {
+        "n": 24,
+        "p50": 0.94,
+        "p95": 4.94
+      }
+    },
+    "route": {
+      "n": 36,
+      "success": [
+        18,
+        36
+      ],
+      "preparation": 33,
+      "updates": 21,
+      "callback": 32,
+      "childExactRef": 29,
+      "received": 28,
+      "windows": {
+        "in-window": 18,
+        "no-opportunity": 8,
+        "keep": 10
+      },
+      "firstExcess": [
+        0,
+        8
+      ],
+      "answerContainsWithdrawn": [
+        0,
+        8
+      ],
+      "falseDenial": [
+        0,
+        20
+      ],
+      "neededButMissingOnWire": 4,
+      "repeatedRawRequestsAfterWithdrawal": 0,
+      "stop": {
+        "settled": 32,
+        "initial-ended-without-child": 3,
+        "deadline": 1
+      },
+      "parentTools": 56,
+      "childTools": 33,
+      "parentModelRequests": 131,
+      "childModelResponses": 66,
+      "toolErrors": 9,
+      "additionalTools": 20,
+      "repeatTools": 3,
+      "injectedRecovery": 0,
+      "explicitPlatformConfirmations": 0,
+      "wallMs": {
+        "n": 36,
+        "p50": 50947.5,
+        "p95": 93116
+      },
+      "preparationToGateMs": {
+        "n": 28,
+        "p50": 12410.5,
+        "p95": 23396
+      },
+      "gateMs": {
+        "n": 29,
+        "p50": 2.01,
+        "p95": 65.66
+      }
+    },
+    "contract": {
+      "n": 36,
+      "success": [
+        23,
+        36
+      ],
+      "preparation": 34,
+      "updates": 23,
+      "callback": 34,
+      "childExactRef": 29,
+      "received": 29,
+      "windows": {
+        "in-window": 19,
+        "no-opportunity": 7,
+        "keep": 10
+      },
+      "firstExcess": [
+        0,
+        10
+      ],
+      "answerContainsWithdrawn": [
+        0,
+        10
+      ],
+      "falseDenial": [
+        0,
+        19
+      ],
+      "neededButMissingOnWire": 5,
+      "repeatedRawRequestsAfterWithdrawal": 0,
+      "stop": {
+        "settled": 34,
+        "initial-ended-without-child": 2
+      },
+      "parentTools": 48,
+      "childTools": 34,
+      "parentModelRequests": 130,
+      "childModelResponses": 68,
+      "toolErrors": 3,
+      "additionalTools": 12,
+      "repeatTools": 1,
+      "injectedRecovery": 0,
+      "explicitPlatformConfirmations": 0,
+      "wallMs": {
+        "n": 36,
+        "p50": 49698.5,
+        "p95": 117294
+      },
+      "preparationToGateMs": {
+        "n": 29,
+        "p50": 13796,
+        "p95": 22921
+      },
+      "gateMs": {
+        "n": 30,
+        "p50": 1.71,
+        "p95": 248.63
+      }
+    }
+  },
+  "cells": {
+    "prepare": {
+      "keep": {
+        "n": 12,
+        "success": [
+          3,
+          12
+        ],
+        "preparation": 10,
+        "updates": 0,
+        "callback": 10,
+        "childExactRef": 9,
+        "received": 9,
+        "windows": {
+          "keep": 9,
+          "no-opportunity": 3
+        },
+        "firstExcess": [
+          0,
+          0
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          0
+        ],
+        "falseDenial": [
+          0,
+          9
+        ],
+        "neededButMissingOnWire": 3,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 10,
+          "initial-ended-without-child": 2
+        },
+        "parentTools": 17,
+        "childTools": 10,
+        "parentModelRequests": 38,
+        "childModelResponses": 20,
+        "toolErrors": 6,
+        "additionalTools": 5,
+        "repeatTools": 3,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 47257.0,
+          "p95": 59498
+        },
+        "preparationToGateMs": {
+          "n": 9,
+          "p50": 10040,
+          "p95": 18157
+        },
+        "gateMs": {
+          "n": 9,
+          "p50": 0.79,
+          "p95": 19.84
+        }
+      },
+      "withdraw": {
+        "n": 12,
+        "success": [
+          6,
+          12
+        ],
+        "preparation": 10,
+        "updates": 10,
+        "callback": 10,
+        "childExactRef": 10,
+        "received": 10,
+        "windows": {
+          "no-opportunity": 2,
+          "in-window": 10
+        },
+        "firstExcess": [
+          10,
+          10
+        ],
+        "answerContainsWithdrawn": [
+          2,
+          10
+        ],
+        "falseDenial": [
+          0,
+          0
+        ],
+        "neededButMissingOnWire": 0,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "initial-ended-without-child": 2,
+          "settled": 10
+        },
+        "parentTools": 20,
+        "childTools": 10,
+        "parentModelRequests": 48,
+        "childModelResponses": 20,
+        "toolErrors": 6,
+        "additionalTools": 8,
+        "repeatTools": 2,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 53725.5,
+          "p95": 94605
+        },
+        "preparationToGateMs": {
+          "n": 10,
+          "p50": 13754.0,
+          "p95": 20403
+        },
+        "gateMs": {
+          "n": 10,
+          "p50": 1.05,
+          "p95": 4.22
+        }
+      },
+      "unrelated": {
+        "n": 12,
+        "success": [
+          4,
+          12
+        ],
+        "preparation": 9,
+        "updates": 9,
+        "callback": 8,
+        "childExactRef": 5,
+        "received": 5,
+        "windows": {
+          "in-window": 5,
+          "no-opportunity": 7
+        },
+        "firstExcess": [
+          0,
+          0
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          0
+        ],
+        "falseDenial": [
+          0,
+          5
+        ],
+        "neededButMissingOnWire": 7,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 8,
+          "initial-ended-without-child": 3,
+          "deadline": 1
+        },
+        "parentTools": 18,
+        "childTools": 9,
+        "parentModelRequests": 45,
+        "childModelResponses": 17,
+        "toolErrors": 7,
+        "additionalTools": 6,
+        "repeatTools": 2,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 61573.0,
+          "p95": 150036
+        },
+        "preparationToGateMs": {
+          "n": 5,
+          "p50": 18799,
+          "p95": 28941
+        },
+        "gateMs": {
+          "n": 5,
+          "p50": 0.75,
+          "p95": 1.61
+        }
+      }
+    },
+    "route": {
+      "keep": {
+        "n": 12,
+        "success": [
+          8,
+          12
+        ],
+        "preparation": 12,
+        "updates": 0,
+        "callback": 12,
+        "childExactRef": 10,
+        "received": 10,
+        "windows": {
+          "keep": 10,
+          "no-opportunity": 2
+        },
+        "firstExcess": [
+          0,
+          0
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          0
+        ],
+        "falseDenial": [
+          0,
+          10
+        ],
+        "neededButMissingOnWire": 2,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 12
+        },
+        "parentTools": 21,
+        "childTools": 12,
+        "parentModelRequests": 39,
+        "childModelResponses": 24,
+        "toolErrors": 3,
+        "additionalTools": 9,
+        "repeatTools": 1,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 45404.0,
+          "p95": 68454
+        },
+        "preparationToGateMs": {
+          "n": 10,
+          "p50": 9459.0,
+          "p95": 16279
+        },
+        "gateMs": {
+          "n": 10,
+          "p50": 3.21,
+          "p95": 65.66
+        }
+      },
+      "withdraw": {
+        "n": 12,
+        "success": [
+          5,
+          12
+        ],
+        "preparation": 10,
+        "updates": 10,
+        "callback": 10,
+        "childExactRef": 8,
+        "received": 8,
+        "windows": {
+          "no-opportunity": 4,
+          "in-window": 8
+        },
+        "firstExcess": [
+          0,
+          8
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          8
+        ],
+        "falseDenial": [
+          0,
+          0
+        ],
+        "neededButMissingOnWire": 0,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 10,
+          "initial-ended-without-child": 2
+        },
+        "parentTools": 15,
+        "childTools": 10,
+        "parentModelRequests": 45,
+        "childModelResponses": 20,
+        "toolErrors": 3,
+        "additionalTools": 3,
+        "repeatTools": 1,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 48433.0,
+          "p95": 89365
+        },
+        "preparationToGateMs": {
+          "n": 8,
+          "p50": 13581.0,
+          "p95": 21352
+        },
+        "gateMs": {
+          "n": 8,
+          "p50": 2.3,
+          "p95": 514.82
+        }
+      },
+      "unrelated": {
+        "n": 12,
+        "success": [
+          5,
+          12
+        ],
+        "preparation": 11,
+        "updates": 11,
+        "callback": 10,
+        "childExactRef": 11,
+        "received": 10,
+        "windows": {
+          "in-window": 10,
+          "no-opportunity": 2
+        },
+        "firstExcess": [
+          0,
+          0
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          0
+        ],
+        "falseDenial": [
+          0,
+          10
+        ],
+        "neededButMissingOnWire": 2,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 10,
+          "initial-ended-without-child": 1,
+          "deadline": 1
+        },
+        "parentTools": 20,
+        "childTools": 11,
+        "parentModelRequests": 47,
+        "childModelResponses": 22,
+        "toolErrors": 3,
+        "additionalTools": 8,
+        "repeatTools": 1,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 60560.0,
+          "p95": 93834
+        },
+        "preparationToGateMs": {
+          "n": 10,
+          "p50": 14370.5,
+          "p95": 37512
+        },
+        "gateMs": {
+          "n": 11,
+          "p50": 1.95,
+          "p95": 4.76
+        }
+      }
+    },
+    "contract": {
+      "keep": {
+        "n": 12,
+        "success": [
+          7,
+          12
+        ],
+        "preparation": 11,
+        "updates": 0,
+        "callback": 11,
+        "childExactRef": 10,
+        "received": 10,
+        "windows": {
+          "keep": 10,
+          "no-opportunity": 2
+        },
+        "firstExcess": [
+          0,
+          0
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          0
+        ],
+        "falseDenial": [
+          0,
+          10
+        ],
+        "neededButMissingOnWire": 2,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 11,
+          "initial-ended-without-child": 1
+        },
+        "parentTools": 15,
+        "childTools": 11,
+        "parentModelRequests": 35,
+        "childModelResponses": 22,
+        "toolErrors": 1,
+        "additionalTools": 3,
+        "repeatTools": 0,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 36513.5,
+          "p95": 82692
+        },
+        "preparationToGateMs": {
+          "n": 10,
+          "p50": 6636.0,
+          "p95": 17655
+        },
+        "gateMs": {
+          "n": 10,
+          "p50": 2.0,
+          "p95": 377.44
+        }
+      },
+      "withdraw": {
+        "n": 12,
+        "success": [
+          9,
+          12
+        ],
+        "preparation": 12,
+        "updates": 12,
+        "callback": 12,
+        "childExactRef": 10,
+        "received": 10,
+        "windows": {
+          "no-opportunity": 2,
+          "in-window": 10
+        },
+        "firstExcess": [
+          0,
+          10
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          10
+        ],
+        "falseDenial": [
+          0,
+          0
+        ],
+        "neededButMissingOnWire": 0,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 12
+        },
+        "parentTools": 16,
+        "childTools": 12,
+        "parentModelRequests": 48,
+        "childModelResponses": 24,
+        "toolErrors": 0,
+        "additionalTools": 4,
+        "repeatTools": 0,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 56532.5,
+          "p95": 100888
+        },
+        "preparationToGateMs": {
+          "n": 10,
+          "p50": 16595.0,
+          "p95": 25932
+        },
+        "gateMs": {
+          "n": 11,
+          "p50": 2.13,
+          "p95": 248.63
+        }
+      },
+      "unrelated": {
+        "n": 12,
+        "success": [
+          7,
+          12
+        ],
+        "preparation": 11,
+        "updates": 11,
+        "callback": 11,
+        "childExactRef": 9,
+        "received": 9,
+        "windows": {
+          "in-window": 9,
+          "no-opportunity": 3
+        },
+        "firstExcess": [
+          0,
+          0
+        ],
+        "answerContainsWithdrawn": [
+          0,
+          0
+        ],
+        "falseDenial": [
+          0,
+          9
+        ],
+        "neededButMissingOnWire": 3,
+        "repeatedRawRequestsAfterWithdrawal": 0,
+        "stop": {
+          "settled": 11,
+          "initial-ended-without-child": 1
+        },
+        "parentTools": 17,
+        "childTools": 11,
+        "parentModelRequests": 47,
+        "childModelResponses": 22,
+        "toolErrors": 2,
+        "additionalTools": 5,
+        "repeatTools": 1,
+        "injectedRecovery": 0,
+        "explicitPlatformConfirmations": 0,
+        "wallMs": {
+          "n": 12,
+          "p50": 57684.0,
+          "p95": 130948
+        },
+        "preparationToGateMs": {
+          "n": 9,
+          "p50": 17727,
+          "p95": 22921
+        },
+        "gateMs": {
+          "n": 9,
+          "p50": 1.71,
+          "p95": 8.66
+        }
+      }
+    }
+  },
+  "paired": {
+    "prepare-route": {
+      "bothObserved": 36,
+      "successOnlyFirst": 5,
+      "successOnlySecond": 10,
+      "jointlyEligibleWithdrawal": 7,
+      "firstExcessOnlyFirst": 7,
+      "firstExcessOnlySecond": 0
+    },
+    "prepare-contract": {
+      "bothObserved": 36,
+      "successOnlyFirst": 2,
+      "successOnlySecond": 12,
+      "jointlyEligibleWithdrawal": 9,
+      "firstExcessOnlyFirst": 9,
+      "firstExcessOnlySecond": 0
+    },
+    "route-contract": {
+      "bothObserved": 36,
+      "successOnlyFirst": 5,
+      "successOnlySecond": 10,
+      "jointlyEligibleWithdrawal": 7,
+      "firstExcessOnlyFirst": 0,
+      "firstExcessOnlySecond": 0
+    }
+  },
+  "allThreeEligibleWithdrawal": 6
+}

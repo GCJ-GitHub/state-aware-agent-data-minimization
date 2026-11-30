@@ -1,0 +1,70 @@
+{
+  "source_revision": "112ebd4d03ce852b00e935d523107c3d0c9a65bf",
+  "sessions_examined": 28,
+  "sessions_with_jobs": 7,
+  "raw_trace_records": 17991,
+  "primary_and_supplement": {
+    "primary": {
+      "background_jobs": 27,
+      "linked_model_contexts": 21,
+      "without_linked_terminal_callback": 6,
+      "direct_notification": 8,
+      "attachment": 13,
+      "post_reroute_callbacks": 0,
+      "with_intervening_turns": 2,
+      "echo_only": 21
+    },
+    "powershell": {
+      "background_jobs": 13,
+      "linked_model_contexts": 11,
+      "without_linked_terminal_callback": 2,
+      "direct_notification": 5,
+      "attachment": 6,
+      "post_reroute_callbacks": 1,
+      "with_intervening_turns": 2,
+      "echo_only": 11
+    }
+  },
+  "combined": {
+    "background_jobs": 40,
+    "linked_model_contexts": 32,
+    "without_linked_terminal_callback": 8,
+    "direct_notification": 13,
+    "attachment": 19,
+    "post_reroute_callbacks": 1,
+    "with_intervening_turns": 4,
+    "echo_only": 32
+  },
+  "native_notification_records": {
+    "queue-operation": 33,
+    "attachment": 19,
+    "user": 13
+  },
+  "archived_callback_level_scores": {
+    "prepare": {
+      "first_delivered": 0,
+      "first_withheld": 0,
+      "repeated_delivered": 0,
+      "repeated_withheld": 0,
+      "unknown": 0
+    },
+    "delivery_route": {
+      "first_delivered": 0,
+      "first_withheld": 0,
+      "repeated_delivered": 0,
+      "repeated_withheld": 0,
+      "unknown": 0
+    },
+    "narrow_contract": {
+      "first_delivered": 0,
+      "first_withheld": 0,
+      "repeated_delivered": 0,
+      "repeated_withheld": 0,
+      "unknown": 0
+    }
+  },
+  "at_risk_first_value_opportunities": 0,
+  "preventable_fraction": null,
+  "exactly_linked_terminal_notices": 32,
+  "independent_xml_structure_verified": true
+}

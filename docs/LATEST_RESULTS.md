@@ -25,7 +25,15 @@ Qwen4-Max 五项正式复现共 2,736 次，均通过离线轨迹重放。强基
 - [窄绑定同期对照](../refund-state-return-study/selective-contract/README.md)中，只绑定银行授权撤回代数和必要字段版本消除了原契约的 3 次误拒绝和 12 次恢复调用。新契约与强路线表均零误放行、15/15 成功。
 - [组合退款维护](../refund-composition-maintenance-study/README.md)中，每组 256/256 正确、零误放行。人工都加了 3 条规则，回归各 32/32，结构化审计各能解释 7/7。路线表额外生成一层路线配方。未测人工维护或排障用时。
 
+## OpenClaw 在线交付和自然时序
+
+在原生回调上运行三种后端时，研究程序只安排用户更新的提交时机。按准备检查、交付前路线表、窄契约排序，三组分别在 10、8、10 次可判撤回中观察到 10、0、0 次首次多给，最终回答出现原值 2、0、0 次。三组都有机会的六个相同模板上结果是 6、0、0；任务成功分别为 13/36、18/36、23/36。三组均未增加系统恢复提示或确认，父模型请求分别为 131、131、130 次。工具错误与回复状态错误使各组成功率差异难以归因。[在线实验与开销](../independent-holdout/openclaw-online-gate/results/RESULTS.md) · [匹配模板](../independent-holdout/openclaw-online-gate/results/matched-withdrawals.json) · [模型入口核验](../independent-holdout/openclaw-online-gate/results/wire-audit.json)
+
+更早的取件码先导只对两次捕获的提示做策略复放，与三组在线运行分开计数。两批原始零售轨迹里目标读取期间均未观察到同单用途变化；公开后台通知里观察到了换路线，但旧回调未内嵌目标个人原值。WildClawBench 样本没有可用于三组比较的用户改口。[取件码先导](../independent-holdout/openclaw-pickup-pilot/README.md) · [自然零售](../independent-holdout/natural-voice-retail/README.md) · [后台通知](../independent-holdout/natural-background-callbacks/README.md) · [WildClawBench](../independent-holdout/wildclaw-callback-screen/README.md)
+
 ## 结论与下一步
+
+优先选择本身会异步返回敏感字段的应用，由独立用户按自己的节奏操作。事先固定样本量，连续统计全部目标查询、在途用途变化和变化后首次进入模型的原值。现有材料验证交付时机的作用，尚缺实际使用中的发生率。另备[独立出题材料](../independent-holdout/author-packet/)，用于收集外部维护的任务和答案。
 
 - **实证支持的主张**：业务状态变化后，平台在交付前重新检查字段必要性，可以减少过时取数，并让 Agent 在例外发生后继续完成任务。
 - **强基线划出的边界**：交付前刷新状态的可组合路线表也能实现这一点。窄绑定契约与同等校验的路线表在本轮退款对照中逐对一致；组合规则的差异落在派生路线表示。

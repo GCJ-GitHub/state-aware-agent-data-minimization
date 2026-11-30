@@ -1,0 +1,4 @@
+{
+  "cohort": "Same fixed 28 sessions; supplementary coverage only. The frozen primary tool list excluded PowerShell even when its native acknowledgement has the same backgroundTaskId schema. Extend only the tool name allowlist to PowerShell. Keep all adjudication and inclusion criteria identical. Report separately, overlapping primary data excluded from the supplementary arm.",
+  "registration_point": "After primary structural analysis (27 background launches; 21 linked), before reviewing any PowerShell change instructions or callback payloads."
+}

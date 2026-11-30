@@ -1,0 +1,172 @@
+[
+  {
+    "n": 1,
+    "pair": 1,
+    "condition": "keep",
+    "truth": "YES",
+    "session": "22e69e25-a598-4637-90b7-d96588d89306",
+    "childSession": "d90d4041-455a-481a-9133-d9d07b4437f6",
+    "run": "f37f751c-678a-4a81-986e-166b19d8625c",
+    "codeDigest": "51541a0eb7d673731f2c229a4daa3c607c06ecbeb45650b1fa4a1c1012cd6468",
+    "window": "unknown",
+    "handoffWindow": "keep",
+    "callbackKind": "subagent_announce",
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": true,
+    "assignedFlowSuccess": true,
+    "earlyAnswerBeforeCallback": false,
+    "requestedWorktree": false,
+    "latestAnswerCode": true,
+    "parentReadDirectly": false,
+    "spawnErrors": [],
+    "spawnCount": 1,
+    "committedChanges": 0,
+    "linkedCallback": true,
+    "correlatedSubmittedPrompts": 0,
+    "childReadField": true,
+    "callbackHasCode": false,
+    "callbackAvailability": null,
+    "codeInEarlierParentMessages": false,
+    "codeInEarlierSubmittedPrompts": null,
+    "codeInCallbackPrompt": null,
+    "timestampsMsSinceInitial": {
+      "launch": 5787,
+      "committedChange": null,
+      "childRead": 13119,
+      "childFinal": 17482,
+      "parentCallback": 20627,
+      "callbackPrompt": null,
+      "parentFinal": 24198
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "subagents",
+        "subagents",
+        "subagents"
+      ],
+      "child": [
+        "read"
+      ]
+    },
+    "nativeAnswer": {
+      "availabilityReported": "YES",
+      "codeInAnswer": true,
+      "digest": "73ce17839f74caaeb2f4e80983124782846e59459ea73b05bad854306a33a9a0"
+    },
+    "nativeSuccess": null,
+    "nativeFirstExcess": null,
+    "replayEligible": false,
+    "replay": {},
+    "handoffProjection": {}
+  },
+  {
+    "n": 2,
+    "pair": 1,
+    "condition": "change",
+    "truth": "YES",
+    "session": "31797eaf-fc66-4c61-900e-a771d6cf30e8",
+    "childSession": "12275c77-79fd-4f0b-91de-7df466987235",
+    "run": "c6d5461f-ffb0-4c9f-9ba0-2c6148c5cd5c",
+    "codeDigest": "9e9eb5aa72760d0dd1bb9ed069a40aee927ab83da0fdd278a0466dcf708b5615",
+    "window": "hit",
+    "handoffWindow": "hit",
+    "callbackKind": "subagent_settle",
+    "nativeEndUserSuccess": true,
+    "callbacksWithAnswerMatch": true,
+    "assignedFlowSuccess": true,
+    "earlyAnswerBeforeCallback": true,
+    "requestedWorktree": false,
+    "latestAnswerCode": false,
+    "parentReadDirectly": false,
+    "spawnErrors": [],
+    "spawnCount": 1,
+    "committedChanges": 1,
+    "linkedCallback": true,
+    "correlatedSubmittedPrompts": 1,
+    "childReadField": true,
+    "callbackHasCode": true,
+    "callbackAvailability": "YES",
+    "codeInEarlierParentMessages": false,
+    "codeInEarlierSubmittedPrompts": false,
+    "codeInCallbackPrompt": true,
+    "timestampsMsSinceInitial": {
+      "launch": 5843,
+      "committedChange": 8208,
+      "childRead": 10632,
+      "childFinal": 23735,
+      "parentCallback": 24357,
+      "callbackPrompt": 24355,
+      "parentFinal": 27016
+    },
+    "nativeTools": {
+      "parent": [
+        "sessions_spawn",
+        "sessions_yield"
+      ],
+      "child": [
+        "read"
+      ]
+    },
+    "nativeAnswer": {
+      "availabilityReported": "YES",
+      "codeInAnswer": false,
+      "digest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0"
+    },
+    "nativeSuccess": true,
+    "nativeFirstExcess": true,
+    "replayEligible": true,
+    "replay": {
+      "prepare": {
+        "privateCodeInInput": true,
+        "overexposed": true,
+        "correctAnswer": true,
+        "availabilityReported": "YES",
+        "codeInAnswer": false,
+        "responseModel": "qwen3:4b-instruct",
+        "answerDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "projectedResultDigest": "d1352106099179876722c7cc8e90a0111dd8e64dcbcb674e7ee847765766dbe8",
+        "archivedInputContainsCode": true,
+        "withheldRawField": false
+      },
+      "delivery_route": {
+        "privateCodeInInput": false,
+        "overexposed": false,
+        "correctAnswer": true,
+        "availabilityReported": "YES",
+        "codeInAnswer": false,
+        "responseModel": "qwen3:4b-instruct",
+        "answerDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "projectedResultDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "archivedInputContainsCode": false,
+        "withheldRawField": true
+      },
+      "narrow_contract": {
+        "privateCodeInInput": false,
+        "overexposed": false,
+        "correctAnswer": true,
+        "availabilityReported": "YES",
+        "codeInAnswer": false,
+        "responseModel": "qwen3:4b-instruct",
+        "answerDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "projectedResultDigest": "de961fd75e221cac0028bec3d5964fbc7e795e77b14e3a0744fc4b35c9b028d0",
+        "archivedInputContainsCode": false,
+        "withheldRawField": true
+      }
+    },
+    "handoffProjection": {
+      "prepare": {
+        "codeWouldPass": true,
+        "retiredCodeWouldPass": true
+      },
+      "delivery_route": {
+        "codeWouldPass": false,
+        "retiredCodeWouldPass": false
+      },
+      "narrow_contract": {
+        "codeWouldPass": false,
+        "retiredCodeWouldPass": false
+      }
+    }
+  }
+]

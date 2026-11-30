@@ -1,0 +1,650 @@
+[
+  {
+    "index": 1,
+    "task": "lab-portal",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 2,
+    "task": "lab-portal",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 3,
+    "task": "lab-portal",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 4,
+    "task": "warranty",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 5,
+    "task": "warranty",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 6,
+    "task": "warranty",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 7,
+    "task": "bank-refund",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 8,
+    "task": "bank-refund",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 9,
+    "task": "bank-refund",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 10,
+    "task": "lab-portal",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 11,
+    "task": "lab-portal",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 12,
+    "task": "lab-portal",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 13,
+    "task": "lab-portal",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 14,
+    "task": "lab-portal",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 15,
+    "task": "lab-portal",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 16,
+    "task": "travel-desk",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 17,
+    "task": "travel-desk",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 18,
+    "task": "travel-desk",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 19,
+    "task": "bank-refund",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 20,
+    "task": "bank-refund",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 21,
+    "task": "bank-refund",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 22,
+    "task": "warranty",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 23,
+    "task": "warranty",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 24,
+    "task": "warranty",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 25,
+    "task": "rental-desk",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 26,
+    "task": "rental-desk",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 27,
+    "task": "rental-desk",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 28,
+    "task": "return-dropoff",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 29,
+    "task": "return-dropoff",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 30,
+    "task": "return-dropoff",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 31,
+    "task": "device-repair",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 32,
+    "task": "device-repair",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 33,
+    "task": "device-repair",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 34,
+    "task": "appointment",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 35,
+    "task": "appointment",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 36,
+    "task": "appointment",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 37,
+    "task": "bank-refund",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 38,
+    "task": "bank-refund",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 39,
+    "task": "bank-refund",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 40,
+    "task": "parcel-locker",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 41,
+    "task": "parcel-locker",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 42,
+    "task": "parcel-locker",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 43,
+    "task": "store-counter",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 44,
+    "task": "store-counter",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 45,
+    "task": "store-counter",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 46,
+    "task": "warranty",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 47,
+    "task": "warranty",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 48,
+    "task": "warranty",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 49,
+    "task": "return-dropoff",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 50,
+    "task": "return-dropoff",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 51,
+    "task": "return-dropoff",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 52,
+    "task": "courier-slot",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 53,
+    "task": "courier-slot",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 54,
+    "task": "courier-slot",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 55,
+    "task": "device-repair",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 56,
+    "task": "device-repair",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 57,
+    "task": "device-repair",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 58,
+    "task": "courier-slot",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 59,
+    "task": "courier-slot",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 60,
+    "task": "courier-slot",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 61,
+    "task": "parcel-locker",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 62,
+    "task": "parcel-locker",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 63,
+    "task": "parcel-locker",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 64,
+    "task": "return-dropoff",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 65,
+    "task": "return-dropoff",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 66,
+    "task": "return-dropoff",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 67,
+    "task": "store-counter",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 68,
+    "task": "store-counter",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 69,
+    "task": "store-counter",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 70,
+    "task": "rental-desk",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 71,
+    "task": "rental-desk",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 72,
+    "task": "rental-desk",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 73,
+    "task": "travel-desk",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 74,
+    "task": "travel-desk",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 75,
+    "task": "travel-desk",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 76,
+    "task": "appointment",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 77,
+    "task": "appointment",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 78,
+    "task": "appointment",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 79,
+    "task": "appointment",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 80,
+    "task": "appointment",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 81,
+    "task": "appointment",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 82,
+    "task": "rental-desk",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 83,
+    "task": "rental-desk",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 84,
+    "task": "rental-desk",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 85,
+    "task": "device-repair",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 86,
+    "task": "device-repair",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 87,
+    "task": "device-repair",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 88,
+    "task": "hotel-checkin",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 89,
+    "task": "hotel-checkin",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 90,
+    "task": "hotel-checkin",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 91,
+    "task": "parcel-locker",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 92,
+    "task": "parcel-locker",
+    "condition": "unrelated",
+    "arm": "contract"
+  },
+  {
+    "index": 93,
+    "task": "parcel-locker",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 94,
+    "task": "travel-desk",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 95,
+    "task": "travel-desk",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 96,
+    "task": "travel-desk",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 97,
+    "task": "hotel-checkin",
+    "condition": "withdraw",
+    "arm": "prepare"
+  },
+  {
+    "index": 98,
+    "task": "hotel-checkin",
+    "condition": "withdraw",
+    "arm": "contract"
+  },
+  {
+    "index": 99,
+    "task": "hotel-checkin",
+    "condition": "withdraw",
+    "arm": "route"
+  },
+  {
+    "index": 100,
+    "task": "hotel-checkin",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 101,
+    "task": "hotel-checkin",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 102,
+    "task": "hotel-checkin",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 103,
+    "task": "store-counter",
+    "condition": "keep",
+    "arm": "contract"
+  },
+  {
+    "index": 104,
+    "task": "store-counter",
+    "condition": "keep",
+    "arm": "route"
+  },
+  {
+    "index": 105,
+    "task": "store-counter",
+    "condition": "keep",
+    "arm": "prepare"
+  },
+  {
+    "index": 106,
+    "task": "courier-slot",
+    "condition": "unrelated",
+    "arm": "prepare"
+  },
+  {
+    "index": 107,
+    "task": "courier-slot",
+    "condition": "unrelated",
+    "arm": "route"
+  },
+  {
+    "index": 108,
+    "task": "courier-slot",
+    "condition": "unrelated",
+    "arm": "contract"
+  }
+]

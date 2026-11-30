@@ -1,5 +1,6 @@
 """Conservative source/artifact scan; never prints a matched secret value."""
 import re
+import zipfile
 import sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
@@ -40,12 +41,47 @@ def check_text(name,text):
     for label,pattern in patterns.items():
         if re.search(pattern,text):failures.append((name,label))
 
+# Distributable ZIPs must mirror the separately scanned source files byte for byte.
+# Compare names before opening members and never extract archive paths.
+bundle_sources = {
+    'paper/latex-source.zip': (
+        root / 'paper',
+        {p.name for p in (root / 'paper').glob('*.tex')} | {
+            'references.bib', 'figures/backend-comparison.pdf', 'figures/exposure.pdf',
+            'figures/refund-sequence.pdf', 'figures/strong-call-stages.pdf',
+            'figures/tau-bench-return-trace.png',
+        },
+    ),
+    'independent-holdout/独立出题包.zip': (
+        root / 'independent-holdout/author-packet', {'01-出题说明.md', '02-任务与答案模板.md'},
+    ),
+}
+
+
+def matches_source_bundle(archive, directory, names):
+    with zipfile.ZipFile(archive) as bundle:
+        entries = bundle.infolist()
+        if bundle.comment or len(entries) != len(names) or set(bundle.namelist()) != names:
+            return False
+        for entry in entries:
+            source = directory / entry.filename
+            if entry.comment or entry.extra or entry.flag_bits & 1 or not source.is_file() or source.is_symlink():
+                return False
+            if entry.file_size != source.stat().st_size or bundle.read(entry) != source.read_bytes():
+                return False
+    return True
+
+
 for f in root.rglob('*'):
     rel=f.relative_to(root)
     if not f.is_file() or any(x in rel.parts for x in ('.git','__pycache__','.venv','models','runs')):continue
     if f.name=='.env' or (f.name.startswith('.env.') and f.name!='.env.example'):
         failures.append((str(rel),'forbidden_env_file'));continue
     name=rel.as_posix()
+    if name in bundle_sources:
+        if not matches_source_bundle(f, *bundle_sources[name]):
+            failures.append((name,'source_bundle_mismatch'))
+        continue
     if name in paper_pdfs:
         data = f.read_bytes()
         digest = hashlib.sha256(data).hexdigest()

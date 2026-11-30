@@ -1,5 +1,7 @@
 # 实验索引与证据等级
 
+最新补充覆盖[OpenClaw 在线实验](../independent-holdout/openclaw-online-gate/README.md)、[取件码先导](../independent-holdout/openclaw-pickup-pilot/README.md)、[公开零售自然时序](../independent-holdout/natural-voice-retail/README.md)、[Trace Commons 后台通知](../independent-holdout/natural-background-callbacks/README.md)及[WildClawBench 筛查](../independent-holdout/wildclaw-callback-screen/README.md)。下文为此前批次。
+
 > 更新 2026-11-24：当前主证据、后续原型与完整轨迹见[当前进展](CURRENT_PROGRESS.md)和[当前复核指南](CURRENT_REPRODUCIBILITY.md)。下方原索引中的“最新”指 2026-11-19 的历史阶段。
 
 ## 强基线后续对照

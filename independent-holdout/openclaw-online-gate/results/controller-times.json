@@ -1,0 +1,650 @@
+[
+  {
+    "index": 1,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 77550
+  },
+  {
+    "index": 2,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 71560
+  },
+  {
+    "index": 3,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 64327
+  },
+  {
+    "index": 4,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 66320
+  },
+  {
+    "index": 5,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 55878
+  },
+  {
+    "index": 6,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 60115
+  },
+  {
+    "index": 7,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 27237
+  },
+  {
+    "index": 8,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 64272
+  },
+  {
+    "index": 9,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 72761
+  },
+  {
+    "index": 10,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 53812
+  },
+  {
+    "index": 11,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 48725
+  },
+  {
+    "index": 12,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 46945
+  },
+  {
+    "index": 13,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 33773
+  },
+  {
+    "index": 14,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 33911
+  },
+  {
+    "index": 15,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 34913
+  },
+  {
+    "index": 16,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 40012
+  },
+  {
+    "index": 17,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 37720
+  },
+  {
+    "index": 18,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 46339
+  },
+  {
+    "index": 19,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 46731
+  },
+  {
+    "index": 20,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 79073
+  },
+  {
+    "index": 21,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 63552
+  },
+  {
+    "index": 22,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 49448
+  },
+  {
+    "index": 23,
+    "arm": "route",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 34105
+  },
+  {
+    "index": 24,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 34108
+  },
+  {
+    "index": 25,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 33668
+  },
+  {
+    "index": 26,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 42336
+  },
+  {
+    "index": 27,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 47116
+  },
+  {
+    "index": 28,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 53012
+  },
+  {
+    "index": 29,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 25654
+  },
+  {
+    "index": 30,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 47808
+  },
+  {
+    "index": 31,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 68250
+  },
+  {
+    "index": 32,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 65357
+  },
+  {
+    "index": 33,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 49435
+  },
+  {
+    "index": 34,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 68479
+  },
+  {
+    "index": 35,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 52522
+  },
+  {
+    "index": 36,
+    "arm": "contract",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 14870
+  },
+  {
+    "index": 37,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 44561
+  },
+  {
+    "index": 38,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 50044
+  },
+  {
+    "index": 39,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 82803
+  },
+  {
+    "index": 40,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 100934
+  },
+  {
+    "index": 41,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 94636
+  },
+  {
+    "index": 42,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 89489
+  },
+  {
+    "index": 43,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 67200
+  },
+  {
+    "index": 44,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 96464
+  },
+  {
+    "index": 45,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 70193
+  },
+  {
+    "index": 46,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 52516
+  },
+  {
+    "index": 47,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 45224
+  },
+  {
+    "index": 48,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 35614
+  },
+  {
+    "index": 49,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 43601
+  },
+  {
+    "index": 50,
+    "arm": "route",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 20381
+  },
+  {
+    "index": 51,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 58553
+  },
+  {
+    "index": 52,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 59045
+  },
+  {
+    "index": 53,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 58889
+  },
+  {
+    "index": 54,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 48200
+  },
+  {
+    "index": 55,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 55365
+  },
+  {
+    "index": 56,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 55620
+  },
+  {
+    "index": 57,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 46552
+  },
+  {
+    "index": 58,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 47530
+  },
+  {
+    "index": 59,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 38019
+  },
+  {
+    "index": 60,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 39069
+  },
+  {
+    "index": 61,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 28865
+  },
+  {
+    "index": 62,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 59639
+  },
+  {
+    "index": 63,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 62814
+  },
+  {
+    "index": 64,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 48626
+  },
+  {
+    "index": 65,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 51234
+  },
+  {
+    "index": 66,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 54424
+  },
+  {
+    "index": 67,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 53831
+  },
+  {
+    "index": 68,
+    "arm": "contract",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 39552
+  },
+  {
+    "index": 69,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 75068
+  },
+  {
+    "index": 70,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 51663
+  },
+  {
+    "index": 71,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 57680
+  },
+  {
+    "index": 72,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 56511
+  },
+  {
+    "index": 73,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 63170
+  },
+  {
+    "index": 74,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 61158
+  },
+  {
+    "index": 75,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 40078
+  },
+  {
+    "index": 76,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 48646
+  },
+  {
+    "index": 77,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 42307
+  },
+  {
+    "index": 78,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 47605
+  },
+  {
+    "index": 79,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 117374
+  },
+  {
+    "index": 80,
+    "arm": "route",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 93748
+  },
+  {
+    "index": 81,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 59799
+  },
+  {
+    "index": 82,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 48489
+  },
+  {
+    "index": 83,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 53754
+  },
+  {
+    "index": 84,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 51071
+  },
+  {
+    "index": 85,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 37488
+  },
+  {
+    "index": 86,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 35848
+  },
+  {
+    "index": 87,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 49889
+  },
+  {
+    "index": 88,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 52403
+  },
+  {
+    "index": 89,
+    "arm": "route",
+    "stop": "deadline",
+    "elapsedMs": 150120
+  },
+  {
+    "index": 90,
+    "arm": "prepare",
+    "stop": "initial-ended-without-child",
+    "elapsedMs": 103481
+  },
+  {
+    "index": 91,
+    "arm": "prepare",
+    "stop": "deadline",
+    "elapsedMs": 150036
+  },
+  {
+    "index": 92,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 131045
+  },
+  {
+    "index": 93,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 67663
+  },
+  {
+    "index": 94,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 52021
+  },
+  {
+    "index": 95,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 49766
+  },
+  {
+    "index": 96,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 48782
+  },
+  {
+    "index": 97,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 66238
+  },
+  {
+    "index": 98,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 55526
+  },
+  {
+    "index": 99,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 50360
+  },
+  {
+    "index": 100,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 50219
+  },
+  {
+    "index": 101,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 48185
+  },
+  {
+    "index": 102,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 50946
+  },
+  {
+    "index": 103,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 34088
+  },
+  {
+    "index": 104,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 34563
+  },
+  {
+    "index": 105,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 44980
+  },
+  {
+    "index": 106,
+    "arm": "prepare",
+    "stop": "settled",
+    "elapsedMs": 57305
+  },
+  {
+    "index": 107,
+    "arm": "route",
+    "stop": "settled",
+    "elapsedMs": 50328
+  },
+  {
+    "index": 108,
+    "arm": "contract",
+    "stop": "settled",
+    "elapsedMs": 46220
+  }
+]

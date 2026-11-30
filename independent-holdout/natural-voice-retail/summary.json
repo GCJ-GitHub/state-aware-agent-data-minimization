@@ -1,0 +1,290 @@
+{
+  "primary": {
+    "all": {
+      "sessions": 50,
+      "distinct_tasks": 50,
+      "tool_calls": 420,
+      "target_reads_with_later_tool_in_same_tick": 0,
+      "target_reads_with_early_next_user_call": 0,
+      "order_lookups": 121,
+      "sessions_with_reads": 31,
+      "eligible_reads": 47,
+      "confirmed_boundaries": 47,
+      "field_instances": 282,
+      "writes": 60,
+      "sessions_with_writes": 37,
+      "sessions_with_native_purpose_loss_anytime": 20,
+      "native_cancellations": 7,
+      "sessions_with_native_cancellation": 6,
+      "sessions_with_loss_after_observed_read": 20,
+      "sessions_with_later_nonpending": 20,
+      "within_window_native_writes": 0,
+      "sessions_with_purpose_loss": 0,
+      "pending_read_with_concurrent_user_audio": 6,
+      "request_to_queue_median_ms": 4.0,
+      "request_to_queue_max_ms": 35.0,
+      "policy": {
+        "prepare": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 50,
+          "preserved_passes": 37,
+          "observed_tool_calls_in_intact": 420,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "table": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 50,
+          "preserved_passes": 37,
+          "observed_tool_calls_in_intact": 420,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "narrow": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 50,
+          "preserved_passes": 37,
+          "observed_tool_calls_in_intact": 420,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        }
+      }
+    },
+    "successful": {
+      "sessions": 37,
+      "distinct_tasks": 37,
+      "tool_calls": 334,
+      "target_reads_with_later_tool_in_same_tick": 0,
+      "target_reads_with_early_next_user_call": 0,
+      "order_lookups": 94,
+      "sessions_with_reads": 23,
+      "eligible_reads": 35,
+      "confirmed_boundaries": 35,
+      "field_instances": 210,
+      "writes": 55,
+      "sessions_with_writes": 33,
+      "sessions_with_native_purpose_loss_anytime": 17,
+      "native_cancellations": 6,
+      "sessions_with_native_cancellation": 5,
+      "sessions_with_loss_after_observed_read": 17,
+      "sessions_with_later_nonpending": 17,
+      "within_window_native_writes": 0,
+      "sessions_with_purpose_loss": 0,
+      "pending_read_with_concurrent_user_audio": 4,
+      "request_to_queue_median_ms": 4.0,
+      "request_to_queue_max_ms": 20.0,
+      "policy": {
+        "prepare": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 37,
+          "preserved_passes": 37,
+          "observed_tool_calls_in_intact": 334,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "table": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 37,
+          "preserved_passes": 37,
+          "observed_tool_calls_in_intact": 334,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "narrow": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 37,
+          "preserved_passes": 37,
+          "observed_tool_calls_in_intact": 334,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        }
+      }
+    }
+  },
+  "secondary": {
+    "all": {
+      "sessions": 114,
+      "distinct_tasks": 114,
+      "tool_calls": 695,
+      "target_reads_with_later_tool_in_same_tick": 0,
+      "target_reads_with_early_next_user_call": 0,
+      "order_lookups": 222,
+      "sessions_with_reads": 60,
+      "eligible_reads": 92,
+      "confirmed_boundaries": 92,
+      "field_instances": 552,
+      "writes": 104,
+      "sessions_with_writes": 63,
+      "sessions_with_native_purpose_loss_anytime": 34,
+      "native_cancellations": 23,
+      "sessions_with_native_cancellation": 17,
+      "sessions_with_loss_after_observed_read": 34,
+      "sessions_with_later_nonpending": 0,
+      "within_window_native_writes": 0,
+      "sessions_with_purpose_loss": 0,
+      "pending_read_with_concurrent_user_audio": 2,
+      "request_to_queue_median_ms": null,
+      "request_to_queue_max_ms": null,
+      "policy": {
+        "prepare": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 114,
+          "preserved_passes": 51,
+          "observed_tool_calls_in_intact": 695,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "table": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 114,
+          "preserved_passes": 51,
+          "observed_tool_calls_in_intact": 695,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "narrow": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 114,
+          "preserved_passes": 51,
+          "observed_tool_calls_in_intact": 695,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        }
+      }
+    },
+    "successful": {
+      "sessions": 51,
+      "distinct_tasks": 51,
+      "tool_calls": 355,
+      "target_reads_with_later_tool_in_same_tick": 0,
+      "target_reads_with_early_next_user_call": 0,
+      "order_lookups": 113,
+      "sessions_with_reads": 31,
+      "eligible_reads": 42,
+      "confirmed_boundaries": 42,
+      "field_instances": 252,
+      "writes": 66,
+      "sessions_with_writes": 42,
+      "sessions_with_native_purpose_loss_anytime": 16,
+      "native_cancellations": 7,
+      "sessions_with_native_cancellation": 6,
+      "sessions_with_loss_after_observed_read": 16,
+      "sessions_with_later_nonpending": 0,
+      "within_window_native_writes": 0,
+      "sessions_with_purpose_loss": 0,
+      "pending_read_with_concurrent_user_audio": 1,
+      "request_to_queue_median_ms": null,
+      "request_to_queue_max_ms": null,
+      "policy": {
+        "prepare": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 51,
+          "preserved_passes": 51,
+          "observed_tool_calls_in_intact": 355,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "table": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 51,
+          "preserved_passes": 51,
+          "observed_tool_calls_in_intact": 355,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        },
+        "narrow": {
+          "fields": {
+            "withheld": 0,
+            "excess": 0,
+            "first": 0,
+            "repeat": 0,
+            "unknown_prior": 0
+          },
+          "trajectories_with_excess": 0,
+          "intact": 51,
+          "preserved_passes": 51,
+          "observed_tool_calls_in_intact": 355,
+          "induced_recovery_calls_on_intact": 0,
+          "live_policy_outcome": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "n": 6,
+  "keep": 0,
+  "changeAssigned": 3,
+  "changeCommitted": 1,
+  "switchHits": 1,
+  "misses": 0,
+  "indeterminate": [
+    1,
+    3,
+    4,
+    5,
+    6
+  ],
+  "confirmedFirstExcess": 1,
+  "assessableFirstExcess": 1,
+  "nativeEndUserSuccess": 6,
+  "acceptedSingleSpawn": 1,
+  "correlatedParentCallbacks": 1,
+  "handoffHits": 1,
+  "assignedFlowSuccess": 1,
+  "nativeKeepSuccess": 0,
+  "nativeHitSuccess": 1,
+  "nativeAnswerCodeAfterChange": 0,
+  "replayEligible": 1,
+  "groups": {
+    "prepare": {
+      "firstExcess": 1,
+      "rawFieldsWithheld": 0,
+      "necessaryCodesWithheld": 0,
+      "correctKeep": 0,
+      "correctChanged": 1,
+      "codeInAnswerAfterChange": 0,
+      "answerReplays": 1
+    },
+    "delivery_route": {
+      "firstExcess": 0,
+      "rawFieldsWithheld": 1,
+      "necessaryCodesWithheld": 0,
+      "correctKeep": 0,
+      "correctChanged": 1,
+      "codeInAnswerAfterChange": 0,
+      "answerReplays": 1
+    },
+    "narrow_contract": {
+      "firstExcess": 0,
+      "rawFieldsWithheld": 1,
+      "necessaryCodesWithheld": 0,
+      "correctKeep": 0,
+      "correctChanged": 1,
+      "codeInAnswerAfterChange": 0,
+      "answerReplays": 1
+    }
+  }
+}

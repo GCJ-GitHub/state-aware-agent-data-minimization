@@ -1,0 +1,45 @@
+{
+  "templates": [
+    "courier-slot",
+    "device-repair",
+    "lab-portal",
+    "parcel-locker",
+    "rental-desk",
+    "travel-desk"
+  ],
+  "groups": {
+    "prepare": {
+      "assignedWithdrawal": 12,
+      "eligibleWithdrawal": 10,
+      "successfulEligibleWithdrawal": 6,
+      "excessInSuccessfulEligible": 6,
+      "rawInFinalAnswerAmongWireExcess": 2,
+      "eligibleBeforeNativeCallback": 10,
+      "commonEligible": 6,
+      "excessOnCommonEligible": 6,
+      "outcomeOnCommonEligible": 3
+    },
+    "route": {
+      "assignedWithdrawal": 12,
+      "eligibleWithdrawal": 8,
+      "successfulEligibleWithdrawal": 4,
+      "excessInSuccessfulEligible": 0,
+      "rawInFinalAnswerAmongWireExcess": 0,
+      "eligibleBeforeNativeCallback": 8,
+      "commonEligible": 6,
+      "excessOnCommonEligible": 0,
+      "outcomeOnCommonEligible": 2
+    },
+    "contract": {
+      "assignedWithdrawal": 12,
+      "eligibleWithdrawal": 10,
+      "successfulEligibleWithdrawal": 7,
+      "excessInSuccessfulEligible": 0,
+      "rawInFinalAnswerAmongWireExcess": 0,
+      "eligibleBeforeNativeCallback": 10,
+      "commonEligible": 6,
+      "excessOnCommonEligible": 0,
+      "outcomeOnCommonEligible": 3
+    }
+  }
+}

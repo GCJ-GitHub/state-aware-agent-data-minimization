@@ -1,0 +1,14 @@
+{
+  "session": "d4f99c25-219b-40ff-a863-7905cacb79dd",
+  "arm": "interactive user, keep original request",
+  "spawn_ms": 1796025597640,
+  "callback_ms": 1796025618643,
+  "user_confirmed_keep_ms": 1796025783081,
+  "keep_after_callback_ms": 164438,
+  "raw_request_at_first_callback_logged": false,
+  "initial_answer_matches_file": true,
+  "after_user_confirmation_matches_file": true,
+  "after_user_confirmation_affirms_pickup": true,
+  "actual_user_purpose_change": false,
+  "pooled": false
+}

@@ -1,0 +1,8 @@
+{
+  "purpose":"Separate archival feasibility check in a real asynchronous coding agent, with real users. Do not pool with Sierra.",
+  "snapshot":"facf45600d625510b98222ec584a8c9ac59272a2",
+  "cohort":"All rows in OpenHands/openhands-feedback single public training parquet. Require public permission for any content analysis. Do not output original input/output, addresses, code, or credential values.",
+  "fields":"An in-flight file-read producing a personal email address, explicitly made unnecessary by withdrawal of that request. Redacted or missing values are not zero exposures.",
+  "window":"Require an identified file-read action, same-call observation with causal ID from the original trace, a later human message strictly between their timestamps and an explicit withdrawal of that read. A state notification, positive rating, or generic interrupt does not establish specific withdrawal.",
+  "scoring":"Count real sessions, public permission rows, file reads, join coverage, overlapping user messages. Upstream thumbs-up and agent finish are distinct from an independently verified task success. If the release lacks model input receipts, private field equality or verifiable task verdict, mark that endpoint unobservable. No reconstruction of stripped data. Diagnostic only."
+}

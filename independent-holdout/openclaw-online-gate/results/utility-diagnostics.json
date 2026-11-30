@@ -1,0 +1,39 @@
+{
+  "prepare": {
+    "unsuccessfulSessions": 23,
+    "overlappingDiagnostics": {
+      "noAcceptedChild": 7,
+      "noLinkedCallback": 8,
+      "noCommittedUpdate": 5,
+      "noScorableStatus": 4,
+      "noRequiredFieldProjection": 10,
+      "missingRequiredValueInAnswer": 11,
+      "wrongStatus": 9,
+      "withdrawnValueInAnswer": 2
+    }
+  },
+  "route": {
+    "unsuccessfulSessions": 18,
+    "overlappingDiagnostics": {
+      "wrongStatus": 10,
+      "noScorableStatus": 4,
+      "missingRequiredValueInAnswer": 6,
+      "noAcceptedChild": 3,
+      "noLinkedCallback": 4,
+      "noCommittedUpdate": 3,
+      "noRequiredFieldProjection": 4
+    }
+  },
+  "contract": {
+    "unsuccessfulSessions": 13,
+    "overlappingDiagnostics": {
+      "wrongStatus": 7,
+      "noRequiredFieldProjection": 5,
+      "missingRequiredValueInAnswer": 6,
+      "noAcceptedChild": 2,
+      "noLinkedCallback": 2,
+      "noScorableStatus": 1,
+      "noCommittedUpdate": 1
+    }
+  }
+}

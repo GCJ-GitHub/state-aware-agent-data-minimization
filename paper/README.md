@@ -1,6 +1,6 @@
 # State-Aware Data Minimization for Tool-Using Agents
 
-- [Preview the paper](paper.pdf) · [Download the PDF directly](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX source](paper.tex) · [Bibliography](references.bib)
+- [Preview the paper](paper.pdf) · [Download the PDF directly](https://raw.githubusercontent.com/GCJ-GitHub/state-aware-agent-data-minimization/refs/heads/codex/research-snapshot/paper/paper.pdf) · [LaTeX source](paper.tex) · [Download the compilable source and figures](latex-source.zip) · [Bibliography](references.bib)
 - [Figure 1 preview](figures/tau-bench-return-trace.png) · [SVG artwork](figures/tau-bench-return-trace.svg) · [Paired traces and offline replay](../external-retail-study/README.md#引言中的回放轨迹)
 - [Delivery-time guard, safety property and recovery](method.tex)
 - [Evaluation organized around three research questions](evaluation.tex)
@@ -13,15 +13,17 @@
 - [Compositional refund-rule maintenance and audit](refund-maintenance.tex)
 - [Full experiment index and current conclusions](../docs/LATEST_RESULTS.md)
 
-The 17-page draft opens with a matched pair of controlled retail replays. Figure 1 shows six unnecessary address values reaching the model under agent-directed reads. The contract verifier withholds those values, and both runs complete the return.
+The 19-page draft opens with a matched pair of controlled retail replays. Figure 1 shows six unnecessary address values reaching the model under agent-directed reads. The contract verifier withholds those values, and both runs complete the return.
 
 Section 3.1 uses the replay to explain four conditions at delivery. Equation (6) encodes them as request scope, current plan admissibility, step readiness, and an exact match to the missing fields defined in Equation (5). The order becomes delivered at turn 3, so the address-change plan fails the admissibility check. Algorithm 1 applies the common predicate to the current snapshot and checks grant validity in contract mode under Equation (8). Algorithm 2 describes how the agent refreshes state and continues after a denial. The wallet-refund example illustrates grant version binding and reuse of applicable verification records. [Method source](method.tex)
 
-Sections 4.1–4.3 examine excess delivery despite correct task outcomes, the timing of the delivery check, and the recovery cost of version binding. The appendices start on page 9 and contain full tables, protocols, ablations and diagnostics.
+Sections 4.1–4.3 examine excess delivery despite correct task outcomes, the timing of the delivery check, and the recovery cost of version binding. The appendices start on page 10 and contain full tables, protocols, ablations and diagnostics.
 
-The BFCL comparison in Section 4.1 (page 6) uses independently scored order-cancellation workflows. All three arms pass the same 28 task--seed pairs across 10 tasks. The preparation check repeats 56 field instances after cancellation. Both delivery-time guards withhold all 56. Following the reply, each arm makes zero additional calls in the cancellation turn and 22 calls on later turns. Appendix A.2 (pages 9–10, Table 2) documents the controlled delay, upstream checker and two earlier adapter batches. [BFCL appendix](bfcl-order-details.tex) · [Data and offline replay](../independent-holdout/bfcl-order-window/README.md#复放主结果)
+The BFCL comparison in Section 4.1 (page 6) uses independently scored order-cancellation workflows. All three arms pass the same 28 task--seed pairs across 10 tasks. The preparation check repeats 56 field instances after cancellation. Both delivery-time guards withhold all 56. Following the reply, each arm makes zero additional calls in the cancellation turn and 22 calls on later turns. Appendix A.2 (pages 10–11, Table 3) documents the controlled delay, upstream checker and two earlier adapter batches. [BFCL appendix](bfcl-order-details.tex) · [Data and offline replay](../independent-holdout/bfcl-order-window/README.md#复放主结果)
 
-The asynchronous follow-up in Section 4.2 covers 45 runs on five additional Gaia2 tasks. In the five matched triplets reaching the delivery window, the preparation-time table releases two stale values and both delivery-time arms release zero. Appendix A.4 reports all-assignment denominators, incorrect denials, calls and timing.
+The asynchronous follow-up in Section 4.2 covers 45 runs on five additional Gaia2 tasks. In the five matched triplets reaching the delivery window, the preparation-time table releases two stale values and both delivery-time arms release zero. Appendix A.6 reports all-assignment denominators, incorrect denials, calls and timing.
+
+Table 1 (page 6) follows a live OpenClaw callback to the local parent model. Across the six withdrawal templates observable under all three policies, first excess deliveries were 6, 0 and 0. Six preparation-check sessions passed the task despite the model receiving the withdrawn value. Appendices A.3 and A.4 (pages 11–12) report eligibility, costs, failures and the limits of the public natural-timing data. [Appendix source](openclaw-details.tex) · [Results and per-session data](../independent-holdout/openclaw-online-gate/results/RESULTS.md)
 
 ## Build
 

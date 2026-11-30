@@ -1,0 +1,846 @@
+[
+  {
+    "event": "c2836465a04c8c97",
+    "session": 16,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "22f3ad81c4ee213d",
+    "session": 20,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "3408f57dacec5286",
+    "session": 20,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "eb7d02455d0c4870",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "4cd7c3fd03ed2ebe",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "8180bc93a868f576",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "6e8846088c9aecae",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "76b18d446b145a41",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [
+      "4008bf8296198414"
+    ],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "9336fd399872919d",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "7e2fe1084098fba4",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "eabfa4e454e610ea",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "73519ec1ced3e85c",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "81d7e0b4178621b3",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "02b883be1c21fd25",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "a61290dc4e81091c",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "e1ad31c088b9e208",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "d89af4fe8cc5246e",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "c6e87808b01f9fef",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "4b247e9101eed440",
+    "session": 26,
+    "boundary": "parent_notification",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "afd1050e6dd625d7",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "f36017d81f2c2d69",
+    "session": 26,
+    "boundary": "queued_attachment",
+    "tool": "Bash",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [
+      "e635b8aae8aafcb9"
+    ],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  }
+]

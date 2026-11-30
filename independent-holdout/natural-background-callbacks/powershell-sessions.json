@@ -1,0 +1,272 @@
+[
+  {
+    "session": 1,
+    "all_records": 682,
+    "launched_jobs": 1,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 1
+  },
+  {
+    "session": 2,
+    "all_records": 624,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 3,
+    "all_records": 93,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 4,
+    "all_records": 72,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 5,
+    "all_records": 899,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 6,
+    "all_records": 281,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 7,
+    "all_records": 1452,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 8,
+    "all_records": 1295,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 9,
+    "all_records": 265,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 10,
+    "all_records": 1194,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 11,
+    "all_records": 378,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 12,
+    "all_records": 1390,
+    "records_queue": 11,
+    "records_queued_attachment": 5,
+    "records_parent_notification": 5,
+    "launched_jobs": 10,
+    "unique_notices": 10,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 10,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 13,
+    "all_records": 12,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 14,
+    "all_records": 49,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 15,
+    "all_records": 596,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 16,
+    "all_records": 845,
+    "records_queue": 2,
+    "records_queued_attachment": 2,
+    "background_outside_frozen_tools": 1,
+    "launched_jobs": 1,
+    "unique_notices": 2,
+    "jobs_with_candidates_outside_scope": 1,
+    "outside_or_unlinked_notices": 1,
+    "linked_jobs": 1,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 17,
+    "all_records": 1024,
+    "launched_jobs": 1,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 1
+  },
+  {
+    "session": 18,
+    "all_records": 239,
+    "background_outside_frozen_tools": 2,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 19,
+    "all_records": 232,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 20,
+    "all_records": 991,
+    "records_queue": 2,
+    "records_parent_notification": 1,
+    "records_queued_attachment": 1,
+    "background_outside_frozen_tools": 2,
+    "launched_jobs": 0,
+    "unique_notices": 2,
+    "jobs_with_candidates_outside_scope": 2,
+    "outside_or_unlinked_notices": 2,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 21,
+    "all_records": 225,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 22,
+    "all_records": 510,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 23,
+    "all_records": 1224,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 24,
+    "all_records": 35,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 25,
+    "all_records": 615,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 26,
+    "all_records": 2493,
+    "records_queue": 18,
+    "records_queued_attachment": 11,
+    "records_parent_notification": 7,
+    "background_outside_frozen_tools": 22,
+    "launched_jobs": 0,
+    "unique_notices": 18,
+    "jobs_with_candidates_outside_scope": 18,
+    "outside_or_unlinked_notices": 18,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 27,
+    "all_records": 62,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  },
+  {
+    "session": 28,
+    "all_records": 214,
+    "launched_jobs": 0,
+    "unique_notices": 0,
+    "jobs_with_candidates_outside_scope": 0,
+    "linked_jobs": 0,
+    "unlinked_jobs": 0
+  }
+]

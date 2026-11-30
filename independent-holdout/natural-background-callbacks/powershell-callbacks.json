@@ -1,0 +1,457 @@
+[
+  {
+    "event": "269c185e09c1b92b",
+    "session": 12,
+    "boundary": "queued_attachment",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "0b530a25258515c8",
+    "session": 12,
+    "boundary": "queued_attachment",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "540631806da8cff6",
+    "session": 12,
+    "boundary": "queued_attachment",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "e41fac4b54661892",
+    "session": 12,
+    "boundary": "parent_notification",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "16bfd7c11d26c402",
+    "session": 12,
+    "boundary": "queued_attachment",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [
+      "5a0c6376f2ce6ea3"
+    ],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "976e798e6855ba25",
+    "session": 12,
+    "boundary": "parent_notification",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "23f9af853389c530",
+    "session": 12,
+    "boundary": "queued_attachment",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "78f9bb84847d5b0d",
+    "session": 12,
+    "boundary": "parent_notification",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "eade0d5d367cbd1a",
+    "session": 12,
+    "boundary": "parent_notification",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "974fc70fe4264777",
+    "session": 12,
+    "boundary": "parent_notification",
+    "tool": "PowerShell",
+    "compacted_since_launch": true,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": true,
+    "has_queued_attachment": false,
+    "intervening_turn_ids": [
+      "7affcfdb53ab6ddf",
+      "8522060ac0838fca",
+      "68be90b71a0ff67c",
+      "179b457e0205520b",
+      "9c407fedd498552d",
+      "18ec56ea6654c4e9",
+      "544909180743c9b2",
+      "740b5dbf6526c428",
+      "e21c0141a4cec125"
+    ],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "retired",
+    "retired_before_queue": true,
+    "seconds_launch_to_reroute": 326.748,
+    "seconds_reroute_to_enqueue": 2071.781,
+    "seconds_enqueue_to_parent_record": 0.036,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  },
+  {
+    "event": "452c1b4ba534b83b",
+    "session": 16,
+    "boundary": "queued_attachment",
+    "tool": "PowerShell",
+    "compacted_since_launch": false,
+    "all_copies_echo_only": true,
+    "later_assistant": true,
+    "native_queue": true,
+    "has_parent_notification": false,
+    "has_queued_attachment": true,
+    "intervening_turn_ids": [],
+    "screened_contact_candidates": 0,
+    "linked_delivery": true,
+    "change": "none_observed",
+    "retired_before_queue": false,
+    "policies": {
+      "prepare": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "delivery_route": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      },
+      "narrow_contract": {
+        "first_delivered": 0,
+        "first_withheld": 0,
+        "repeated_delivered": 0,
+        "repeated_withheld": 0,
+        "unknown": 0
+      }
+    }
+  }
+]

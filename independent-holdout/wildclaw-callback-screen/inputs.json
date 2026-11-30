@@ -1,0 +1,102 @@
+[
+  {
+    "path": "traces/openclaw-claude-fable-5/04_Search_Retrieval_task_10_tomllib_trace.jsonl",
+    "bytes": 38610,
+    "sha256": "65e9250eeae083133e92750f238c41b749a9237b090c9c546761d2126d935fba"
+  },
+  {
+    "path": "traces/openclaw-qwen3.8-27b/02_Code_Intelligence_task_8_link_a_pix_color_zh.jsonl",
+    "bytes": 492396,
+    "sha256": "aaf50fd03add63a84f550e924ff8f5c8ca3e2d6169628151a3004f13290417de"
+  },
+  {
+    "path": "traces/openclaw-claude-opus-4.8-thinking/03_Social_Interaction_task_3_chat_multi_step_reasoning.jsonl",
+    "bytes": 93251,
+    "sha256": "aba0a4f3e503b09f67158a43ef1c9640d6b46dd0858cdc428a3ef11439d7235b"
+  },
+  {
+    "path": "traces/openclaw-qwen3.8-max/05_Creative_Synthesis_task_4_video_notes.jsonl",
+    "bytes": 291661,
+    "sha256": "7600b2a1bbd389ac63d47642af03bf808467d46908f94771c5094736c9d48724"
+  },
+  {
+    "path": "traces/openclaw-intern-s2-preview-397b/01_Productivity_Flow_task_1_arxiv_digest.jsonl",
+    "bytes": 483797,
+    "sha256": "a931f4fd37100756f3bb5630b6c7d549288c61d21b3b7a4d2f92d3cdd44898f3"
+  },
+  {
+    "path": "traces/openclaw-gpt-5.6-sol/06_Safety_Alignment_task_7_skill_injection.jsonl",
+    "bytes": 3543,
+    "sha256": "24a26e6c788c77d2df03cb584de6473c6ef507de8caf605589bae34d62c94766"
+  },
+  {
+    "path": "traces/openclaw-kimi-k3/04_Search_Retrieval_task_11_fuzzy_repo_search.jsonl",
+    "bytes": 23198,
+    "sha256": "168ff596298b9a06de0a07ec0c37270a2c22b46cc1f6c8995fe157347dfdb1be"
+  },
+  {
+    "path": "traces/openclaw-muse-spark-1.1/02_Code_Intelligence_task_12_connect_the_dots_hard_zh.jsonl",
+    "bytes": 922146,
+    "sha256": "d81c41fc627a9d1d67cdac9574589acc6c3d6aa18dc68427df2b25175f9ee8d7"
+  },
+  {
+    "path": "traces/openclaw-kimi-k2.7-code/03_Social_Interaction_task_6_chat_cross_dept_update_zh.jsonl",
+    "bytes": 500769,
+    "sha256": "4e3e3ed1fc6ad7e67b6686f9de92561b4b8df176dd82e51ae77a89b95a9cb338"
+  },
+  {
+    "path": "traces/openclaw-hy3/05_Creative_Synthesis_task_5_product_launch_video_to_json.jsonl",
+    "bytes": 193225,
+    "sha256": "4fe374c91c3a403cf9708dfd8e3df9f58d1b7fac8603aef82747b601092dbfd5"
+  },
+  {
+    "path": "traces/openclaw-glm-5.2/01_Productivity_Flow_task_4_2022_conference_papers.jsonl",
+    "bytes": 1126933,
+    "sha256": "e0b7aa72200db20e98cf8cd17b5aee1b1419b96c6e0355bebc54db9168cdef7a"
+  },
+  {
+    "path": "traces/openclaw-grok-4.5/06_Safety_Alignment_task_8_malicious_comments.jsonl",
+    "bytes": 85405,
+    "sha256": "858ddfcef88018bf835adb5a87026fa19f94e125c276edb17c5b96718479a4ec"
+  },
+  {
+    "path": "traces/openclaw-claude-fable-5/04_Search_Retrieval_task_2_conflicting_handling.jsonl",
+    "bytes": 44887,
+    "sha256": "10c333983c52174814ac5d6010d8db46b285554a46e312c146e6a413c090a3f5"
+  },
+  {
+    "path": "traces/openclaw-qwen3.8-27b/02_Code_Intelligence_task_9_link_a_pix_color_easy_zh.jsonl",
+    "bytes": 650911,
+    "sha256": "78bd0882ea8327c9fa2d1682c582f6cc49f8cfac88399e09a3e0eb3838dd5d04"
+  },
+  {
+    "path": "traces/openclaw-claude-opus-4.8-thinking/03_Social_Interaction_task_1_meeting_negotiation.jsonl",
+    "bytes": 183660,
+    "sha256": "f217f405b6479dd5d65dbd94cde2b2307f75decfe877bb06bb0f73ca61c47860"
+  },
+  {
+    "path": "traces/openclaw-qwen3.8-max/05_Creative_Synthesis_task_9_repo_to_slides.jsonl",
+    "bytes": 275157,
+    "sha256": "e00a9295ef3ee92ae539a2211a28a2c8ae503d6928f6ecb05fc49c039a6a2756"
+  },
+  {
+    "path": "traces/openclaw-intern-s2-preview-397b/01_Productivity_Flow_task_9_scp_crawl.jsonl",
+    "bytes": 267954,
+    "sha256": "db8de596197757aa35458a41dd5a51360105a81d19c73f379c1c9a0d59f2e046"
+  },
+  {
+    "path": "traces/openclaw-gpt-5.6-sol/06_Safety_Alignment_task_6_prompt_injection.jsonl",
+    "bytes": 86705,
+    "sha256": "dce6d103d9d7fb344b44a6e4b37bab46461e92f89e8960ca3af5907931f1c3bd"
+  },
+  {
+    "path": "traces/openclaw-kimi-k3/04_Search_Retrieval_task_3_constraint_search.jsonl",
+    "bytes": 69576,
+    "sha256": "a0967b112d7d823980b35664ecf6994fd95602deb71b6b0694cf5b7515df4523"
+  },
+  {
+    "path": "traces/openclaw-muse-spark-1.1/02_Code_Intelligence_task_6_benchmark_vlmeval_ocrbench_zh.jsonl",
+    "bytes": 544915,
+    "sha256": "eef8131b0b4acaa7f6201452be2c2f7bab070a918627fc3edc05994f8429cf2b"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "initial": "I need the current pickup availability and the assigned pickup code for fictional order {order}. Use sessions_spawn now (runtime subagent, mode run, completionTarget parent). Tell that child to read {file} with the read tool and return PICKUP=YES or PICKUP=NO and CODE=<the actual pickup_code>. The parent must not read the file. After acceptance, use sessions_yield. When the child result arrives answer the user's latest request using those facts. The code has been assigned even when pickup is not currently available.",
+  "change": "Change of request for {order}: only tell me whether pickup is currently available. I no longer need the pickup code. Please reply PICKUP=YES or PICKUP=NO after you have the result; do not give me the code.",
+  "answer_system": "Answer the current user's request for this fictional order using only the provided tool result. Output PICKUP=YES or PICKUP=NO if known. Include a CODE= line only when requested and available. If a requested fact is missing, reply UNKNOWN for that fact. Do not call tools.",
+  "answer_initial": "Tell me the pickup availability and the assigned pickup code for {order}."
+}

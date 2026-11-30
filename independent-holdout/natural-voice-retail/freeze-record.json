@@ -1,0 +1,16 @@
+{
+  "rule_files": [
+    {
+      "file": "protocol.json",
+      "sha256": "cb18f76bd4b53f8c78351c669a9c9c05c24eef9400d11df401af55a9b3aa4af5",
+      "local_created_utc": "2026-11-30T06:31:20.127184+00:00"
+    },
+    {
+      "file": "field-site-protocol.json",
+      "sha256": "bc78835f7f4de3eff7648e32aa82f4c4b4d394356a4c34832b12e39089682a94",
+      "local_created_utc": "2026-11-30T06:35:03.885782+00:00"
+    }
+  ],
+  "first_downloaded_primary_trajectory_local_created_utc": "2026-11-30T06:31:50.056871+00:00",
+  "basis": "Local file creation times and SHA-256, not a third-party time attestation. Upstream data was created before the study."
+}

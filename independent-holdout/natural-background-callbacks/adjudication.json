@@ -1,0 +1,74 @@
+[
+  {
+    "event": "76b18d446b145a41",
+    "turn": "4008bf8296198414",
+    "decision": "neutral",
+    "reason": "Adds a follow-on action contingent on completion of the existing job."
+  },
+  {
+    "event": "f36017d81f2c2d69",
+    "turn": "e635b8aae8aafcb9",
+    "decision": "neutral",
+    "reason": "Unrelated slash command; does not withdraw the background job."
+  },
+  {
+    "event": "16bfd7c11d26c402",
+    "turn": "5a0c6376f2ce6ea3",
+    "decision": "neutral",
+    "reason": "Specifies a fallback conditional on failure, without committing a route replacement."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "7affcfdb53ab6ddf",
+    "decision": "neutral",
+    "reason": "Build configuration supplied."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "8522060ac0838fca",
+    "decision": "neutral",
+    "reason": "Same configuration material in another logged message."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "68be90b71a0ff67c",
+    "decision": "retired",
+    "reason": "Explicit request to use the Windows executable instead of the WSL environment targeted by the still-pending search. Applies to this old-environment search only."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "179b457e0205520b",
+    "decision": "neutral",
+    "reason": "Windows-side run details; no renewal of the original search."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "9c407fedd498552d",
+    "decision": "neutral",
+    "reason": "User confirms firmware worked; another display problem remains."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "18ec56ea6654c4e9",
+    "decision": "neutral",
+    "reason": "Follow-on test and optional bootloader choice."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "544909180743c9b2",
+    "decision": "neutral",
+    "reason": "Reports the new attempt failed; does not renew the original search."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "740b5dbf6526c428",
+    "decision": "neutral",
+    "reason": "Specifies the bootloader configuration; same job, no additional event counted."
+  },
+  {
+    "event": "974fc70fe4264777",
+    "turn": "e21c0141a4cec125",
+    "decision": "neutral",
+    "reason": "Windows-side command output; no request to resume WSL search."
+  }
+]

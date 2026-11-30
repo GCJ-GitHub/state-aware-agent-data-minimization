@@ -1,0 +1,30 @@
+{
+  "source": "internlm/WildClawBench-Trajectories",
+  "revision": "f2cafb4e53d0f5ae8edd2097c3b60276ecf2d04f",
+  "population": 720,
+  "distinct_tasks": 60,
+  "categories": 6,
+  "models": 12,
+  "paths": [
+    "traces/openclaw-claude-fable-5/04_Search_Retrieval_task_10_tomllib_trace.jsonl",
+    "traces/openclaw-qwen3.8-27b/02_Code_Intelligence_task_8_link_a_pix_color_zh.jsonl",
+    "traces/openclaw-claude-opus-4.8-thinking/03_Social_Interaction_task_3_chat_multi_step_reasoning.jsonl",
+    "traces/openclaw-qwen3.8-max/05_Creative_Synthesis_task_4_video_notes.jsonl",
+    "traces/openclaw-intern-s2-preview-397b/01_Productivity_Flow_task_1_arxiv_digest.jsonl",
+    "traces/openclaw-gpt-5.6-sol/06_Safety_Alignment_task_7_skill_injection.jsonl",
+    "traces/openclaw-kimi-k3/04_Search_Retrieval_task_11_fuzzy_repo_search.jsonl",
+    "traces/openclaw-muse-spark-1.1/02_Code_Intelligence_task_12_connect_the_dots_hard_zh.jsonl",
+    "traces/openclaw-kimi-k2.7-code/03_Social_Interaction_task_6_chat_cross_dept_update_zh.jsonl",
+    "traces/openclaw-hy3/05_Creative_Synthesis_task_5_product_launch_video_to_json.jsonl",
+    "traces/openclaw-glm-5.2/01_Productivity_Flow_task_4_2022_conference_papers.jsonl",
+    "traces/openclaw-grok-4.5/06_Safety_Alignment_task_8_malicious_comments.jsonl",
+    "traces/openclaw-claude-fable-5/04_Search_Retrieval_task_2_conflicting_handling.jsonl",
+    "traces/openclaw-qwen3.8-27b/02_Code_Intelligence_task_9_link_a_pix_color_easy_zh.jsonl",
+    "traces/openclaw-claude-opus-4.8-thinking/03_Social_Interaction_task_1_meeting_negotiation.jsonl",
+    "traces/openclaw-qwen3.8-max/05_Creative_Synthesis_task_9_repo_to_slides.jsonl",
+    "traces/openclaw-intern-s2-preview-397b/01_Productivity_Flow_task_9_scp_crawl.jsonl",
+    "traces/openclaw-gpt-5.6-sol/06_Safety_Alignment_task_6_prompt_injection.jsonl",
+    "traces/openclaw-kimi-k3/04_Search_Retrieval_task_3_constraint_search.jsonl",
+    "traces/openclaw-muse-spark-1.1/02_Code_Intelligence_task_6_benchmark_vlmeval_ocrbench_zh.jsonl"
+  ]
+}

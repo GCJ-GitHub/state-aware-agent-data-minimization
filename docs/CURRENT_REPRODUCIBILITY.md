@@ -1,5 +1,13 @@
 # 当前代码、原始材料与离线复核
 
+在仓库根目录用 Python 3 离线核对 OpenClaw 的 108 个分派、首次暴露分母和分组汇总，无需模型或密钥。
+
+```sh
+python3 independent-holdout/openclaw-online-gate/verify.py
+```
+
+[运行协议与本地环境](../independent-holdout/openclaw-online-gate/README.md) · [公开数据的自然时序复放](../independent-holdout/natural-voice-retail/README.md) · [论文 PDF 与编译](../paper/README.md)
+
 更新：2026-11-24。本页补充[历史指南](REPRODUCIBILITY.md)，优先适用于2026-11-23后续四个自主模型阶段和必要性原型。不请求模型，也不需要GPU、权重、MaaS权限或模型裁判即可核对保存结果。
 
 后续四轮强基线的独立复跑命令见[四轮对照复跑](STRONG_BASELINE_FOLLOWUP.md#离线复跑)。

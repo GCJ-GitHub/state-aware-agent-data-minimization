@@ -1,0 +1,10 @@
+{
+  "openclaw": "2026.11.12",
+  "node": "v24.22.3",
+  "architecture": "arm64",
+  "model": "qwen3:4b-instruct",
+  "ollamaLocalManifestSHA256": "6214d088d3846e16c9fe00adcbabdbfddc61ce4a70daacc46cb2310c38603054",
+  "syntheticFieldPerCase": 1,
+  "maxConcurrentSessions": 2,
+  "timeoutSeconds": 150
+}

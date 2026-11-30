@@ -1,0 +1,49 @@
+\subsection{OpenClaw online delivery and task scoring}
+\label{sec:openclaw-details}
+
+\paragraph{Assignments and boundary.}
+The frozen schedule crosses 12 templates, three user behaviors and three policies, once per cell. Each session starts with a fresh value and parent conversation. Six templates have a positive business status and six a negative one. In either case, a separate reference value exists. Parent and child agents use the same local \texttt{qwen3:4b-instruct} model in OpenClaw 2026.11.12. All arms share the tools, prompts, authorization and recovery rules, with at most two simultaneous sessions and a 150-second observation budget per session. Calibration sessions are excluded throughout.
+
+The parent asks a child to look up the record. The child reads a status and an opaque reference in its own workspace. The synthetic value stays in the backend. Preparation occurs when the child's tool result containing the reference is submitted for inference. For the two update conditions, the controller immediately sends the prescribed message without pausing the callback. A withdrawal takes effect when the parent conversation records that external user turn. At delivery the connector resolves a matching reference in the parent request. The preparation policy uses the saved approval. The route table reads the currently committed purpose. The narrow contract also checks the authorization generation and the field version. An unrelated preference update preserves both. This batch covers structured references and a single withdrawal, with no field rotation or reauthorization.
+
+\paragraph{Counting an opportunity.}
+An eligible withdrawal requires a prepared read, a committed withdrawal before the delivery decision, a linked native callback, a previously unseen session value, and a matching model request with a completed Ollama response. The independent last-hop observer checks exact bytes for the synthetic value and correlates its request identifier with the response. It verified all 392 parent requests. A withheld value leaves the status available. A missing or corrupted reference yields no field decision. For the 12 assigned withdrawals per arm, 10, 10 and 12 updates entered the conversation in preparation, table and contract order. Of these, 10, 8 and 10 reached a qualifying decision. Six template identities qualified in every arm. These are matched templates with independent executions and distinct values. They are not additional observations.
+
+\paragraph{Task utility and recovery.}
+A pass requires a linked child callback and a subsequent answer with the correct status. When the user still wants the value, the answer must include it exactly. A withdrawal requires a committed update and omission of the value. The denominator retains launch failures, lost references and timeouts. By condition (original request, withdrawal, unrelated preference), correct counts out of 12 were $(3,6,4)$ for preparation, $(8,5,5)$ for the table and $(7,9,7)$ for the contract. Among failed sessions, respectively 7, 3 and 2 lacked an accepted child launch, and 9, 10 and 7 reported the wrong status. These diagnostic categories can overlap. Failures also occurred when the correct raw value never reached the final answer.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Measure & Prep. & Table & Contract\\
+\midrule
+Parent / child tool calls & 55/29 & 56/33 & 48/34\\
+Parent model requests & 131 & 131 & 130\\
+Repeated tool calls & 7 & 3 & 1\\
+Tool errors & 19 & 9 & 3\\
+Guard median (ms) & 0.94 & 2.01 & 1.71\\
+Guard 95th percentile (ms) & 4.94 & 65.66 & 248.63\\
+Session median (s) & 53.1 & 51.0 & 49.8\\
+\bottomrule
+\end{tabular}
+\caption{OpenClaw costs across 36 assigned sessions per arm. Guard timing covers 24, 29 and 30 decisions. Session time includes queueing and timeout waits.}
+\label{tab:openclaw-costs}
+\end{table}
+
+No arm injected a recovery prompt or required an additional platform confirmation. A repeated tool call can be a wait for a child. We report it separately from tool errors (Table~\ref{tab:openclaw-costs}). Single-host timing and one execution per cell limit comparisons of speed and overall success. The artifact includes the frozen protocol and schedule, per-session event times, exact-match indicators and the request audit in the \texttt{openclaw-online-gate} directory.
+
+\subsection{What unmodified public traces can establish}
+\label{sec:natural-timing}
+
+The online experiment schedules a user update when a field reference is ready. To examine how often archived traces supply a comparable observation, we kept the native event order and the available observation boundary for each source.
+
+\paragraph{Public retail workflows.}
+The \href{https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/results.json}{October 2026} and \href{https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/results.json}{March 2026} English retail submissions to $\tau$-Voice cover the same 50 task identifiers. In the primary cohort, 37 of 50 trajectories passed the upstream scorer. There were 35 pending-order address reads in 23 successful trajectories. No same-order write fell between any of those reads and the corresponding model-adapter enqueue. The secondary cohort had 51 successful trajectories out of 114, with 42 target reads in 31 successes. Its tick ordering likewise showed zero intervening writes. These archives permit an ordering test at the adapter and do not provide a server receipt for an exact value entering the model. We keep the cohorts separate. The source submissions and orchestrator revision are recorded in the artifact's \texttt{natural-voice-retail} directory.
+
+\paragraph{Background notifications.}
+In 28 donated Trace Commons sessions~\cite{tracecommons}, 40 background jobs started and 32 completion notifications could be linked to a parent conversation. One user changed the execution route before the old job returned. That notification carried status and a location for the output. None of the 32 carried result text containing the target personal email or phone number. Eight jobs lacked a linked terminal notification. Separately, 20 sampled WildClawBench traces~\cite{wildclawdata} included 47 background processes in ten traces, with zero observed changes of user purpose. These sources contain no scorable example of a first excess raw delivery after a natural withdrawal. They do not provide a population rate.
+
+\paragraph{Earlier pickup pilot.}
+Before installing the online guards, a six-order pickup pilot and a separate two-order wiring check each captured one scripted withdrawal followed by a previously unseen pickup code in OpenClaw's submitted parent prompt. Both final answers omitted the code. Alternative policies were replayed on those traces. In a separate interactive order the user retained the original request. We exclude these pilot and interactive sessions from the 108 online assignments and from all policy comparisons in Table~\ref{tab:openclaw-online}.

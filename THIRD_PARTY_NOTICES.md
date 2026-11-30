@@ -34,3 +34,7 @@ Eugene Bagdasarian、Ren Yi、Sahra Ghalebikesabi、Peter Kairouz、Marco Grutes
 ## Berkeley Function Calling Leaderboard
 
 BFCL 由 Berkeley Gorilla 团队发布。本仓库随实验提供 V4 基础多轮集中的 15 条原始任务及对应参考操作（逐行原样摘录）。来源为提交 `6ea57973c7a6097fd7c5915698c54c17c5b1b6c8`。公开数据集声明 Apache 2.0 许可，许可文本随摘录发布。本研究设计了迟到回包规则与三组对照，生成的运行日志和字段评分独立于上游任务和官方业务判分。[上游固定版本](https://github.com/ShishirPatil/gorilla/tree/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/berkeley-function-call-leaderboard/bfcl_eval/data) · [数据集声明](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard) · [许可文本](independent-holdout/bfcl-order-window/data/LICENSE) · [论文](https://proceedings.mlr.press/v267/patil25a.html)
+
+## 自然时序与本地 OpenClaw 实验
+
+零售自然时序由 Sierra 公开的 τ-Voice 英文零售提交推导。Trace Commons 的公开捐赠轨迹采用发布方列明的 CC BY 4.0 许可。WildClawBench 使用 InternLM 发布的固定数据集版本。本仓库发布研究产生的结构化计数、脱敏判断、来源清单和复核脚本；上游原始归档可按各目录的固定地址与校验值获取。OpenClaw 在线实验的业务请求和私有字段均为合成任务，使用本机 OpenClaw 和 Ollama 运行。[零售来源](independent-holdout/natural-voice-retail/SOURCES.md) · [Trace Commons 来源及版本](independent-holdout/natural-background-callbacks/README.md) · [WildClawBench 来源及版本](independent-holdout/wildclaw-callback-screen/README.md) · [在线实验](independent-holdout/openclaw-online-gate/README.md)

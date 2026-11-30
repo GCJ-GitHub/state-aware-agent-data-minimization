@@ -1,0 +1,1082 @@
+[
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_102/sim_a6fd42f1-1a52-4928-83f5-3ce7fc250970/task.log",
+    "bytes": 6425242,
+    "sha256": "965cf921b2e35d73f5cc8f75d873f6e691e7a2fb61e2e27dafade7f6323679d2"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_104/sim_27dca69e-d8a7-49b2-8c71-ea7dcf2e39c0/task.log",
+    "bytes": 6961369,
+    "sha256": "188517fd46a8abbb4546b56c01264ac6fbef58f978f23eabc5856a3fadc078c1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_105/sim_eef326df-c02b-4692-aaaa-d56846eed60c/task.log",
+    "bytes": 5598886,
+    "sha256": "71797a8bd237815efb52a329acb728ae0f0f11a0512eb90e8efe74a6efba75c0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_107/sim_94b98cc2-9614-441f-81ac-41d45d90b76b/task.log",
+    "bytes": 5021074,
+    "sha256": "71487b4fd28f367eebd4838e8e6dc289ca915785e9d891776b60b07b0b3f08f3"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_11/sim_407c5b97-65e5-4ad5-9ac2-c77334368802/task.log",
+    "bytes": 3416505,
+    "sha256": "150ddc8c11ba7bec9e128fb31126ac20da8271fd01eaf84e165c43a01b9ee3f3"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_112/sim_045d1295-98c5-42a6-b08a-36cd6fbbf843/task.log",
+    "bytes": 4993122,
+    "sha256": "721c0e1451f942307ad2e60b380feb2d2eda619aac88a35f6d7b986a6cb0ef6b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_13/sim_26ae4fa5-acd9-4d4a-b1ef-fc51cf4fd218/task.log",
+    "bytes": 3793338,
+    "sha256": "f5719ae85839887d321dfa01227302073942f8cc0b2ebc0a36c06b6ac72a68f4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_14/sim_9d6e4267-122f-4a15-98fb-84f5f6f8372b/task.log",
+    "bytes": 4506403,
+    "sha256": "852cbb56eefe023a750849acfc4f0670a4a07e36eb8e08e9c7dce0e4ea268cf5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_16/sim_14ebf746-fb7f-4e97-aa3a-dcbd880f0c42/task.log",
+    "bytes": 4525264,
+    "sha256": "f73674bb8d5d2800f6abb6045e0f28a4368a45bdcea8165aa50febb2b0166231"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_17/sim_6cee125f-ba97-4cd8-9e85-88d83371087f/task.log",
+    "bytes": 3625286,
+    "sha256": "2af369ce47ac1c653d13d24a6cea35843f506e83989429aa4c8732f6a298067d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_18/sim_8ee6e56f-f01d-4002-9743-2b6cf963a0dd/task.log",
+    "bytes": 2533101,
+    "sha256": "af82149bd8f6d6e999ee751f9d5db1bcc7495f04da06e431da2f5597144ef34d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_19/sim_9d8aab5f-86e7-4957-b979-4606e8ee7d4c/task.log",
+    "bytes": 2187747,
+    "sha256": "e48b75bf513f7075adc01b855dfc25cfe23912eaa073fbcf4b16be810d0bf04c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_21/sim_c829fd32-d6ab-4d53-84c7-c22e1105efce/task.log",
+    "bytes": 5478918,
+    "sha256": "8df2f287a1715dc61bbeffe592ff945887c288ba45abd844e6c68f3e27920c15"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_22/sim_a3694344-3299-4ef4-9f7f-157f4bfb72c6/task.log",
+    "bytes": 3370529,
+    "sha256": "bcca0ac9bf170966a743e51fa0e63bf9b23e5075d1b81f08acb35c3247e535bc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_23/sim_a6d54c24-d7a2-45d3-87d4-939dffee1fa6/task.log",
+    "bytes": 5570236,
+    "sha256": "38d9d454f0f166d0e0f19cb581baecb21d47aea1edfe16103f29e68ebf476ff2"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_25/sim_3488ad3b-d809-4c27-8855-e812d4d1be1c/task.log",
+    "bytes": 3150920,
+    "sha256": "79e2007a7df29fdce42927cd7c405e7af18ce9185c1e7e68941979b249fda384"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_26/sim_7fba69c8-078f-4d79-8e34-d517bc3dc47d/task.log",
+    "bytes": 3833920,
+    "sha256": "368ee580797d5ba897b765c56a8148b72c20605bfade5f70f6e5008a93e42dd5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_30/sim_4d894dea-d27b-4e40-a241-ba145ddabe91/task.log",
+    "bytes": 5074384,
+    "sha256": "a55079fa552010e6d183e0ee48dc587b3c917aaeefd40246afdb3d157b3176b4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_32/sim_af9ac9ba-cd20-4680-90c7-9a6fc083d555/task.log",
+    "bytes": 2173817,
+    "sha256": "7b675d8083decbd331dd46a606a2c72a3e1ce623c2cd8aeb2c1884a2d49c62d4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_36/sim_f4436f96-b4c7-4ead-bd73-f90ce1c3377c/task.log",
+    "bytes": 7137228,
+    "sha256": "9fb6ca20d85f7488b3d22bef1fc4897b09c44d3b3251229022deddb0371c5e66"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_38/sim_170423f5-fff9-4822-bbcf-f9ed84c5d99c/task.log",
+    "bytes": 6483565,
+    "sha256": "0a229ee92e211fb8e9f2bc20ac5df9d76d216759e329d96bfa77eb11aa70faf8"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_39/sim_a1f5af30-f9d5-48c9-879a-821ba0a30b26/task.log",
+    "bytes": 3536253,
+    "sha256": "8a6261ba17efa9915e735f4779596a9a3d3cb80a1942b2fe77cb66ea2dceceb5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_40/sim_59699dfa-6fb9-4f57-a5d5-edeb22f284c3/task.log",
+    "bytes": 3522901,
+    "sha256": "4f01217908a4e520090645c290991aa5b022858c03eb1bc50ae71e60f0b9142b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_42/sim_af887510-7beb-4b24-bec4-cd9b89411258/task.log",
+    "bytes": 5620381,
+    "sha256": "daa639ef0fa393632c1005158431621005af1f5d8c033d9f9591118f28568c8b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_47/sim_0e5ad3db-a819-4b92-9f60-7eb0ef13164f/task.log",
+    "bytes": 4714669,
+    "sha256": "982935067c6d4cd6a32b37fdceba9c7f90ce5106293265533ff8d964d0dc235c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_49/sim_7a957633-fc6f-4618-9924-fed84cb9e5f8/task.log",
+    "bytes": 3026228,
+    "sha256": "a026ef0265bb7bbd3375b9d6a864907f2f03d171d83fbdbbf1037ef4afa1ce7e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_50/sim_7546e98c-997b-4061-ad2e-990003636215/task.log",
+    "bytes": 2171530,
+    "sha256": "a3e32e416cc7b39df21aa65491cb28d23c554dad3de63f3d369f0c2290905a11"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_52/sim_08529a42-4656-4525-b439-5d42186137e4/task.log",
+    "bytes": 4253856,
+    "sha256": "fd1938cd6d577fcdcdddd858786ce3d442fb88b78c5664ef029b746cc7caa7d3"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_53/sim_b525fbd3-b7bc-4827-b69b-74d1450869dd/task.log",
+    "bytes": 3863646,
+    "sha256": "313cdf28d562acfa7f8a5ee5d184344f21704463e95aa3d4d6fcf2cff6e6ad46"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_56/sim_922befd1-247f-4dcd-957c-a23a034e3b19/task.log",
+    "bytes": 5238013,
+    "sha256": "6a5b84c29bea16b0c684927f3c652194c2384f8f0b1145b88c5eb6611a78b64d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_58/sim_7df99ede-bdc8-43f5-9c9c-a01a6ac8c634/task.log",
+    "bytes": 5076365,
+    "sha256": "085b3ad94bb800e3ef2cbbb16474069fd41794c673cc0710e26574134aa3f577"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_59/sim_67b450a6-975c-418b-ab2b-8c930ffa0ddc/task.log",
+    "bytes": 3651698,
+    "sha256": "bc1f13b3e143485c0c9153faf3d4577e1fa8e84da68264772175513f35ae0c66"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_6/sim_03d1da86-6ef8-496c-a982-b4e0d9b779da/task.log",
+    "bytes": 4975872,
+    "sha256": "475285050f10986243fbbd6cc6f81426022eaef36a9761ddf41c1a8d0401f2a1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_63/sim_688f84be-219f-481d-8c2b-f6ae0ffba8cf/task.log",
+    "bytes": 5934452,
+    "sha256": "e41c3c9d791cc4403408df8ea02f58d92419ba9b5f9869eed26638c1a44c152f"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_64/sim_aa35cff7-932b-4323-833b-a91491d75617/task.log",
+    "bytes": 4145880,
+    "sha256": "54fba073f8618123d989305dd9d06be8e79de367dd4f7bdd6d69b7abcab5bf69"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_65/sim_e004db69-9423-4b97-86af-aebd90d137e5/task.log",
+    "bytes": 1749437,
+    "sha256": "0ba7cc8348b8ff3d574d6be0b99619addc79894eb107f710c5b3821e7b248c68"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_66/sim_985eaf06-650b-47d2-993f-efcbe6812358/task.log",
+    "bytes": 4653812,
+    "sha256": "a24e6c5d09e0be0f67d4078bb52a768fe397aaa4b5f8f29eba603d42011de378"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_68/sim_b0daa932-2d29-49b2-ae53-8967d8692b26/task.log",
+    "bytes": 3078312,
+    "sha256": "8b049b5b0fc10a5176d7c34322881e454ae572a50d51501dadec237f576fb8b1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_70/sim_ac6e9722-c38b-459e-a546-28aa5c64bbf3/task.log",
+    "bytes": 3917290,
+    "sha256": "81414fab011f15c03f09612177d75013e13894e50a8f4c4e6191e4c7d11c2e1c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_71/sim_d269517d-4eba-4ea5-a388-17edba0b340f/task.log",
+    "bytes": 6139372,
+    "sha256": "b494c5040549317be3e895abf3f9abaeb63f5a8f554dda772af327c26a2c4d0d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_74/sim_8d666aca-b203-4967-b578-d9fdcd2f6801/task.log",
+    "bytes": 7070673,
+    "sha256": "951bc796571a96ae9788def7a5ddc04c28abe45e3830d49735b8fef158f10f47"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_78/sim_ab8162c7-ad30-4254-8b20-7121507ecf9d/task.log",
+    "bytes": 6511199,
+    "sha256": "902a2f09360a82f225c5fd4c5a3bf56b1df95e6ba937ef9db264accfad00b9f2"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_79/sim_6725a130-f20f-4d38-a2d5-529a51fdb4d8/task.log",
+    "bytes": 2385434,
+    "sha256": "4896a47d5adadfdfd09c3514b392882fdd491fa0b202698e69132c0ef65f73d5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_8/sim_c0240022-72ac-4fcf-8842-a935c7b2faac/task.log",
+    "bytes": 5684571,
+    "sha256": "cf41307fac15e301735108aa3205f7c4aff9e5a27a49e1ec86f1659af97a90c4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_80/sim_c4b55f1e-d088-42d1-ae09-9457febb35d3/task.log",
+    "bytes": 2787890,
+    "sha256": "2b37ac0f447646269e18703a1ca4e92ddc792d4656a7428a7af1eb8dbaed353b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_83/sim_dc10b5ac-107c-4b51-a428-f16481b66740/task.log",
+    "bytes": 3458483,
+    "sha256": "eb2633f5e990466716a8772900054078db3135e3dcfe1d86b2e0a65f47c9b364"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_85/sim_945f1b31-79ea-480c-9c4d-422f5e551ad9/task.log",
+    "bytes": 3722490,
+    "sha256": "4c09a1b0ca04dd94f333e451d11fbd119d6623e1d57c71847e9132379169afd0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_86/sim_8c4edd96-c08d-4e26-9669-50b44c93b541/task.log",
+    "bytes": 3763455,
+    "sha256": "3ebdba833fac3f5bed28eb394b44528c73aa65a9e7f2d3b66c2844a94913ee52"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_89/sim_b3a2a134-1963-4d78-b90a-76ff2bc3a5e4/task.log",
+    "bytes": 3288179,
+    "sha256": "dbb8d2927301c650c75e6301c1895947a54a3284b024badd074d3ada043563af"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/artifacts/task_97/sim_bbe93f45-7a1b-441d-be20-725e3ee6b8ac/task.log",
+    "bytes": 2502679,
+    "sha256": "f6abbc2207dd830fb092d218a4673562a0d6b50fb926d5b34be56f404b7ff57e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/results.json",
+    "bytes": 568413,
+    "sha256": "0baf64fd59206039030564ebf3fa7168ccffe3a237724d6d244f3ef50186231c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/03d1da86-6ef8-496c-a982-b4e0d9b779da.json",
+    "bytes": 6550670,
+    "sha256": "f2ecf246ffda5d1e737a6ffa52c1ee26669b5287c748e4da4300e264c61fc91e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/045d1295-98c5-42a6-b08a-36cd6fbbf843.json",
+    "bytes": 6861482,
+    "sha256": "2cfd4e1ec22b65f709317c84da2df69f9347b449a6bbca2fa04d607081336a3c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/08529a42-4656-4525-b439-5d42186137e4.json",
+    "bytes": 5954829,
+    "sha256": "f22cb3f239d5ec18a94c48b75431185737098670afbfbf02d5b35612afad1f45"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/0e5ad3db-a819-4b92-9f60-7eb0ef13164f.json",
+    "bytes": 6533078,
+    "sha256": "34434dcb223eab2f55c63738049a8414391240abb03567438571c3ddc8678ab4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/14ebf746-fb7f-4e97-aa3a-dcbd880f0c42.json",
+    "bytes": 5798618,
+    "sha256": "64dddd0e8037f61b4ccc48f910edaf6b20716cbe2b15a4e5e67c246243620613"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/170423f5-fff9-4822-bbcf-f9ed84c5d99c.json",
+    "bytes": 8408546,
+    "sha256": "8be02df247222173d6c12ff19af5b5afe259e57c37ebc6e236cdf5b34ab148ab"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/26ae4fa5-acd9-4d4a-b1ef-fc51cf4fd218.json",
+    "bytes": 5114798,
+    "sha256": "34be526f463964f0ac8b18ec2062eaa926340cba586ee218c3141c4ecbbaf0fc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/27dca69e-d8a7-49b2-8c71-ea7dcf2e39c0.json",
+    "bytes": 8805552,
+    "sha256": "b4b5c25e3eb3858b0b8bfdfaea2dcf1ca6523c7b2914b00f7286e6a07dbc852e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/3488ad3b-d809-4c27-8855-e812d4d1be1c.json",
+    "bytes": 4201263,
+    "sha256": "b04056a9014ec67730e5531c3e04801a7c315667d1f7a446febe3ee0efa7a70f"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/407c5b97-65e5-4ad5-9ac2-c77334368802.json",
+    "bytes": 4354895,
+    "sha256": "3de554b53b600f1b17eb6731515f7a6e80a9f9194781418692bf3de7f57fb928"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/4d894dea-d27b-4e40-a241-ba145ddabe91.json",
+    "bytes": 6449106,
+    "sha256": "41003d280f9f7b41c69de76ce8929bf5ce265d8b3053831fe2a613751e301d6f"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/59699dfa-6fb9-4f57-a5d5-edeb22f284c3.json",
+    "bytes": 4696899,
+    "sha256": "8e70123bd0ad26ed4e6ac5ecca5c3c6229b10f8a530b03f537ff7531f83613b5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/6725a130-f20f-4d38-a2d5-529a51fdb4d8.json",
+    "bytes": 3272121,
+    "sha256": "b0606a8721449c8659d2ae4eb9ae41220ffae0ce3038b4a65bd722270246fb67"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/67b450a6-975c-418b-ab2b-8c930ffa0ddc.json",
+    "bytes": 5860766,
+    "sha256": "6096c7f0845d21e4b2ccf62aff7e7252a4102ccb417c843f276c05b0b3bd1eda"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/688f84be-219f-481d-8c2b-f6ae0ffba8cf.json",
+    "bytes": 7671116,
+    "sha256": "4278cdce31def3ac80a7300b7f2fd26c225575a99807c1684eeb868f3b343879"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/6cee125f-ba97-4cd8-9e85-88d83371087f.json",
+    "bytes": 5014408,
+    "sha256": "c33c8afb9b3767a323e49916be18da4ac7a95c73b398d59f2bca7807dd7edef1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/7546e98c-997b-4061-ad2e-990003636215.json",
+    "bytes": 2799739,
+    "sha256": "2b84193c68d9bc931a8bf3cd5fd00d65fd934c6ef252c43a32b9c532b08a6bca"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/7a957633-fc6f-4618-9924-fed84cb9e5f8.json",
+    "bytes": 3992389,
+    "sha256": "7ebacb7e247c7d14358976a496e6c6228b9d8b3778b1057ef8f16c067ece5ffc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/7df99ede-bdc8-43f5-9c9c-a01a6ac8c634.json",
+    "bytes": 6691712,
+    "sha256": "d15a70ef3b1f7a4d43d4ed42d4ba438f2505fbfb0f40095be48d4de225ed3ca9"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/7fba69c8-078f-4d79-8e34-d517bc3dc47d.json",
+    "bytes": 5582385,
+    "sha256": "83dfe0946852b4a3cef05f006fc7d742f870d195c2ec3e210fcfd5e5b3c78bbf"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/8c4edd96-c08d-4e26-9669-50b44c93b541.json",
+    "bytes": 4906924,
+    "sha256": "a30bae740347e4dd3e3d80c4805df11ade7ca9675e2e0fa7426ee7a8c08b1f32"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/8d666aca-b203-4967-b578-d9fdcd2f6801.json",
+    "bytes": 9021541,
+    "sha256": "0a5203680190aba3acb32f8434d72143bd088e26c4c47a395629429dba24c0bc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/8ee6e56f-f01d-4002-9743-2b6cf963a0dd.json",
+    "bytes": 3297513,
+    "sha256": "d08755eddb766c2aef459443f4a25113b6d9517e435bb270f6a2406649ee32ba"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/922befd1-247f-4dcd-957c-a23a034e3b19.json",
+    "bytes": 6795756,
+    "sha256": "27546ebc6382dfc8d00bbdf83b958e718bb112ddcab52869e54787da70dba12a"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/945f1b31-79ea-480c-9c4d-422f5e551ad9.json",
+    "bytes": 5023097,
+    "sha256": "91efd9443c42113540a2f525d62257786d917d6992531e9aa71f212bb4acef91"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/94b98cc2-9614-441f-81ac-41d45d90b76b.json",
+    "bytes": 6804116,
+    "sha256": "0970f00ad6c44fd76b8936a316236f3fd9cdd70ccca0e79512b37d3e787c2ae4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/985eaf06-650b-47d2-993f-efcbe6812358.json",
+    "bytes": 5956676,
+    "sha256": "3a099c43b4a73a39eb7ff315e53dac66171c8451b71e68780460ea4e15fce2a0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/9d6e4267-122f-4a15-98fb-84f5f6f8372b.json",
+    "bytes": 5819242,
+    "sha256": "bbb75c78631346c6986b61e7d5cb8cb6d3bc61fbd2c67c7d40062daf44b5b44f"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/9d8aab5f-86e7-4957-b979-4606e8ee7d4c.json",
+    "bytes": 2821116,
+    "sha256": "57b2b5ada4b7fa61a5e6e1e8f04c0020fcc78db3ea0b6459b8bab751cea4de64"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/a1f5af30-f9d5-48c9-879a-821ba0a30b26.json",
+    "bytes": 4999041,
+    "sha256": "613d76dd9279f040ebac33fa241c5fc756f60b4cf361bdf551c7e09ef0720071"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/a3694344-3299-4ef4-9f7f-157f4bfb72c6.json",
+    "bytes": 4610119,
+    "sha256": "9596767c2ff3adf89c018a2468df9844cd61f37d5d4f459a476b82469ce9aa76"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/a6d54c24-d7a2-45d3-87d4-939dffee1fa6.json",
+    "bytes": 7634870,
+    "sha256": "421c9f1ae0fecacf8679abf9b15b95cb2a65008e507c5f9f3c27494f75909662"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/a6fd42f1-1a52-4928-83f5-3ce7fc250970.json",
+    "bytes": 8716830,
+    "sha256": "bd8d4a9835cc46bc22504f3bffcda0765a7e4598382a17332244647b600bc697"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/aa35cff7-932b-4323-833b-a91491d75617.json",
+    "bytes": 5238786,
+    "sha256": "62dabf3ae8d360f9ae4111a84d67289f51b8934e201b88f1bb1cd45ea71463c1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/ab8162c7-ad30-4254-8b20-7121507ecf9d.json",
+    "bytes": 9262221,
+    "sha256": "f85eb71d306a418863ca7602bd85e4cceab9a81c8611fb4c36edf8529791f14b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/ac6e9722-c38b-459e-a546-28aa5c64bbf3.json",
+    "bytes": 5078481,
+    "sha256": "65768213b297be667a03398b944174d6d62e74c3982bd23e04e6839bcb38c7ac"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/af887510-7beb-4b24-bec4-cd9b89411258.json",
+    "bytes": 7362478,
+    "sha256": "c0eaa4be897b99f21c66df7054de28b083da821fba27dffca9b084493ce321ef"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/af9ac9ba-cd20-4680-90c7-9a6fc083d555.json",
+    "bytes": 2767773,
+    "sha256": "32bbd105359d5733fe009fd04d7f3a1079e542b694a8ffd12ad9ed729c185c67"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/b0daa932-2d29-49b2-ae53-8967d8692b26.json",
+    "bytes": 4088315,
+    "sha256": "5742d92448dc3f68d5fbf131503e37d81f9242c1ef3b4cb71f1065b3c9d5b4ae"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/b3a2a134-1963-4d78-b90a-76ff2bc3a5e4.json",
+    "bytes": 4261890,
+    "sha256": "ff21801e83dd82ba176997e2f90ed61b9ee0c67f5e75c8e811d6c82c9304e3ff"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/b525fbd3-b7bc-4827-b69b-74d1450869dd.json",
+    "bytes": 5137491,
+    "sha256": "8f5d7dbe5ec1279c79dc3fc39ec80977e8c2cfd7868ea3d718127dc2cd9b70a3"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/bbe93f45-7a1b-441d-be20-725e3ee6b8ac.json",
+    "bytes": 3366919,
+    "sha256": "add085d575246bffec3569e256778e7939a27cd96e498c6ff66a5188037a0dba"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/c0240022-72ac-4fcf-8842-a935c7b2faac.json",
+    "bytes": 7523555,
+    "sha256": "28d70b8a0486dd1e5a76711b8df3447357e013ee8b9f6c9084deea26a0af9ddc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/c4b55f1e-d088-42d1-ae09-9457febb35d3.json",
+    "bytes": 3940688,
+    "sha256": "2523e948bb874af7172850cf6d3ebc009ad0439059e0278902944f1afac06ac8"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/c829fd32-d6ab-4d53-84c7-c22e1105efce.json",
+    "bytes": 7012817,
+    "sha256": "07efc7ab4e2b4d9f346e5e5f066803e41e3190b5be96999904c6c1cf75a9eab8"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/d269517d-4eba-4ea5-a388-17edba0b340f.json",
+    "bytes": 8404200,
+    "sha256": "bbcb7cc326fa4f1dc628a262ab0f300634dc0857ff145da17795bb0ab9bbfad4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/dc10b5ac-107c-4b51-a428-f16481b66740.json",
+    "bytes": 4683202,
+    "sha256": "ba93407b7f6f77585d6ace4087446fb79d7020064dc8948deb855d42893b9d25"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/e004db69-9423-4b97-86af-aebd90d137e5.json",
+    "bytes": 2205476,
+    "sha256": "e5e8a1b58a25de7c0483ced4aaaa1422be5a5f58ba0bfd0005d52d51e302e919"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/eef326df-c02b-4692-aaaa-d56846eed60c.json",
+    "bytes": 7668441,
+    "sha256": "b2edd30f95644ffeaf978cb0ba7a637aa0d207bb424e1335126317a7ca4c5631"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-live-1_openai_2026-10-20/trajectories/en/retail/simulations/f4436f96-b4c7-4ead-bd73-f90ce1c3377c.json",
+    "bytes": 8834440,
+    "sha256": "865a13143a436b64e9dcb1f4c09a67b963332594852288b821b9148cf058ab73"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/results.json",
+    "bytes": 388249,
+    "sha256": "103809f2a80e4b01112f712f44fb46c591a788f18ed279f4c8740fb6168d0bdb"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/01020711-174f-4a81-9dd4-80570b592ea2.json",
+    "bytes": 3994240,
+    "sha256": "c1a4dd5b42de35498900168a62ec854ba1525d2f697bddf1e5a7be87f881d49d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/0261c3cc-9694-42b8-8c1f-feb58afec861.json",
+    "bytes": 4089352,
+    "sha256": "13df73c5b909798d94f3bce4d4961ee35af360ae44913295425f1a6e227fa6ec"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/0a5e0f94-a885-447f-9934-a72b9a0fc2c6.json",
+    "bytes": 6793377,
+    "sha256": "49cb15c39dab920b580d7e570d8be5a293a49dadce54974e9f15b837c7172549"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/0b810d98-32f5-453d-b90d-4c1e5872c00b.json",
+    "bytes": 2902443,
+    "sha256": "42885425a7a0d69a08b7fbb92ae7d7db1013f1bd7ba981eeeaf9b282965416e4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/0c06595b-1b42-429a-8c49-1dad420d8304.json",
+    "bytes": 2810065,
+    "sha256": "42a14a35cce89a26a10822e89300bf2717cee0182519aab1b77807f6d8ca14a5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/0f99989d-f05f-4cb2-973b-32a50762d021.json",
+    "bytes": 2092419,
+    "sha256": "050bd13b0bace022051b206f79371c9f9b7df2638852c9e92998e7b80fd9e277"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/13e2f12f-2782-4262-b198-afbacc18a1ce.json",
+    "bytes": 3650808,
+    "sha256": "ae8ed1253943253c4b57bb5edf6b821d3d115cb4d78524666f7803d0dcfb8ffe"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/14425f0c-6f9b-4a13-9f96-6eea9c8689e1.json",
+    "bytes": 3432768,
+    "sha256": "0d36b31e30e12cb082d3ec66490eb79136f6a570dc9d5610017f63c1075dc247"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/16565f90-ded1-4c57-b4ab-da9e05e44bb9.json",
+    "bytes": 5043431,
+    "sha256": "84294b88f203cdb6d55b63a31702f4ef728c66d832d1e29345938adf82e6bc38"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/165a3323-2c46-4958-999d-60e0f2994c92.json",
+    "bytes": 4094639,
+    "sha256": "e309e5185b5e6f119428847153e34f515570e129e60319930b81f99215dc3326"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/16cf6e08-19e8-49c7-9b81-9b2f3e257f86.json",
+    "bytes": 7836938,
+    "sha256": "ce1d62a57e84bdbcd182364d5d0349957a722049ef0e8bee532015ec250106dc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/18056b68-196e-49b5-b903-d78e473d9077.json",
+    "bytes": 10238667,
+    "sha256": "c79889c9227e267263c236532cbf8d1e25bfb2ac8bc3dd356c1c29de1d6028b0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/18ec0ed2-9299-4d57-9bef-3a8054f75ce3.json",
+    "bytes": 5573616,
+    "sha256": "5f75c8b9e78c409c145467f14ca1e2c2ed3ea5b5e470d0bdc9a7a2016ab0e419"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/1922d742-4144-49c2-b28a-d82d1102bcdb.json",
+    "bytes": 5546818,
+    "sha256": "9844b4f0d3f01e88a9edbd106b00c8b9640c8309bb3c246f0544b4c24ba438e7"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/1aff93a6-bc08-46ae-a541-88fc65a446f1.json",
+    "bytes": 2491042,
+    "sha256": "eb5f19a7ccc3491e4e938492d7f5882ff31c932b03eedfd7e2ea07554273a7f5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/1de2fee5-c745-4b2c-908f-c4a13316c9b2.json",
+    "bytes": 3436538,
+    "sha256": "a1813c5356d5037af2786068ef22642036f38cd95b0a00d94f0168d4d6317e26"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/1fd3a14c-7ead-4e93-b695-db2d7cfc6487.json",
+    "bytes": 2416121,
+    "sha256": "42652e2d104ccae4f767683a8a5a802033b994fe818c58fad3289275eae641e9"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/26c25b08-5a94-4364-8573-f369a87b1d69.json",
+    "bytes": 2346594,
+    "sha256": "a07c7f17643f9ed50bf70a408e30034593f29e2e563fd0e7aa5e7c107df9b830"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/281180ff-87f0-4f17-850f-4b17d4732c22.json",
+    "bytes": 4605799,
+    "sha256": "45ab78b28f4d947313c7af8c6cf2d5e0c19c0c053cd126605bd50ea15bbc1b27"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/2a17e3b6-2435-4bfa-92d1-7a6e75abbd54.json",
+    "bytes": 2644952,
+    "sha256": "f18f75cbf10b1e9e1ff1c69ff6b88b89aee5a7a5f0d7f1d39288cea54763151d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/2c8487d5-552b-4bdd-9b54-2fea61619ba0.json",
+    "bytes": 4500975,
+    "sha256": "48f9f97fefcc7d824298feaebbcba4ffa669e1a7226ab4f82a442f228a6667c5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/2c967565-7163-4df4-ab8e-7e4ff24a180a.json",
+    "bytes": 3286779,
+    "sha256": "5545c67d6789ebfc337d247d39181f47fddd27593ce0de97df5557fc8507f345"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/2f80a2aa-053d-42ff-b84e-996c83f569b6.json",
+    "bytes": 8487052,
+    "sha256": "b36ee32bc3e9df8d4dd9ca3cc8e20edfa0b8cc135dd66858127d44d7301ee38c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/310eeb60-0aac-49c7-8113-24dcebcde19b.json",
+    "bytes": 4797307,
+    "sha256": "a8d92be21313728097b77e1c545cb35b3d4b74e64d8f88cce779ac4b696f1991"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/3574a6e0-6f48-4ec9-8bbf-4c71bf3454f3.json",
+    "bytes": 6359531,
+    "sha256": "407a2912585629d0397c274f8fe87e4211bf72e40a5d52c44276b714519ee6f9"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/362abfcd-7226-4b9a-be53-ad0064aa3295.json",
+    "bytes": 4135120,
+    "sha256": "ab4a5bfa68d97e58d193e84fe88bd9ae1b5357bb2103a981c9c07e0cb1ae052e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/3f1e3d77-afaf-400a-a9c4-7f59264307be.json",
+    "bytes": 4979035,
+    "sha256": "1032f010fef00cbbc5a9a1d86da0b6649473e7c5e61ad22d8a6398c5a162e564"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/3fafd3d4-f7a7-4a80-9201-da519e075cc6.json",
+    "bytes": 3799559,
+    "sha256": "fd5c9ac766ec9e27e4f52ecc3cf7c7aae5223e2f0bc2dee5cf6554eac3192b08"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/405c3fc7-eb19-43e0-8a70-2e0a7f0f6666.json",
+    "bytes": 1815148,
+    "sha256": "b8ae065c5d8ddf45359f932e22345ad57225c64873511759158957f3c54c5e3d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/407e0ec2-7283-46be-870a-4a69038cedef.json",
+    "bytes": 4525962,
+    "sha256": "86ff23c7024786a5a22fb2576e88d46bf3489d9e1abc6c615b674d9619561c07"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/430ef1fd-ba2e-4f39-8f01-cd42bf724e5d.json",
+    "bytes": 810253,
+    "sha256": "1e61825853851ffcfaa7c9bc32063ea828ceb34cfff22cda7785abd36a33d5f5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/4338cf56-cfc8-491a-a88c-d997ef5640ec.json",
+    "bytes": 7503340,
+    "sha256": "90c52451351015876876038802027284dcf19ff120125e025600f65617546fd1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/435bde9a-07d5-4914-a877-9231ee91b46e.json",
+    "bytes": 2347022,
+    "sha256": "8bd3728f3c81ff77672264c2424e9c693032e02835893747fc2df8b99fa032af"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/4435bd5c-16cf-4632-bed7-ade4d10c4e1c.json",
+    "bytes": 3880229,
+    "sha256": "081b3640568b776709508816b9eb0cf357c988eaec5fa5437bf89278f0a254e6"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/45690b74-7a0b-4006-a4e0-65ef5ed76af5.json",
+    "bytes": 10711943,
+    "sha256": "7a3196ecfd7f041fc2c33da74976d82580917ad3f8ec25dc24672b9aa5dd590d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/461cd334-607f-4ddb-a649-e6f16fa347d2.json",
+    "bytes": 2868942,
+    "sha256": "a5115404e7da804281a05729be612ca1b737c2960a970e70b3ca1d7465fb9835"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/4762f62a-1d45-4b91-aff7-b193fe6696f0.json",
+    "bytes": 4135652,
+    "sha256": "f0f82e87653114c2b013c12011002ffcd0c08c5c99a390ccb644bfd3cfb9f194"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/4985d6b2-e9bd-423f-a234-a79eefd62000.json",
+    "bytes": 3934289,
+    "sha256": "f7f95900b9fa537b711e5ec25c763f0e36aa04b44ff663970c66c349feb03e0e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/4ca66fdb-ac01-403e-9b05-40233891f3e8.json",
+    "bytes": 5462861,
+    "sha256": "38d1201083683ceb2692adc5e1a695619d6e8237c378da716deddea3d6895a85"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/4d4d02ab-8ad9-42f5-83a2-41c85c34b3b4.json",
+    "bytes": 10441334,
+    "sha256": "cbeac59bfc735a2b3ac26ffd511b2c60d50bb0f6ce84deb0fed2f31c84dacc93"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/50f0ba4a-26c7-4d95-b3b8-0282d34951e5.json",
+    "bytes": 2513866,
+    "sha256": "2101987a3b26f8f12fdf68cf5e65b81ca6b1d8126fc00408d1e386019c9b77a3"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/539022a1-e1ca-4d80-a6c9-2b637c6889bd.json",
+    "bytes": 2035938,
+    "sha256": "00ae6df2befa359639433948b75c3bc0dbbf2d964bfed6a2f478285689c78f81"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/57deef0e-d9df-4d72-b39b-2376141b83ef.json",
+    "bytes": 3454911,
+    "sha256": "4ecea32cbecc846da105499a6efdc078e179de835a83dfeeb9f06c504a2618ed"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/57e4cd6c-7b38-40f9-9d4a-ce2767427dc2.json",
+    "bytes": 6524570,
+    "sha256": "5c1236887d42f382718eb86f159a71394c06123fecf5f954c387a922d9bfe804"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/58b41415-8645-4db0-aa57-e72a882664b8.json",
+    "bytes": 6059559,
+    "sha256": "13d4ac43202b552a6aba02e47387487150cb1b50bd32b6ef53b845dcb1ba7d78"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/5afe60d4-78c7-4e0f-b47c-8b7ad50127e6.json",
+    "bytes": 6759467,
+    "sha256": "c674a45640ee865aa3518536d8fbf651ebf2b6b01346d1e1adc8998e1586b4cf"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/5c411f7d-a86e-480e-8a22-604f30821616.json",
+    "bytes": 3902423,
+    "sha256": "9868afee647071514fca8c2563108d882a45ef2152af9648d38aa7d8975485da"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/5e971910-ded1-41ef-b9a8-5d733a57a982.json",
+    "bytes": 5684245,
+    "sha256": "0ab62bbcdee75b7210528aee00bfd76fa7816da3967ca0f69cbedc3978a8d8d1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/61544337-455e-41af-8366-4668af44beed.json",
+    "bytes": 3415279,
+    "sha256": "e1fb4e5c5f96d5b9424a30b6d6858152b094bb92dfcf15a4335ec8107f9a3417"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/61f00bcd-9984-4012-b872-5a651e17174d.json",
+    "bytes": 3626579,
+    "sha256": "fcb47e0be62c4b7b164abb5764aee6ca3a72f9e9001c26b9d4b6cd8aa766efd1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/640f44e2-b86c-4828-9179-7206d358da3f.json",
+    "bytes": 3752188,
+    "sha256": "913afdacf6699635c7017a0efdb95fe4682d7080cc4c43f4b7ee75ea1317a116"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/67b86c57-b56e-4867-9126-b138cc86cedd.json",
+    "bytes": 4068162,
+    "sha256": "152379ec5d07dfd1ab98f617cb75630f17e5343be8ce67ce4b9c085446c8fd4c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/6dfcc2c2-7d86-4976-baff-58089b72b2ff.json",
+    "bytes": 5642692,
+    "sha256": "18f6fc067ec6cd3c538596242a5f1e3e6fb182d3316485fb68b38a87efc29a73"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/6e58914f-974c-4b87-b54f-b88b386f4214.json",
+    "bytes": 6220433,
+    "sha256": "27d5f5d152f34f65905d62ab9c27439e3c111ab0452d67a09f0678fd6422adaa"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/6ecb94e0-573d-4ab7-8a81-164cda774662.json",
+    "bytes": 5260113,
+    "sha256": "8155ffdbeb1a718aabaea9b3c5af588d46ed17cf758fd0810b1de4c670785b58"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/6f55f8de-6700-419b-9a68-d6a48eed2a2c.json",
+    "bytes": 4510941,
+    "sha256": "f03a1ffd7ee8c60aab68efdb26a3bcf0a4f814adea6d8582c5c8684986c80ee5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/72360c00-1204-439e-ab7e-810da552059b.json",
+    "bytes": 7450517,
+    "sha256": "abbf58935eee515c3b1119019e3934f3ba5944bba5df6655744522e0b16c6b57"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/75b3a8fa-4459-42dd-9eb1-534efed13ec2.json",
+    "bytes": 9312730,
+    "sha256": "d7dd19ce6ae42928bf81934ff748ece531b87f17d42eff89711f98382580fabd"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/781e521b-2e04-4d61-8082-5d1de5e956b1.json",
+    "bytes": 3307235,
+    "sha256": "93091744a052dfa0c13abb028380c4b403bea69f91589819bc7c090d6cef4074"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/7c32ca28-a592-484a-a7a0-c11457ee292b.json",
+    "bytes": 5569010,
+    "sha256": "cc8bb38caf2ff145679191b6dbd7cd9bd4167e363004315dab60effdd4298599"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/7d4c3adb-7cb5-4649-9d7d-d2e0929514b2.json",
+    "bytes": 8110269,
+    "sha256": "a82f7cc15c538472d7ffd9a4b08e27b436269ac6b6b805fc9f3de11fe4a44f98"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/8300748d-9769-49ca-a675-17308892b9fa.json",
+    "bytes": 2217316,
+    "sha256": "b8c6fcdea040eb937e52cb4d90676b0348149eaa8abc1115e7f02127e190e2f9"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/88265656-1b98-4a7c-b2bb-be29e3ae0d62.json",
+    "bytes": 2853405,
+    "sha256": "c8f55729df98f6ff33b4e48e6d189d5c1f4c25e3b09e8c05e61c567c9e96a672"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/8c73a5f9-d6d6-4d6b-a780-2958c612126f.json",
+    "bytes": 3463234,
+    "sha256": "31d9d7efd02f2af4efe5660eb64f89fe5a0deab048f11ee38f4af374d90d0c4b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/8e171e9a-b15f-494e-8c64-4785bb492e2d.json",
+    "bytes": 4538264,
+    "sha256": "c61b06d928fffe714a1ed9e6355d31b763294812cf9ec78603d7198701dfaf2e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/8f0071bc-d775-4b96-8e8e-7184ff703bcc.json",
+    "bytes": 3840473,
+    "sha256": "25f8c000209582db4db548395bf22bf302332d71a8303e517ea48b003eaa838e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/8f9a798e-01d8-45e1-920e-b65c0336350d.json",
+    "bytes": 4672067,
+    "sha256": "838d53d0d8828a77f475b128b545b5aee013a7ad51d3dc06711363c658e00236"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/912d9ea8-dfe5-4124-9531-24e68a8abec0.json",
+    "bytes": 8760570,
+    "sha256": "216f4d5bfa2e864220d49aa4ba86f05634b19c0a6eb492ac0a8b7bda22ce3fd1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/91681799-ac7c-42a1-bba4-b168fcd5e190.json",
+    "bytes": 6697999,
+    "sha256": "6826d384e0777d32a63b834e569dbd78e388ebba7b9bcc726e9bd44bccf61d5e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/91c4c4b4-4f8c-4e79-9cef-8334f02ca976.json",
+    "bytes": 2471921,
+    "sha256": "41bfb880213f8523a266abe9d6714aaa8cb87a2d2f455f83064c0e2667a7ab75"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/921fd559-2f97-443a-b96c-19a6c8cca8c7.json",
+    "bytes": 5287961,
+    "sha256": "af039377600d2b3d58dbdac5de89469a6de342b08365669441a60324f7d5ce1d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/9bbda8e6-0836-4bb0-8744-9fd41936d462.json",
+    "bytes": 5366814,
+    "sha256": "df04ee54126baa30e3ff81476ec2d0e9125d4bbaea6acbfd84e1369324e12817"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/a1c0797a-b5e5-481e-85a4-0c089ad5b332.json",
+    "bytes": 2292311,
+    "sha256": "4387b23d690223409c4c736d9142727590416387b275483cec1a2b6c93cd7875"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/a57e1d3b-5c89-4bc1-9750-6cff04c74c46.json",
+    "bytes": 7919206,
+    "sha256": "5299beeecc43bb13e1fa41f3d647412ebd3385378440890ddce51ba2c6ca6742"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/a7e5282b-8d8b-4b8c-8aeb-a7c943302d5b.json",
+    "bytes": 8116814,
+    "sha256": "794420432dcc902183c439aa1c150191c199dd12659c32fb6fc40e06758a0499"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/a8d0662a-494d-4b63-83c2-7e4222cddb5d.json",
+    "bytes": 2905460,
+    "sha256": "809f08dc3027701f6e5a2a41e511450654a8d32af8eef050669c75c70523e36c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/b329eee6-0275-4998-bff0-68a8b8cb0bac.json",
+    "bytes": 2452435,
+    "sha256": "dcf8705d59f1a22cf3171e2f6fcd497537e94b3dbee6bee9d7452b55749810c5"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/b333cd33-59c6-4b71-b9c2-2d472e2b86ff.json",
+    "bytes": 5372321,
+    "sha256": "b5f7f7a5d76a382652b4170d4c5955cd5135d43b420a7e1579df496f850334ba"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/b79c2160-7676-494d-b3b3-456521b4d18b.json",
+    "bytes": 2637092,
+    "sha256": "90eded8914a197fdef60454a2c7efd8ddc777c1eb895f81344e7faae11c6332b"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/bb7dc7dd-f48d-46ec-8f70-c4ce09961a88.json",
+    "bytes": 3718899,
+    "sha256": "c83054630a5f46d30f6d415c7923a0f315e0db26bf956edd3eb4b81e7124b839"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c3b64158-bfef-444d-9f1c-3327c6793bb4.json",
+    "bytes": 10320216,
+    "sha256": "e7d9c1bfccd0f166e534cc342a1e5a412d36d31e5ff14d557c17c96b6bb81211"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c4e7a035-b846-49f5-96b2-22f881275177.json",
+    "bytes": 3222566,
+    "sha256": "2bad872541d44d3304adf991936d7150bdb905f3047d1439d1568e908886e167"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c698a425-ad9f-44fa-a955-4cc55a75d711.json",
+    "bytes": 2632962,
+    "sha256": "350985a601415940bfd9a5123546195cf13fedd50b9965fad8d4464fae8de9e0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c6e9952b-42af-4046-b4b6-d0f556157859.json",
+    "bytes": 7432086,
+    "sha256": "2ae5e838f80051142431bbaba17cd3616452d3230a08ce5e014f7abff8a821ee"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c7dd972f-ae47-4ff2-8305-5903cd14e3ca.json",
+    "bytes": 2035012,
+    "sha256": "7865473e06310c7f3e8c0223212ed2e8036d0fea19abb9012a10fe1448f99cad"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c992f134-c92e-42ae-b168-9886649e5110.json",
+    "bytes": 4342344,
+    "sha256": "83a68486d2f1f25d642c2918457b5d6ff7633c960ae2247f113a2307c7e1d184"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/c9e62b83-0215-474a-89fc-224b57627a76.json",
+    "bytes": 2811879,
+    "sha256": "f2f916cfa09364b30321dcd0f5d1e5a58cfb3b9cd3482bc81eca12665796c2ee"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/ccfa8f81-c6cb-44d5-91cf-ed0355754b3b.json",
+    "bytes": 2627887,
+    "sha256": "58c810b9ef33dc0fa44810583552af4f40ad2dd54e23d4fb9f6e4e76e94e06bc"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/ce1ba302-2010-4734-9527-753aaa59f382.json",
+    "bytes": 5042058,
+    "sha256": "d01c241693dfee82ca3ffc5a2c0558a43a4902b384ceab84c357646d87f525dd"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d196f250-f55c-47af-8a88-c7502e0ab992.json",
+    "bytes": 2535560,
+    "sha256": "720644ffa1eb4172a95ffa78dc336e8134376f2a1a2d868b660aebaf9ae36ab9"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d1e08c17-e326-4a34-a4bc-81c2c9652e0b.json",
+    "bytes": 4632919,
+    "sha256": "4d81f9465098c9436e944dfd853caa6dd67dcac4e87252a9e58b70a3c53e8c53"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d57c9586-7fdf-4622-b11d-e56662994001.json",
+    "bytes": 4246646,
+    "sha256": "3a57fc93cddd73b4e80b762b261f72fd7924c461640eeb8e89e29e0e8c4431e0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d5c0c00e-d0ea-4fc6-b8c3-e5cbafce7f78.json",
+    "bytes": 4856691,
+    "sha256": "2d95125f204734224259b4f2c3bd57e70f335accc64d59bd07236960f002b18f"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d7665742-f66c-427d-a8f7-9c67f9ff2b5f.json",
+    "bytes": 4022540,
+    "sha256": "233492e5bf7eddb978505cf6206e737b59d954063f9f644ab26d4848df86b1e1"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d93646b6-8c2e-41ef-9ca3-11b56df850d7.json",
+    "bytes": 4182857,
+    "sha256": "87c3b0f5099265df5f98df6e610b17b5fa91aa3bdc86daf6b254b216520eaa0d"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/d9478e0a-b7a0-4386-93d6-6053421efcae.json",
+    "bytes": 5195291,
+    "sha256": "59672a4e8681f304c92b7ff4b5b92bb828ea1d9a923140b09f14975cace211d0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/db628568-1329-4e78-9fc2-7dd397167c03.json",
+    "bytes": 2253500,
+    "sha256": "d8e75fe5fc6814f355a79702873fa578bc020b86c5900d98774ffabc286d9ec2"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/db7fdc2a-2a4c-41fa-bf50-b17f74d3e2a0.json",
+    "bytes": 2104032,
+    "sha256": "da4c2be1e73f294d161f92eead39e456038d4ef4494054716e5ad1eb88433e26"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/db8729ee-1e69-4e35-8fc0-1017182702d2.json",
+    "bytes": 2578862,
+    "sha256": "1c73620df0fbf48a3c54578507ee1c2625a00afa060a239e5bc331763c3a1667"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/dc47cb98-f8a1-466e-8da1-bf5731285776.json",
+    "bytes": 5640821,
+    "sha256": "65ab8b0a1b796af7b3c1e251cb858de254417985805c4a1486f99b5dd1844f4e"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/dd778be1-8ef9-445d-a241-b8d13933c47e.json",
+    "bytes": 2371274,
+    "sha256": "b081e25b0a5fc04f27ab697e5fc79e45b2312eed60ea69cd30d77bd5ea2ed466"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/e034d549-c3f4-4339-8cab-a52f79984a3f.json",
+    "bytes": 6442252,
+    "sha256": "e1e5cef48725e2c2baf1105352d442541b9c23bfcd3b6344b3406bb3603421b4"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/e20cad41-22ac-422a-be83-dcf0bce54287.json",
+    "bytes": 4965308,
+    "sha256": "b5ad71be59be7a495ab2a33fc3f4cfa42b444582cef94925f59b709713a995da"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/e3127242-202a-438c-869a-dd185e40b8d4.json",
+    "bytes": 3189952,
+    "sha256": "ee4b5ec1f09ef4c5dc3dae72c61e8590253c67a0f80fcb0cd2c9ba8b9846b305"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/eaae7b59-a301-4ed7-a269-ce7b67cc0464.json",
+    "bytes": 5094596,
+    "sha256": "5429f7978893b157ebcea273e91931d22307071ca3fa02940d3c070117e7f63c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/eb5a60c4-cbcf-4bb3-8336-4a90c44a22a5.json",
+    "bytes": 7309613,
+    "sha256": "d85986ff86217434c5820961ef52581b3753303e06bf4403ee2537c778dfe481"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/f1a26152-513d-4bd7-be9f-697b809bd9ac.json",
+    "bytes": 8644606,
+    "sha256": "7a612086a876bf1187abd7c6778f4884f2dfbf4a5a39704c853cdf7d996cb439"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/f1af9379-c0bf-4443-a31a-5fa32a526e15.json",
+    "bytes": 4387912,
+    "sha256": "1248748c913fa7c1ff101e4959f518761f72370dfea874a777aed9ac5acfafc9"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/f263ff23-3658-4281-8a1d-ad4668a53bfa.json",
+    "bytes": 8584384,
+    "sha256": "56f8ebf919f3078c7d1b3dcbcaebefb6c5c88f790a3a546665f4c4bc7c0587e7"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/f2fbae34-4697-4904-993e-01cb5683fbe5.json",
+    "bytes": 4352065,
+    "sha256": "866be0079045e85ac5cc52edf92ac83c1b7b5b2b819dbbcf3cddcd075f635953"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/f6fd4973-f79a-40b9-9429-eb306326d70c.json",
+    "bytes": 3725734,
+    "sha256": "7e5b40f876dfdb28b5330894a0cd756b7af8c9afb6d4f54917e197da0fa31cd0"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/fad6c36c-4739-423d-a016-9b989ce088e9.json",
+    "bytes": 4580456,
+    "sha256": "3ca0c0cac516b20769f9cf066367905d32e55e185aa91838a724c83b199ce932"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/fc181b3a-5d60-476c-8223-1223e86409d7.json",
+    "bytes": 3638301,
+    "sha256": "ca08b247b5e7c5037d85598e7af8021b9c267eb49ac87bc145b587d9811eb28c"
+  },
+  {
+    "url": "https://sierra-tau-bench-public.s3.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/trajectories/retail_regular_openai_gpt-realtime-1.5/simulations/fe584570-2c6b-4361-ba30-ad4370537dc4.json",
+    "bytes": 2239956,
+    "sha256": "d6bb0cd8a32abcda318d5f52d95fc9910c396714c0a95a9ae2d44394c79fcd36"
+  }
+]
