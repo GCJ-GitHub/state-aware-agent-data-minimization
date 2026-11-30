@@ -1,6 +1,12 @@
 \section{Evaluation}
 
-We ask three questions about the read in Figure~\ref{fig:retail-return-trace}: Can it expose data even when the task succeeds? When must the connector check it? What recovery work does a version-bound grant add? We use \emph{excess delivery} for a raw field reaching the model after it has ceased to be necessary for the current workflow. Business outcomes, visible disclosure and recovery costs are scored separately. Appendix~\ref{sec:evaluation-details} gives the protocols, denominators and full results.
+We ask whether a successful task can expose an obsolete field (RQ1), how check timing affects that exposure (RQ2), and what recovery costs when a read remains useful for another step or recipient (RQ3).
+
+\paragraph{What counts as an exposure.}
+For a pending read, we identify the field, its authorized use and its intended recipient. At delivery we record whether the exact raw value enters the model input after the reason for that delivery has expired. We distinguish first exposure from another delivery of a value already visible to that model. A trusted tool writing a value to a user's note counts as delivery to the user. It counts as model exposure only if the value also appears in the model input. We score the completed task and visible final answer separately.
+
+\paragraph{What the records can establish.}
+OpenClaw links the actual parent-model request to a completed inference and compares the value against earlier requests. Each arm's withdrawal denominator includes only sessions reaching an observable field decision after the update took effect. The cross-arm comparison uses the six templates observable in all three arms. All 108 assigned sessions count toward business success. The benchmark replays record tool deliveries under their stated schedules. In the public archives, a callback notification or an adapter enqueue establishes event order only to the extent recorded. We keep those observations separate from verified model input (Appendix~\ref{sec:natural-timing}).
 
 \subsection{RQ1: Can a correct task outcome hide excess delivery?}
 \label{sec:rq-exposure}
@@ -53,7 +59,7 @@ We retain the upstream tasks, cancellation events and business scorer, and use a
 
 The Gaia2 replays measure a pending reply, which can repeat a value already observed during a valid step. In a separate test across both hosted models on paired refund and logistics tasks, the guard reduces stale deliveries from 144 to zero per model. It recovers after 119/120 blocked reads with Qwen3.8-Flash and 120/120 with Qwen4-Max (Table~\ref{tab:autonomous}). This tests whether the exposure reduction and recovery also appear with a different model and workflow.
 
-\subsection{RQ3: What recovery work does version binding add?}
+\subsection{RQ3: What does recovery cost, and which uses survive?}
 \label{sec:rq-cost}
 
 \textbf{Binding all supporting evidence can force a new read even when the route and its inputs remain valid.}
@@ -67,4 +73,4 @@ The narrow contract binds the grant to the bank authorization generation and the
 \label{sec:recipient-recovery}
 A user initially wants a report code in both a reply and a private note. The note lookup is pending when the request changes. If the user only cancels the note, each guard rejects the old note grant, authorizes the reply and delivers the code once, using the same backend read. If the user instead asks for a note written directly by a trusted tool, each guard lets the writer put the code in the note. The parent's messages then contain the status, reference and control messages, with no raw code. We score the actual note contents as well as the fields delivered to the parent. Denying every read would fail the first case and discarding the note would fail the second.
 
-We ran four deterministic cases, froze both implementations, then added one tool and tested three new cases. Every case used the same declarations, structured user update, permissions, cache and recovery policy in both arms. Each backend achieved 7/7 correct outcomes, rejected all seven obsolete note requests, and made 14 field decisions with zero false releases or denials. Each issued seven field requests after rejection and performed nine underlying field reads, with no duplicate read of a field version within a case. These are authorization and storage operations in a scripted replay. The seven cases add no live model sessions to Table~\ref{tab:openclaw-online}. Appendix~\ref{sec:note-details} gives the per-case outcomes.
+We ran four deterministic cases, froze both implementations, then added one tool and tested three new cases. Both arms received the same tool declarations, user updates, permissions, cache and recovery policy. Each achieved 7/7 correct outcomes, with zero excess raw fields reaching the model and zero false denials. Each rejected all seven obsolete note requests, issued seven subsequent field requests, and performed nine underlying reads with no duplicate read of a field version within a case. These are authorization and storage operations in a deterministic replay. Table~\ref{tab:note-use} shows who actually received each field. The live model runs have their own denominator in Table~\ref{tab:openclaw-online}.
