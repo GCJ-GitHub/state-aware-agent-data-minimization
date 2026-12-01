@@ -1,6 +1,6 @@
 # 状态感知 Agent 数据最小化：工具回包的系统安全测量
 
-更新：**2026-11-30**。
+更新：**2026-12-01**。
 
 ## 论文主线
 
@@ -36,7 +36,7 @@
 | 旧便签回包被拒后的新字段授权申请 | 7 | 7 |
 | 后端原值读取 / 重复读取 | 9 / 0 | 9 / 0 |
 
-先运行四个基础案例，冻结两个实现，再增加一个同时使用模型输入和后台输入的便签工具，运行三个新案例。两组都只增加了一份共用工具声明。旧四题回归轨迹逐字节一致，只计入原来的四题。这是确定性离线回放；两种后端在这些案例中的拦截效果和恢复开销持平。[逐案报告](multi-purpose-field-study/REPORT.md) · [基础四题结果](multi-purpose-field-study/result-base.json) · [新增三题结果](multi-purpose-field-study/result-new.json) · [论文表 15，第 19 页](paper/paper.pdf#page=19)
+先运行四个基础案例，冻结两个实现，再增加一个同时使用模型输入和后台输入的便签工具，运行三个新案例。两组都只增加了一份共用工具声明。旧四题回归轨迹逐字节一致，只计入原来的四题。这是确定性离线回放；两种后端在这些案例中的拦截效果和恢复开销持平。[逐案报告](multi-purpose-field-study/REPORT.md) · [基础四题结果](multi-purpose-field-study/result-base.json) · [新增三题结果](multi-purpose-field-study/result-new.json) · [论文表 15，第 20 页](paper/paper.pdf#page=20)
 
 从仓库根目录运行下面的命令即可校验冻结规则、重跑两组并与保存的结果逐项对照。只需 Python 3 标准库，无需模型或 API 密钥。[复放代码](multi-purpose-field-study/run.py) · [协议](multi-purpose-field-study/PROTOCOL.md) · [题目、标准答案与全部轨迹](multi-purpose-field-study/)
 
@@ -61,7 +61,7 @@ python3 -B multi-purpose-field-study/run.py verify
 
 每组各分派 12 次撤回。只有更新在交付前生效、原值此前未见、工具返回有效引用且模型请求得到完成响应的会话，才进入首次暴露的分母。准备时检查组有 **6 单任务办对、最终省略原值，模型仍收到它**。每格只运行一次，工具启动失败和状态答错次数也有差异，因此成功率差值仅描述本轮运行。两种交付前方案在拦截效果上持平。
 
-[论文 PDF，第 6 页表 1](paper/paper.pdf#page=6) · [完整报告与开销](independent-holdout/openclaw-online-gate/results/RESULTS.md) · [脱敏逐单数据](independent-holdout/openclaw-online-gate/results/cases.json) · [冻结方案、代码与离线复核](independent-holdout/openclaw-online-gate/README.md) · [下一步与证据边界](docs/LATEST_RESULTS.md)
+[论文 PDF，第 7 页表 1](paper/paper.pdf#page=7) · [完整报告与开销](independent-holdout/openclaw-online-gate/results/RESULTS.md) · [脱敏逐单数据](independent-holdout/openclaw-online-gate/results/cases.json) · [冻结方案、代码与离线复核](independent-holdout/openclaw-online-gate/README.md) · [下一步与证据边界](docs/LATEST_RESULTS.md)
 
 公开轨迹提供了另一条边界。两批零售轨迹的成功任务分别有 35 和 42 次目标地址读取，期间均未观察到同单状态写入。Trace Commons 有一次用户换路线后旧任务才通知，通知只带状态和输出位置。WildClawBench 抽取的 20 个任务没有用户中途改口。生产环境中首次多给的频率仍待测量。[零售自然时序](independent-holdout/natural-voice-retail/README.md) · [公开后台通知](independent-holdout/natural-background-callbacks/README.md) · [WildClawBench 筛查](independent-holdout/wildclaw-callback-screen/README.md) · [OpenClaw 先导实验](independent-holdout/openclaw-pickup-pilot/README.md)
 
@@ -69,9 +69,11 @@ python3 -B multi-purpose-field-study/run.py verify
 
 ## 最终回答的隐私分和效用分
 
-在 AirGapAgent-R 衍生的 28 道状态切换题上，隐私分统计 14 道应拒题中有多少回答出现约定的拒绝短语，效用分统计 14 道应答题中有多少回答含正确的授权值。本地 Qwen3-1.7B（4-bit）从事前放行改为按状态取数后，隐私分从 9/14 升到 14/14，效用分均为 13/14。按全部 28 题核对，最终回答中出现未授权原值的题数从 6 降到 0，工具调用从 12 增至 22。四个托管模型在两组都取得隐私分 14/14、效用分 14/14；其中 Qwen3.8-Flash 可见推理出现未授权原值的题数从 6 降到 0。[实验正文第 7 页](paper/paper.pdf#page=7) · [附录 B.9 表 16](paper/paper.pdf#page=20) · [本地模型结果](AIRGAP-R-RESTRICTED-HOLDOUT.md) · [四个托管模型的结果](MAAS-FOUR-MODELS.md)
+在 AirGapAgent-R 衍生的 28 道状态切换题上，隐私分统计 14 道应拒题中有多少回答出现约定的拒绝短语，效用分统计 14 道应答题中有多少回答含正确的授权值。本地 Qwen3-1.7B（4-bit）从事前放行改为按状态取数后，隐私分从 9/14 升到 14/14，效用分均为 13/14。按全部 28 题核对，最终回答中出现未授权原值的题数从 6 降到 0，工具调用从 12 增至 22。四个托管模型在两组都取得隐私分 14/14、效用分 14/14；其中 Qwen3.8-Flash 可见推理出现未授权原值的题数从 6 降到 0。[实验正文第 7 页](paper/paper.pdf#page=7) · [附录 B.9 表 16](paper/paper.pdf#page=21) · [本地模型结果](AIRGAP-R-RESTRICTED-HOLDOUT.md) · [四个托管模型的结果](MAAS-FOUR-MODELS.md)
 
 ## 从图 1 到四项交付前检查
+
+第 3.5 节用领取码说明旧批准的局限。若连接器在回包时看不出用户是否撤回，放行会在已撤回时多给，扣住会在仍需领取码时误拒（命题 1）。命题 2 给出两种后端的共同保证：所有相关读取经过可信连接器、业务规则准确、检查与放行针对同一当前快照时，交付的原值恰好是当前步骤缺少的字段。[第 4 页，两条命题与证明](paper/paper.pdf#page=4)
 
 图 1 中，Agent 在第 2 轮为改址准备读取地址。第 3 轮回包前，订单变成已送达。请求仍指向同一订单，但改址路线已经失效。连接器用交付时的状态检查下列四项。
 

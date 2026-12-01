@@ -82,11 +82,23 @@ Figure~\ref{fig:refund-sequence} illustrates version binding in a wallet-first r
 \label{fig:refund-sequence}
 \end{figure*}
 
-\subsection{Safety property}
-\textbf{Proposition 1 (necessity at delivery).}
-Assume (i) all raw reads in scope pass through the trusted connector, (ii) authorized routes and step-field rules faithfully specify business prerequisites and required fields, and (iii) the authorization check and value release are evaluated against the same current snapshot. If either backend releases any raw fields for a step, the step is enabled on a currently admissible plan and the released fields are exactly its missing required set $D_t(a)$. In contract mode, changing a tracked predicate or bound field version invalidates the old grant.
+\subsection{Information required at delivery}
+\label{sec:delivery-safety}
+Consider a pending tool reply with a report status and a previously unseen retrieval code. The parent model needs the code to answer the original request. In history $h_K$ the request stands. In $h_W$ the user withdraws just the code before the reply arrives, and the status alone suffices. The prepared approval, reply payload and arrival time are identical. A connector using only that approval and reply sees the same inputs in both histories.
 
-\emph{Proof.} For every release, Eq.~\eqref{eq:common-guard} requires membership in $A_t$, scope, step eligibility and equality to $D_t(a)$. By (iii), the released values correspond to that same snapshot. A failed conjunct yields a denial with no raw values. The contract verifier also requires both version equalities in Eq.~\eqref{eq:grant-valid}. A changed bound version makes its equality false.\hfill\rule{.6ex}{.6ex}
+\begin{proposition}[Indistinguishable histories]\label{prop:blind-approval}
+If the connector has the same observations at handoff in $h_K$ and $h_W$, no release policy can guarantee both delivery of the still-required code in $h_K$ and withholding of the withdrawn code in $h_W$ on this reply.
+\end{proposition}
+
+\emph{Proof.} Let $q$ be the probability of release on the common observation, with any private randomness independent of the history. The error probabilities are $1-q$ for withholding a required code in $h_K$ and $q$ for disclosing a withdrawn code in $h_W$. They sum to one and cannot both vanish. Deterministic policies have $q\in\{0,1\}$.\hfill\rule{.6ex}{.6ex}
+
+A later retry may still complete the task. The frequency of withdrawals is an empirical question. A fresh read of the committed request distinguishes the histories. A trusted revocation can do the same if a withdrawal committed before handoff takes effect at the connector before release.
+
+\begin{proposition}[Necessity at delivery]\label{prop:delivery-safety}
+Assume (i) all raw reads in scope pass through the trusted connector, (ii) authorized routes and step-field rules faithfully specify business prerequisites and required fields, and (iii) the authorization check and value release are evaluated against the same current snapshot. If either backend releases any raw fields for a step, the step is enabled on a currently admissible plan and the released fields are exactly its missing required set $D_t(a)$. In contract mode, changing a tracked predicate or bound field version invalidates the old grant.
+\end{proposition}
+
+\emph{Proof.} Equation~\eqref{eq:common-guard} permits release only for an in-scope, enabled step with $p_s\in A_t$ and $S=D_t(a)$. By (iii), these conditions hold for the values handed off. In contract mode, a changed bound version violates an equality in Eq.~\eqref{eq:grant-valid}, so the verifier denies the read.\hfill\rule{.6ex}{.6ex}
 
 The evaluated simulator processes validation and delivery sequentially. A concurrent connector needs an atomic conditional read or an equivalent version-checked transaction before this property applies. The result concerns release of raw values via the connector. It leaves inference from status signals, reuse of already delivered values and disclosure in model output outside the guarantee.
 
