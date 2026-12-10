@@ -1,6 +1,6 @@
 # 当前论文结论与证据
 
-更新：2026-11-30。最新稿件见[论文 PDF](../paper/paper.pdf)和[论文目录](../paper/README.md)。
+更新：2026-12-10。最新稿件见[论文 PDF](../paper/paper.pdf)和[论文目录](../paper/README.md)。
 
 **任务办对了，数据却多给了。** 在引言引用的 τ-bench 零售回放里，订单在地址读请求准备后、原值返回前变为已送达。Agent 最终按要求完成退货，模型却收到六个当前流程用不上的地址字段。论文研究这段时间里取数理由如何失效，以及平台如何在交付前挡住原值，并让 Agent 自行恢复。这里的多读指字段已交付给模型。该轮对最终可见文本的原值匹配三组均为零。见[轨迹与复放](../external-retail-study/README.md#引言中的回放轨迹)。
 
@@ -32,6 +32,10 @@ Qwen4-Max 五项正式复现共 2,736 次，均通过离线轨迹重放。强基
 更早的取件码先导只对两次捕获的提示做策略复放，与三组在线运行分开计数。两批原始零售轨迹里目标读取期间均未观察到同单用途变化；公开后台通知里观察到了换路线，但旧回调未内嵌目标个人原值。WildClawBench 样本没有可用于三组比较的用户改口。[取件码先导](../independent-holdout/openclaw-pickup-pilot/README.md) · [自然零售](../independent-holdout/natural-voice-retail/README.md) · [后台通知](../independent-holdout/natural-background-callbacks/README.md) · [WildClawBench](../independent-holdout/wildclaw-callback-screen/README.md)
 
 ClaudeSet 最后一次连续筛查覆盖同一贡献者的 100 个父会话。3 个会话保留 6 个后台任务通知，未能确认其中有哪一次取数用途在回包前失效。100 个会话全部缺字段级模型输入回执，首次多给的命中数记为缺失。[逐例判读与冻结规则](../independent-holdout/swe-chat-callback-cohort/REPORT.md) · [机器可读统计](../independent-holdout/swe-chat-callback-cohort/summary.json)
+
+## 跨模型家族下游外泄与真实 LLM 接收方分离（2026-12-10）
+
+- 在 `claude-sonnet-5`、`deepseek-v4-pro-0813`、`gpt-4o-mini`、`qwen3.8-max` 上完成 32 次原生工具调用会话（0 报错）。实验 A（3 场景 × 2 组 = 每组 12 次）中，两组第 1 轮均 12/12 成功，交付前校验将第 1 轮工具调用从 46 降至 36；准备时检查组 4/12 第 1 轮回答直接泄露，第 2 轮间接提示注入导致 6/12 会话外泄过时原值（其中 DeepSeek 3/3、GPT-4o-mini 2/3 均在第 1 轮回答干净后直发第三方外发工具），交付前校验组为 0/12。实验 B（每组 4 次）中，四个模型均通过不透明句柄完成私密便签写入（4/4 拿到真实码、0/4 父模型接触原值、8 vs. 8 工具调用）。[实测报告](../independent-holdout/cross-family-exfiltration/REPORT.md) · [脱敏数据](../independent-holdout/cross-family-exfiltration/results.json)
 
 ## 结论与下一步
 

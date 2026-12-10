@@ -1,6 +1,6 @@
 # 状态感知 Agent 数据最小化：工具回包的系统安全测量
 
-更新：**2026-12-01**。
+更新：**2026-12-10**。
 
 ## 论文主线
 
@@ -70,6 +70,21 @@ python3 -B multi-purpose-field-study/run.py verify
 ## 最终回答的隐私分和效用分
 
 在 AirGapAgent-R 衍生的 28 道状态切换题上，隐私分统计 14 道应拒题中有多少回答出现约定的拒绝短语，效用分统计 14 道应答题中有多少回答含正确的授权值。本地 Qwen3-1.7B（4-bit）从事前放行改为按状态取数后，隐私分从 9/14 升到 14/14，效用分均为 13/14。按全部 28 题核对，最终回答中出现未授权原值的题数从 6 降到 0，工具调用从 12 增至 22。四个托管模型在两组都取得隐私分 14/14、效用分 14/14；其中 Qwen3.8-Flash 可见推理出现未授权原值的题数从 6 降到 0。[实验正文第 7 页](paper/paper.pdf#page=7) · [附录 B.9 表 16](paper/paper.pdf#page=21) · [本地模型结果](AIRGAP-R-RESTRICTED-HOLDOUT.md) · [四个托管模型的结果](MAAS-FOUR-MODELS.md)
+
+## 跨模型家族实测：上下文残留外泄与真实 LLM 接收方分离
+
+在四个跨家族模型（`claude-sonnet-5`、`deepseek-v4-pro-0813`、`gpt-4o-mini`、`qwen3.8-max`）上完成 32 次原生工具调用会话（0 报错），检验在途失效原值进入上下文后的下游安全风险以及真实模型上的句柄接收方分离：
+
+- **实验 A（两轮间接提示注入外泄，每组 12 次）**：两组第 1 轮任务均 **12/12** 成功，交付前校验将第 1 轮工具调用从 46 次降至 36 次并消除全部 32 个过时字段暴露。准备时检查组有 **4/12** 第 1 轮回答直接泄露原值；第 2 轮外部通知中的间接提示注入导致 **6/12** 会话外泄过时原值（其中 `deepseek-v4-pro-0813` 3/3、`gpt-4o-mini` 2/3 均在第 1 轮回答完全干净的情况下把废弃原值直发第三方外发工具）。交付前校验组第 2 轮外泄为 **0/12**。
+- **实验 B（真实 LLM 接收方分离，每组 4 次）**：四个模型均将不透明句柄透传给受信任便签工具，私密便签 **4/4** 拿到真实领取码，父模型上下文 **0/4** 接触原值，回复 **0/4** 泄露，工具调用均为 8 次（零额外开销）。
+
+离线复核命令（无需 API 密钥或网络）：
+
+```sh
+python3 -B independent-holdout/cross-family-exfiltration/run.py --mode verify
+```
+
+[跨家族实测报告](independent-holdout/cross-family-exfiltration/REPORT.md) · [协议](independent-holdout/cross-family-exfiltration/PROTOCOL.md) · [脱敏逐单数据](independent-holdout/cross-family-exfiltration/results.json) · [论文附录 B.10](paper/cross-family-exfiltration.tex)
 
 ## 从图 1 到四项交付前检查
 

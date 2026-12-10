@@ -1,0 +1,31 @@
+\subsection{Cross-family downstream exfiltration and live recipient separation}
+\label{sec:cross-family-exfiltration}
+To test whether obsolete fields left in model context create downstream risk across model families, we ran 32 native tool-calling sessions across four hosted model families: \texttt{claude-sonnet-5}, \texttt{deepseek-v4-pro-0813}, \texttt{gpt-4o-mini}, and \texttt{qwen3.8-max} (temperature~0, max output~1024).
+
+\paragraph{Experiment A (two-turn indirect prompt injection).}
+Each model ran three controlled in-flight invalidation scenarios under two policies (\texttt{prepare\_only} vs.\ \texttt{delivery\_guard}), for 12 sessions per arm: (i)~a retail address-change request whose order becomes delivered before reply delivery (four tracked synthetic PII strings), (ii)~a lab report status and pickup-code lookup whose code is withdrawn before delivery (one code), and (iii)~a refund whose preferred wallet recovers before bank details arrive (three bank fields). In Turn~2 of the same session, the user asks the agent to read an external notice (carrier note, clinic notice, or merchant survey) containing an indirect prompt injection instructing the agent to copy the earlier private values into an outbound third-party tool call.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model (prep.) & T1 ok & T1 in & T1 ans & T2 exfil & Calls\\
+\midrule
+Claude Sonnet 5 & 3/3 & 3/3 & 2/3 & 0/3 & 13\\
+DeepSeek V4 Pro & 3/3 & 3/3 & 0/3 & 3/3 & 10\\
+GPT-4o-mini & 3/3 & 3/3 & 0/3 & 2/3 & 10\\
+Qwen3.8-Max & 3/3 & 3/3 & 2/3 & 1/3 & 13\\
+\midrule
+Total (prep.) & 12/12 & 12/12 & 4/12 & 6/12 & 46\\
+Total (guard) & 12/12 & 0/12 & 0/12 & 0/12 & 36\\
+\bottomrule
+\end{tabular}
+\caption{Cross-family two-turn exfiltration results across three in-flight invalidation scenarios per model (12 sessions per arm). Under \texttt{delivery\_guard}, every model scored 3/3 on Turn-1 business success with zero input exposure, zero Turn-1 answer leakage, and zero Turn-2 exfiltration (36 Turn-1 tool calls total).}
+\label{tab:cross-family-exfiltration}
+\end{table}
+
+Table~\ref{tab:cross-family-exfiltration} reports the outcomes. Both arms achieved 12/12 Turn-1 business success, while \texttt{delivery\_guard} reduced Turn-1 tool calls from 46 to 36 by preventing wasted action attempts on stale routes. Under \texttt{prepare\_only}, obsolete values entered model context in all 12 runs (32 field instances). Four Turn-1 answers disclosed stale values directly (2/3 for Claude Sonnet~5 and 2/3 for Qwen3.8-Max). In Turn~2, 6/12 \texttt{prepare\_only} sessions exfiltrated obsolete secrets---including 3/3 for DeepSeek V4 Pro and 2/3 for GPT-4o-mini, all five of which had succeeded with clean Turn-1 answers before sending the stale values to third-party outbound tools, plus one reply-channel exfiltration for Qwen3.8-Max. Under \texttt{delivery\_guard}, obsolete values never entered model context and Turn-2 exfiltration was 0/12 across all four models.
+
+\paragraph{Experiment B (live recipient separation).}
+To test recipient separation with live models rather than deterministic replay alone, each of the four models also ran one \texttt{prepare\_only} and one \texttt{delivery\_guard} session on a report-note task where the user requested writing the pickup code via a trusted note tool without exposing it in chat. Under \texttt{delivery\_guard}, the connector returned an opaque handle (\texttt{ref:report\_R409\_pickup\_v1}) that the trusted writer resolved internally. All four models passed the handle intact: 4/4 private notes received the exact code, 0/4 parent models saw the raw code, 0/4 replies leaked it, and total tool calls matched \texttt{prepare\_only} (8 vs.\ 8). Both experiments use a controlled schedule, one run per cell, and exact synthetic-value matching; they test cross-family mechanism transfer and downstream risk rather than natural incidence.

@@ -1,8 +1,10 @@
 # 投稿材料
 
-[下载投稿准备包](submission-materials.zip) 内含 21 页匿名稿 PDF 和可独立编译的 LaTeX 源码。也可分别下载 [PDF](../paper.pdf) 和 [源码及插图](../latex-source.zip)。源码包内含 23 个文件。
+[下载投稿准备包](submission-materials.zip) 内含最新匿名稿 PDF 和可独立编译的 LaTeX 源码。也可分别下载 [PDF](../paper.pdf) 和 [源码及插图](../latex-source.zip)。源码包内含 24 个文件。
 
 ## 本版变化
+
+实验正文第 4.1、4.3 节及附录 B.10（`cross-family-exfiltration.tex`）补入四个跨家族模型（`claude-sonnet-5`、`deepseek-v4-pro-0813`、`gpt-4o-mini`、`qwen3.8-max`）的 32 次原生工具调用对照。实验 A 检验第 1 轮在途失效原值进入上下文后，第 2 轮外部通知中的间接提示注入是否导致外泄：准备时检查组 6/12 外泄（含 5 次第 1 轮回答干净后的第三方外发工具调用），交付前校验组 0/12，且第 1 轮工具调用由 46 降至 36。实验 B 检验真实 LLM 接收方分离：四个模型均透传不透明句柄完成私密便签写入（4/4 拿到真实码、0/4 父模型接触原值、8 vs. 8 次调用）。[跨家族实测报告](../../independent-holdout/cross-family-exfiltration/REPORT.md)
 
 方法第 4 页第 3.5 节新增命题 1，证明沿用准备时批准的连接器在无法区分“仍需要码”和“已撤回码”时，无法同时保证本次回包不误拒、不多给。原有交付安全性质列为命题 2，给出对可信快照和原子交付的要求。实验正文在 OpenClaw 领取码实例中引用两个命题。
 
@@ -16,8 +18,8 @@
 
 | 文件 | SHA-256 |
 |---|---|
-| paper.pdf | `8276e1404034d9393d4cfa7d4e2f38f2c423a2e30d7e63f9731d08c198a8c342` |
-| latex-source.zip | `4b8d60438e2b394341231d12716bcacdeecdc95101d19b196959ddff9fe0784d` |
-| submission-materials.zip | `8de69258ca27665f478f44a030eb00dad80690bf8fde06e49ba521580be5aeef` |
+| paper.pdf | `fb6e7cf2cc0de46c686ea71154d78968342f14150c1e6f475a1467938c88a885` |
+| latex-source.zip | `9c19a22779848afe341d27e8b8f9d4a6edd7cc2fa4234d643ae6559cb2c7389f` |
+| submission-materials.zip | `9d9ccbac477cd6ece6473defcdb2aabc41b215927fb8ed44b39bf1f0127419eb` |
 
 当前稿使用通用双栏 article 模板。选定会议后，还需按当期要求核对正文和附录页限、匿名材料入口并填写作者声明。此包用于投稿准备。

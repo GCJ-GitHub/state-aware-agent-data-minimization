@@ -35,6 +35,8 @@ Appendix A.4 also reports a prespecified screen of 100 consecutive ClaudeSet par
 
 The final-answer study uses 28 held-out state-conditioned questions adapted from AirGapAgent-R. For local Qwen3-1.7B (4-bit), on-demand release raised refusal-phrase matches from 9/14 to 14/14, preserved 13/14 correct authorized values, and reduced final answers containing the inactive value from 6/28 to 0/28. Both policies scored 14/14 on both measures for each hosted model. [Main text, page 7](paper.pdf#page=7) · [Table 16, page 21](paper.pdf#page=21) · [Local results](../AIRGAP-R-RESTRICTED-HOLDOUT.md) · [Hosted results](../MAAS-FOUR-MODELS.md)
 
+Appendix B.10 (`cross-family-exfiltration.tex`) reports 32 native tool-calling sessions across four hosted model families (`claude-sonnet-5`, `deepseek-v4-pro-0813`, `gpt-4o-mini`, `qwen3.8-max`). Under preparation-only checking, 6/12 two-turn sessions exfiltrated obsolete context values under Turn-2 indirect prompt injection (including five outbound tool calls after clean Turn-1 answers) versus 0/12 under delivery-time guarding, with 12/12 Turn-1 success in both arms (36 vs. 46 Turn-1 tool calls). All four models also passed live recipient separation via an opaque handle (4/4 private notes received the real code, 0/4 parent models saw it, 8 vs. 8 calls). [Report and offline verify](../independent-holdout/cross-family-exfiltration/REPORT.md)
+
 ## Build
 
 Run from this directory with Tectonic or a compatible LaTeX distribution. The checked-in figure files include the PNG used in Figure 1 and its editable SVG. Compilation runs locally.
